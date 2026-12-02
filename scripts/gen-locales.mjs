@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const TOPICS = join(ROOT, 'help/topics');
-const LANGS = ['bn', 'ml', 'my', 'sw', 'fa'];
+const LANGS = ['bn', 'ml', 'my', 'sw', 'fa', 'tl'];
 
 const areaDirs = [];
 for (const app of readdirSync(TOPICS, { withFileTypes: true }).filter((d) => d.isDirectory())) {

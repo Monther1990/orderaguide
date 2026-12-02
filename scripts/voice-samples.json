@@ -1,0 +1,43 @@
+{
+  "_note": "3 sentences per language, taken from the Purchases & GRN walkthrough, used by `npm run voice:sample` to check each voice before generating everything.",
+  "en": [
+    "When a delivery arrives, tap New goods receipt.",
+    "Add each item you received: pick it, then type the quantity and the cost.",
+    "Tap Record. Stock goes up and the average cost is updated."
+  ],
+  "ar": [
+    "عند وصول التوريد، اضغط إذن استلام بضاعة جديد.",
+    "أضف كل صنف استلمته: اختره، ثم اكتب الكمية والتكلفة.",
+    "اضغط تسجيل. يزيد المخزون ويتحدّث متوسط التكلفة."
+  ],
+  "bn": [
+    "ডেলিভারি এলে New goods receipt চাপুন।",
+    "যা যা পেয়েছেন প্রতিটি যোগ করুন: বেছে নিন, তারপর পরিমাণ আর দাম লিখুন।",
+    "Record চাপুন। স্টক বাড়বে আর গড় খরচ ঠিক হয়ে যাবে।"
+  ],
+  "my": [
+    "ပစ္စည်းရောက်လာရင် New goods receipt ကို နှိပ်ပါ။",
+    "ရလာတဲ့ ပစ္စည်းတစ်ခုချင်းစီကို ရွေးပြီး အရေအတွက်နဲ့ ဈေးနှုန်းကို ရိုက်ထည့်ပါ။",
+    "Record ကို နှိပ်ပါ။ စတော့ တိုးလာပြီး ပျမ်းမျှ ကုန်ကျစရိတ်ကို ပြင်ပေးပါမယ်။"
+  ],
+  "sw": [
+    "Mzigo ukifika, bonyeza New goods receipt.",
+    "Ongeza kila bidhaa uliyopokea: ichague, kisha andika idadi na bei.",
+    "Bonyeza Record. Stoo inaongezeka na gharama ya wastani inasasishwa."
+  ],
+  "tl": [
+    "Pagdating ng delivery, pindutin ang New goods receipt.",
+    "Idagdag ang bawat item na natanggap: piliin ito, tapos i-type ang dami at presyo.",
+    "Pindutin ang Record. Tataas ang stock at maa-update ang average na presyo."
+  ],
+  "ml": [
+    "ഡെലിവറി എത്തുമ്പോൾ New goods receipt അമർത്തുക.",
+    "ലഭിച്ച ഓരോ സാധനവും ചേർക്കുക: അത് തിരഞ്ഞെടുത്ത്, അളവും വിലയും ടൈപ്പ് ചെയ്യുക.",
+    "Record അമർത്തുക. സ്റ്റോക്ക് കൂടും, ശരാശരി ചെലവ് പുതുക്കും."
+  ],
+  "fa": [
+    "وقتی بار رسید، «New goods receipt» را بزنید.",
+    "هر قلمی را که گرفتید اضافه کنید: انتخابش کنید، بعد مقدار و قیمت را بنویسید.",
+    "«Record» را بزنید. موجودی بالا می‌رود و میانگین هزینه به‌روز می‌شود."
+  ]
+}

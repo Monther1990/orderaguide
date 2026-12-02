@@ -10,7 +10,8 @@ export const LANGS = [
   { code: 'my', name: 'မြန်မာ', dir: 'ltr', review: true },
   { code: 'sw', name: 'Kiswahili', dir: 'ltr', review: true },
   { code: 'fa', name: 'فارسی', dir: 'rtl', review: true },
-  // Room for more: { code: 'hi', … }, { code: 'ur', dir: 'rtl' }, { code: 'ne' }, { code: 'tl' }
+  { code: 'tl', name: 'Filipino', dir: 'ltr', review: true },
+  // Room for more: { code: 'hi', … }, { code: 'ur', dir: 'rtl' }, { code: 'ne' }
 ];
 
 export const isRtl = (code) => LANGS.find((l) => l.code === code)?.dir === 'rtl';
@@ -170,6 +171,28 @@ const STRINGS = {
     reducedMotion: 'انیمیشن در این دستگاه خاموش است. با «بعدی» و «قبلی» مرحله‌ها را ببینید.',
     noTopics: 'هنوز راهنمایی برای این صفحه نیست.',
     tapToStart: 'برای شروع «پخش» را بزنید',
+  },
+  tl: {
+    howToUse: 'Paano gamitin',
+    triggerLabel: 'Paano gamitin ang screen na ito',
+    helpForPage: 'Tulong para sa page na ito',
+    allTopics: 'Lahat ng paksa',
+    language: 'Wika ng tulong',
+    close: 'Isara',
+    back: 'Bumalik',
+    next: 'Susunod',
+    replay: 'Ulitin',
+    pause: 'I-pause',
+    play: 'I-play',
+    mute: 'I-mute ang boses',
+    unmute: 'Buksan ang boses',
+    stepOf: '{n} sa {total}',
+    goToStep: 'Pumunta sa hakbang {n}',
+    backToTopics: 'Bumalik sa lahat ng paksa',
+    loading: 'Naglo-load…',
+    reducedMotion: 'Naka-off ang animation sa device na ito. Gamitin ang Susunod at Bumalik.',
+    noTopics: 'Wala pang gabay para sa screen na ito.',
+    tapToStart: 'Pindutin ang I-play para magsimula',
   },
 };
 

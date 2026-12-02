@@ -52,6 +52,7 @@ const LOCALES = {
   my: () => import('./locales/my.js'),
   sw: () => import('./locales/sw.js'),
   fa: () => import('./locales/fa.js'),
+  tl: () => import('./locales/tl.js'),
 };
 const localeCache = {};
 export function loadLocale(lang) {

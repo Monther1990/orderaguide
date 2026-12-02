@@ -91,8 +91,44 @@ async function tts(text, v, lang) {
   throw new Error(`ElevenLabs kept failing for ${lang}`);
 }
 
+/** Make sure every voice id exists on the account before spending characters. */
+async function checkVoice(lang, v) {
+  const res = await fetch(`https://api.elevenlabs.io/v1/voices/${v.voice_id}`, { headers: { 'xi-api-key': KEY } });
+  if (!res.ok) throw new Error(`Voice for ${lang} (${v.voice_id}) not usable: ${res.status} ${(await res.text()).slice(0, 160)}`);
+  const j = await res.json();
+  return j.name;
+}
+
 let chars = 0, made = 0, kept = 0, bytes = 0;
 const durations = {};
+
+if (SAMPLE) {
+  // 3 fixed sentences per language (scripts/voice-samples.json) → audio-samples/{lang}/{n}.mp3
+  const samples = JSON.parse(readFileSync(join(ROOT, 'scripts/voice-samples.json'), 'utf8'));
+  for (const lang of wantLangs) {
+    const v = voices[lang];
+    if (!v?.voice_id) { console.warn(`! ${lang}: no voice in voices.json — skipped`); continue; }
+    const name = DRY ? '' : await checkVoice(lang, v);
+    for (const [i, text] of (samples[lang] || []).entries()) {
+      chars += text.length;
+      if (DRY) { console.log(`[dry] ${lang}/${i + 1}  ${text}`); continue; }
+      const mp3 = await tts(text, v, lang);
+      const file = join(OUT, lang, `${i + 1}.mp3`);
+      mkdirSync(dirname(file), { recursive: true });
+      writeFileSync(file, mp3);
+      bytes += mp3.length;
+      made++;
+      console.log(`✓ ${lang}/${i + 1}  ${name}  ${mp3Duration(mp3).toFixed(2)} s  ${text}`);
+    }
+  }
+  console.log(`\nSamples: ${made} clips · ${chars} characters · ${(bytes / 1024).toFixed(0)} KB → ${OUT}`);
+  process.exit(0);
+}
+
+for (const lang of wantLangs) {
+  const v = voices[lang];
+  if (v?.voice_id && !DRY) await checkVoice(lang, v);
+}
 for (const lang of wantLangs) {
   const v = voices[lang];
   if (!v?.voice_id) { console.warn(`! no voice set for ${lang} in voices.json — skipped`); continue; }

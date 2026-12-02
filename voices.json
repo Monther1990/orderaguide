@@ -1,10 +1,46 @@
 {
-  "_note": "One calm voice per help language. Check with `npm run voice:sample` before generating everything; change voice_id/model_id here, then re-run `npm run voice` (only changed clips are regenerated).",
-  "en": { "voice_id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model_id": "eleven_multilingual_v2" },
-  "ar": { "voice_id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model_id": "eleven_multilingual_v2", "language_code": "ar" },
-  "bn": { "voice_id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model_id": "eleven_v3", "language_code": "bn" },
-  "ml": { "voice_id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model_id": "eleven_v3", "language_code": "ml" },
-  "my": { "voice_id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model_id": "eleven_v3", "language_code": "my" },
-  "sw": { "voice_id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model_id": "eleven_v3", "language_code": "sw" },
-  "fa": { "voice_id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model_id": "eleven_v3", "language_code": "fa" }
+  "_note": "One calm voice per help language (chosen by the owner). Check with `npm run voice:sample` before generating everything; change voice_id/model_id here, then re-run `npm run voice` (only changed clips are regenerated).",
+  "en": {
+    "voice_id": "8GmsjNWRZ3Rk8VmRpvBZ",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "ar": {
+    "voice_id": "XdoLPWNt7ytn6BtU4FBf",
+    "model_id": "eleven_multilingual_v2",
+    "language_code": "ar"
+  },
+  "bn": {
+    "voice_id": "OHhJ32z5ulznaiTfV1cI",
+    "model_id": "eleven_v3",
+    "language_code": "bn"
+  },
+  "my": {
+    "voice_id": "eZUdq4hHF9YhlUfu5DFe",
+    "model_id": "eleven_v3",
+    "language_code": "my"
+  },
+  "sw": {
+    "voice_id": "ezWcjzmShLr2IarIA07u",
+    "model_id": "eleven_v3",
+    "language_code": "sw"
+  },
+  "tl": {
+    "voice_id": "PRHwdN3WCuBwXtsFFpLA",
+    "model_id": "eleven_multilingual_v2",
+    "language_code": "fil"
+  },
+  "ml": {
+    "voice_id": "yK5OyHRDkLof80lsqkUP",
+    "name": "Ajay - Engaging Malayalam tone (library)",
+    "model_id": "eleven_v3",
+    "language_code": "ml",
+    "_alternative": "H0YnJBVrUcpET67i7Mr1 (Harsh, calm narration)"
+  },
+  "fa": {
+    "voice_id": "RBEKbcQ62sKk2tsmPsAU",
+    "name": "Sara - Neutral Persian Female (library)",
+    "model_id": "eleven_v3",
+    "language_code": "fa",
+    "_alternative": "01Hje9fLgarTAqnLKNEK (Mitra, calm storyteller)"
+  }
 }
