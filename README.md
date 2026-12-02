@@ -92,8 +92,19 @@ button name while the text shows the Arabic one.
 ## Status
 
 <!-- STATUS:START -->
-Filled in at each delivery: topics per app, characters sent to ElevenLabs, clips, audio size,
-languages awaiting native review.
+**Delivery: Admin (all sections).** 
+| | |
+|---|---|
+| Admin topics | 128 topics · 745 steps · 23 areas (Dashboard → Settings, Open app, Setup guide) |
+| Help languages (text) | 8: en, ar, bn, ml, my, sw, fa, tl |
+| Narration generated | en: 745 clips · ar: 745 clips |
+| Characters sent to ElevenLabs | 79,214 (plus 1,426 for the 3-sentence voice samples) |
+| Audio size | 48.5 MB (mono MP3, 64 kbps) |
+| Narration still to record | bn, ml, my, sw, fa, tl — scheduled for the coming months (ElevenLabs Creator plan: 121,096 characters/month) |
+| Awaiting native-speaker review | bn (বাংলা), ml (മലയാളം), my (မြန်မာ), sw (Kiswahili), fa (فارسی), tl (Filipino) — all marked `review: true` |
+| In progress | POS, waiter, kitchen display and guest QR menu guides |
+
+Notes: some on-screen labels show in English on the Arabic screens because the live app itself shows them only in English (hard-coded strings, not in its translations); names of dishes, ingredients, vendors and people are the restaurant's own data and stay as typed. In the live app the Stock tab's "Low stock" / "Out of stock" filters do not filter correctly, so the walkthrough explains the LOW tag instead of animating them.
 <!-- STATUS:END -->
 
 ## Research and privacy

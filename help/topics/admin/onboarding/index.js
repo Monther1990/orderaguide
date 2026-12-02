@@ -112,7 +112,7 @@ export const topics = [
       { frames: 75, en: 'Pick which outlet they can see.', ar: 'اختر الفرع الذي يمكنهم رؤيته.' },
       { frames: 75, en: 'Tap {addTeamMember}. They appear in the list with a tick.', ar: 'اضغط {addTeamMember}. يظهرون في القائمة بعلامة صح.' },
       { frames: 90, en: 'Tap {finishSetup} to see what is done and what is left.', ar: 'اضغط {finishSetup} لترى ما أُنجز وما بقي.' },
-      { frames: 75, en: 'Tap {downloadQrs} to print them for your tables.', ar: 'اضغط {downloadQrs} لطباعتها لطاولاتك.' },
+      { frames: 75, en: 'Tap {downloadQrs} to print them for your tables.', ar: 'اضغط {downloadQrs} ثم اطبعها وضعها على الطاولات.' },
     ],
     component: lazy(() => import('./team-finish.jsx')),
   },
