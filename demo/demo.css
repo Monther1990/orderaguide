@@ -1,0 +1,15 @@
+body { margin: 0; background: #f7f4ef; color: #0a0805; font-family: 'Instrument Sans', system-ui, sans-serif; }
+[dir='rtl'] { font-family: 'Readex Pro', system-ui, sans-serif; }
+.demo-top { display: flex; align-items: center; gap: 12px; height: 60px; padding: 0 20px; background: #fdfbf8; border-bottom: 1px solid rgba(10,8,5,.12); }
+.demo-brand { font: 400 24px 'Cormorant Garamond', serif; letter-spacing: .04em; }
+.demo-sub { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: #837a71; }
+.demo-spacer { flex: 1; }
+.demo-btn { width: 36px; height: 36px; border: 1px solid rgba(10,8,5,.24); border-radius: 2px; background: none; cursor: pointer; font: 600 16px 'Readex Pro', sans-serif; transition: transform .18s; }
+.demo-btn:hover { transform: translateY(-1px); }
+.demo-main { max-width: 900px; margin: 0 auto; padding: 24px 16px; display: flex; flex-direction: column; gap: 12px; }
+.demo-main p { color: #4a4540; line-height: 1.6; margin: 0 0 8px; }
+.demo-route { font-size: 13px; color: #4a4540; }
+.demo-route select { height: 36px; margin-inline-start: 6px; }
+.demo-bar { display: flex; align-items: center; gap: 12px; height: 60px; padding: 0 12px 0 16px; background: #fdfbf8; border: 1px solid rgba(10,8,5,.12); border-radius: 4px; }
+.demo-bar-name { font: 400 20px 'Cormorant Garamond', serif; }
+.demo-count { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #837a71; }

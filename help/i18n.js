@@ -1,0 +1,191 @@
+// All strings of the help panel itself (chrome), in every help language.
+// Topic sentences live in topics/index.js (EN + AR) and locales/<lang>.js (other languages).
+// `review: true` = machine-drafted, waiting for a native speaker to check.
+
+export const LANGS = [
+  { code: 'en', name: 'English', dir: 'ltr' },
+  { code: 'ar', name: 'العربية', dir: 'rtl' },
+  { code: 'bn', name: 'বাংলা', dir: 'ltr', review: true },
+  { code: 'ml', name: 'മലയാളം', dir: 'ltr', review: true },
+  { code: 'my', name: 'မြန်မာ', dir: 'ltr', review: true },
+  { code: 'sw', name: 'Kiswahili', dir: 'ltr', review: true },
+  { code: 'fa', name: 'فارسی', dir: 'rtl', review: true },
+  // Room for more: { code: 'hi', … }, { code: 'ur', dir: 'rtl' }, { code: 'ne' }, { code: 'tl' }
+];
+
+export const isRtl = (code) => LANGS.find((l) => l.code === code)?.dir === 'rtl';
+export const hasLang = (code) => LANGS.some((l) => l.code === code);
+
+const STRINGS = {
+  en: {
+    howToUse: 'How to use',
+    triggerLabel: 'How to use this screen',
+    helpForPage: 'Help for this page',
+    allTopics: 'All topics',
+    language: 'Help language',
+    close: 'Close',
+    back: 'Back',
+    next: 'Next',
+    replay: 'Replay',
+    pause: 'Pause',
+    play: 'Play',
+    mute: 'Mute voice',
+    unmute: 'Turn voice on',
+    stepOf: '{n} of {total}',
+    goToStep: 'Go to step {n}',
+    backToTopics: 'Back to all topics',
+    loading: 'Loading…',
+    reducedMotion: 'Animation is off on this device. Use Next and Back to move through the steps.',
+    noTopics: 'No guides for this screen yet.',
+    tapToStart: 'Tap Play to start',
+  },
+  ar: {
+    howToUse: 'طريقة الاستخدام',
+    triggerLabel: 'طريقة الاستخدام',
+    helpForPage: 'مساعدة لهذه الصفحة',
+    allTopics: 'كل المواضيع',
+    language: 'لغة الشرح',
+    close: 'إغلاق',
+    back: 'السابق',
+    next: 'التالي',
+    replay: 'إعادة',
+    pause: 'إيقاف مؤقت',
+    play: 'تشغيل',
+    mute: 'كتم الصوت',
+    unmute: 'تشغيل الصوت',
+    stepOf: '{n} من {total}',
+    goToStep: 'انتقل إلى الخطوة {n}',
+    backToTopics: 'العودة إلى كل المواضيع',
+    loading: 'جارٍ التحميل…',
+    reducedMotion: 'الحركة متوقفة على هذا الجهاز. استخدم التالي والسابق للتنقل بين الخطوات.',
+    noTopics: 'لا يوجد شرح لهذه الشاشة بعد.',
+    tapToStart: 'اضغط تشغيل للبدء',
+  },
+  bn: {
+    howToUse: 'কীভাবে ব্যবহার করবেন',
+    triggerLabel: 'এই স্ক্রিন কীভাবে ব্যবহার করবেন',
+    helpForPage: 'এই পাতার সাহায্য',
+    allTopics: 'সব বিষয়',
+    language: 'সাহায্যের ভাষা',
+    close: 'বন্ধ করুন',
+    back: 'আগের',
+    next: 'পরের',
+    replay: 'আবার দেখুন',
+    pause: 'থামান',
+    play: 'চালান',
+    mute: 'আওয়াজ বন্ধ',
+    unmute: 'আওয়াজ চালু',
+    stepOf: '{total}-এর মধ্যে {n}',
+    goToStep: 'ধাপ {n}-এ যান',
+    backToTopics: 'সব বিষয়ে ফিরে যান',
+    loading: 'লোড হচ্ছে…',
+    reducedMotion: 'এই ডিভাইসে অ্যানিমেশন বন্ধ। ধাপগুলো দেখতে পরের ও আগের চাপুন।',
+    noTopics: 'এই স্ক্রিনের জন্য এখনও কোনো গাইড নেই।',
+    tapToStart: 'শুরু করতে চালান চাপুন',
+  },
+  ml: {
+    howToUse: 'എങ്ങനെ ഉപയോഗിക്കാം',
+    triggerLabel: 'ഈ സ്ക്രീൻ എങ്ങനെ ഉപയോഗിക്കാം',
+    helpForPage: 'ഈ പേജിനുള്ള സഹായം',
+    allTopics: 'എല്ലാ വിഷയങ്ങളും',
+    language: 'സഹായ ഭാഷ',
+    close: 'അടയ്ക്കുക',
+    back: 'മുമ്പത്തെ',
+    next: 'അടുത്തത്',
+    replay: 'വീണ്ടും കാണുക',
+    pause: 'നിർത്തുക',
+    play: 'പ്ലേ',
+    mute: 'ശബ്ദം ഓഫ്',
+    unmute: 'ശബ്ദം ഓൺ',
+    stepOf: '{total}-ൽ {n}',
+    goToStep: 'ഘട്ടം {n}-ലേക്ക് പോകുക',
+    backToTopics: 'എല്ലാ വിഷയങ്ങളിലേക്കും മടങ്ങുക',
+    loading: 'ലോഡ് ചെയ്യുന്നു…',
+    reducedMotion: 'ഈ ഉപകരണത്തിൽ ആനിമേഷൻ ഓഫാണ്. ഘട്ടങ്ങൾ കാണാൻ അടുത്തത്, മുമ്പത്തെ അമർത്തുക.',
+    noTopics: 'ഈ സ്ക്രീനിന് ഇതുവരെ ഗൈഡ് ഇല്ല.',
+    tapToStart: 'തുടങ്ങാൻ പ്ലേ അമർത്തുക',
+  },
+  my: {
+    howToUse: 'အသုံးပြုနည်း',
+    triggerLabel: 'ဤစခရင်ကို အသုံးပြုနည်း',
+    helpForPage: 'ဤစာမျက်နှာအတွက် အကူအညီ',
+    allTopics: 'ခေါင်းစဉ်အားလုံး',
+    language: 'အကူအညီ ဘာသာစကား',
+    close: 'ပိတ်ရန်',
+    back: 'နောက်သို့',
+    next: 'ရှေ့သို့',
+    replay: 'ပြန်ကြည့်ရန်',
+    pause: 'ခဏရပ်ရန်',
+    play: 'ဖွင့်ရန်',
+    mute: 'အသံပိတ်ရန်',
+    unmute: 'အသံဖွင့်ရန်',
+    stepOf: '{total} ခုမှ {n}',
+    goToStep: 'အဆင့် {n} သို့ သွားရန်',
+    backToTopics: 'ခေါင်းစဉ်အားလုံးသို့ ပြန်သွားရန်',
+    loading: 'ဖွင့်နေသည်…',
+    reducedMotion: 'ဤစက်တွင် လှုပ်ရှားမှု ပိတ်ထားသည်။ အဆင့်များကြည့်ရန် ရှေ့သို့ နှင့် နောက်သို့ ကိုနှိပ်ပါ။',
+    noTopics: 'ဤစခရင်အတွက် လမ်းညွှန် မရှိသေးပါ။',
+    tapToStart: 'စတင်ရန် ဖွင့်ရန် ကိုနှိပ်ပါ',
+  },
+  sw: {
+    howToUse: 'Jinsi ya kutumia',
+    triggerLabel: 'Jinsi ya kutumia skrini hii',
+    helpForPage: 'Msaada wa ukurasa huu',
+    allTopics: 'Mada zote',
+    language: 'Lugha ya msaada',
+    close: 'Funga',
+    back: 'Nyuma',
+    next: 'Mbele',
+    replay: 'Rudia',
+    pause: 'Simamisha',
+    play: 'Cheza',
+    mute: 'Zima sauti',
+    unmute: 'Washa sauti',
+    stepOf: '{n} kati ya {total}',
+    goToStep: 'Nenda hatua {n}',
+    backToTopics: 'Rudi kwenye mada zote',
+    loading: 'Inapakia…',
+    reducedMotion: 'Uhuishaji umezimwa kwenye kifaa hiki. Tumia Mbele na Nyuma kupitia hatua.',
+    noTopics: 'Hakuna mwongozo wa skrini hii bado.',
+    tapToStart: 'Bonyeza Cheza kuanza',
+  },
+  fa: {
+    howToUse: 'روش استفاده',
+    triggerLabel: 'روش استفاده از این صفحه',
+    helpForPage: 'راهنمای این صفحه',
+    allTopics: 'همه موضوع‌ها',
+    language: 'زبان راهنما',
+    close: 'بستن',
+    back: 'قبلی',
+    next: 'بعدی',
+    replay: 'پخش دوباره',
+    pause: 'مکث',
+    play: 'پخش',
+    mute: 'بی‌صدا',
+    unmute: 'روشن کردن صدا',
+    stepOf: '{n} از {total}',
+    goToStep: 'رفتن به مرحله {n}',
+    backToTopics: 'بازگشت به همه موضوع‌ها',
+    loading: 'در حال بارگذاری…',
+    reducedMotion: 'انیمیشن در این دستگاه خاموش است. با «بعدی» و «قبلی» مرحله‌ها را ببینید.',
+    noTopics: 'هنوز راهنمایی برای این صفحه نیست.',
+    tapToStart: 'برای شروع «پخش» را بزنید',
+  },
+};
+
+/** Chrome string in the help language; falls back to English, never shows a raw key. */
+export function t(lang, key, vars) {
+  let s = STRINGS[lang]?.[key] ?? STRINGS.en[key] ?? '';
+  if (vars) for (const [k, v] of Object.entries(vars)) s = s.replace(`{${k}}`, String(v));
+  return s;
+}
+
+/** Pick a {en, ar, …} object in the wanted language with sensible fallbacks. */
+export function pick(obj, lang, appLang = 'en') {
+  if (obj == null) return '';
+  if (typeof obj === 'string') return obj;
+  return obj[lang] ?? obj[appLang] ?? obj.en ?? '';
+}
+
+export const STRING_KEYS = Object.keys(STRINGS.en);
+export const ALL_STRINGS = STRINGS;
