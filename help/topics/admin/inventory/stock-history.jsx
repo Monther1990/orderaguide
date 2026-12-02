@@ -27,7 +27,7 @@ export default function StockHistory() {
       )}
       {p2 > 0 && (
         <SidePanel open={p2} title="Grilled Tiger Prawns">
-          <Empty style={{ padding: '30px 0' }}>{s.tx(L.noMovement)}</Empty>
+          <div ref={s.target('no-move')}><Empty style={{ padding: '30px 0' }}>{s.tx(L.noMovement)}</Empty></div>
         </SidePanel>
       )}
       <Finger
@@ -36,9 +36,9 @@ export default function StockHistory() {
           ...(phone ? [[1, 14, 'row-0'], [1, 44, 'sheet-history']] : [[1, 16, 'log-0']]),
           [2, 12, 'hist-0', false],
           [2, 44, 'hist-grn', false],
-          [3, 16, 'hist-0', false],
+          [3, 16, 'hist-after', false],
           [4, 10, 'hist-close'],
-          ...(phone ? [[4, 40, 'row-1'], [4, 64, 'sheet-log']] : [[4, 40, 'log-1']]),
+          ...(phone ? [[4, 40, 'row-1'], [4, 64, 'sheet-log'], [4, 92, 'no-move', false]] : [[4, 40, 'log-1'], [4, 70, 'no-move', false]]),
         ]}
       />
     </>

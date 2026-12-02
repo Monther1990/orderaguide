@@ -709,7 +709,7 @@ function FInput({ label, value, placeholder, focus, tid, rtl, lines = 1, bold, s
           fontFamily: rtl ? F.ar : undefined, fontSize: 14, lineHeight: 1.45, fontWeight: bold ? 600 : 400, color: value ? C.ink : C.muted,
         }}
       >
-        <span style={{ flex: 1, minWidth: 0 }}>
+        <span style={{ flex: 1, minWidth: 0, unicodeBidi: 'plaintext' }}>
           {value || placeholder}
           <Caret on={focus} />
         </span>

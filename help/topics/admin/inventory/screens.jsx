@@ -426,7 +426,7 @@ export function StockView({ st = {} }) {
   const ownMin = st.min ?? '5';
   const stockOf = (r) => (r.name === 'Grilled Tiger Prawns' && st.prawnsDrop ? '≈ 16' : r.stock);
   const lowTag = (r) => r.low && (
-    <span style={{ display: 'inline-flex', borderRadius: 2, boxShadow: st.lowPulse ? `0 0 0 ${3 + st.lowPulse * 4}px rgba(181,112,26,${0.25 * st.lowPulse})` : 'none' }}>
+    <span ref={r.name === 'Roasted Garlic Hummus' ? s.target('low-6') : undefined} style={{ display: 'inline-flex', borderRadius: 2, boxShadow: st.lowPulse ? `0 0 0 ${3 + st.lowPulse * 4}px rgba(181,112,26,${0.25 * st.lowPulse})` : 'none' }}>
       <Tag tone="amber">{s.tx(L.tagLow)}</Tag>
     </span>
   );
@@ -652,7 +652,7 @@ export function HistoryList({ glowOrder, glowGrn, glowAfter, scroll = 0 }) {
             <div key={i} ref={t === 'grn' ? s.target('hist-grn') : i === 0 ? s.target('hist-0') : undefined} style={{ display: 'flex', alignItems: 'center', minHeight: 40, padding: '0 6px', borderBottom: `1px solid ${C.border}`, background: glow ? C.tint : 'transparent' }}>
               <b dir="ltr" style={{ ...num, fontSize: 13, color: d.startsWith('+') ? C.success : C.accent, width: 36 }}>{d}</b>
               <span style={{ ...caps(s.ar), color: C.muted, flex: 1 }}>{s.tx(t === 'grn' ? L.moveGrn : L.moveOrder)}</span>
-              <span dir="ltr" style={{ ...caps(s.ar, 10), fontFamily: F.ui, letterSpacing: 0, color: glowAfter && i === 0 ? C.accentSoft : C.muted }}>→ {after} · {when}</span>
+              <span ref={i === 0 ? s.target('hist-after') : undefined} dir="ltr" style={{ ...caps(s.ar, 10), fontFamily: F.ui, letterSpacing: 0, color: glowAfter && i === 0 ? C.accentSoft : C.muted }}>→ {after} · {when}</span>
             </div>
           );
         })}
