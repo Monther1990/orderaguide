@@ -35,7 +35,9 @@ export default function ProductionNew() {
       <Finger
         moves={[
           [0, 24, 'tab-production'],
+          ...(s.phone ? [[0, 62, 'sec-head', false]] : []),
           [1, 16, 'new-prep'],
+          [1, 46, 'prep-name', false],
           [2, 10, 'prep-name'],
           [2, 44, 'prep-unit'],
           [2, 62, 'prep-yield'],

@@ -47,7 +47,9 @@ export default function PurchasesEdit() {
       <Finger
         moves={[
           [0, 24, 'tab-purchases'],
+          ...(s.phone ? [[0, 62, 'grn-4', false]] : []),
           [1, 16, s.phone ? 'grn-4' : 'edit-ARP-21064'],
+          [1, 46, 'line0-qty', false],
           [2, 20, 'line0-qty', false],
           [2, 44, 'line0-cost', false],
           [3, 12, 'line0-qty'],

@@ -31,10 +31,12 @@ export default function Storage() {
       <Finger
         moves={[
           [0, 24, 'tab-storage'],
+          ...(s.phone ? [[0, 62, 'sec-head', false]] : []),
           [1, 12, 'new-area'],
           [1, 40, 'chip-freezer'],
           [1, 66, 'area-save'],
           [2, 14, 'contents-walk-in-fridge'],
+          [2, 46, 'cont-pick', false],
           [3, 10, 'cont-pick'],
           [3, 38, 'cont-opt-2'],
           [3, 56, 'cont-add'],

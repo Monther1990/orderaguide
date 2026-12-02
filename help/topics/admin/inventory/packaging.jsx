@@ -32,6 +32,7 @@ export default function Packaging() {
       <Finger
         moves={[
           [0, 24, 'tab-packaging'],
+          ...(s.phone ? [[0, 62, 'sec-head', false]] : []),
           [1, 24, 'pk-def-rule', false],
           [2, 16, 'pk-def-rule-chips', false],
           [3, 20, 'pk-addcat'],

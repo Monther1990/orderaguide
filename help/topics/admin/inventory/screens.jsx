@@ -229,7 +229,7 @@ export function Picker({ value, tid, open = 0, options = [], chosen = -1, option
           border: `1px solid ${open > 0.5 ? C.accentSoft : C.strong}`, borderRadius: 2, ...caps(s.ar), color: muted ? C.muted : C.ink,
         }}
       >
-        <span style={{ flex: 1, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{value}</span>
+        <span dir="auto" style={{ flex: 1, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', textAlign: s.ar ? 'right' : 'left' }}>{value}</span>
         <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke={C.muted} strokeWidth="1.3"><path d="M2 3.5l3 3 3-3" /></svg>
       </div>
       {open > 0 && (
@@ -251,7 +251,7 @@ export function Picker({ value, tid, open = 0, options = [], chosen = -1, option
               ref={optionTid ? s.target(`${optionTid}-${i}`) : undefined}
               style={{ display: 'flex', alignItems: 'center', gap: 8, height: 34, padding: '0 12px', ...caps(s.ar), whiteSpace: 'nowrap', color: i === chosen ? C.accentSoft : C.ink2, background: i === chosen ? C.tint : 'transparent' }}
             >
-              <span style={{ flex: 1 }}>{o}</span>
+              <span dir="auto" style={{ flex: 1, textAlign: s.ar ? 'right' : 'left' }}>{o}</span>
               {i === chosen && <Check />}
             </div>
           ))}

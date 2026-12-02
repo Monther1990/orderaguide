@@ -32,7 +32,9 @@ export default function Vendors() {
       <Finger
         moves={[
           [0, 24, 'tab-vendors'],
+          ...(s.phone ? [[0, 62, 'sec-head', false]] : []),
           [1, 16, 'new-vendor'],
+          [1, 46, 'ven-name', false],
           [2, 8, 'ven-name'],
           [2, 46, 'ven-contact'],
           [2, 80, 'ven-phone'],

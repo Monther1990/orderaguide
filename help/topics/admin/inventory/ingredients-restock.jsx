@@ -32,6 +32,7 @@ export default function IngredientsRestock() {
       <Finger
         moves={[
           [0, 24, 'tab-ingredients'],
+          ...(s.phone ? [[0, 62, 'sec-head', false]] : []),
           [1, 16, 'ing-low'],
           ...(phone ? [[2, 10, 'ingrow-Tahini']] : []),
           [2, R.tap, 'tahini-restock'],

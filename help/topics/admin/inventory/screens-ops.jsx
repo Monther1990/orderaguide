@@ -31,7 +31,7 @@ export function AdjustmentsView({ newRow = 0, highlight = -1 }) {
           {rows.map((r, i) => (
             <Card key={i} tid={`adj-${i}`} glow={i === highlight || (r.isNew && newRow < 1)} style={{ padding: '12px 14px', opacity: r.isNew ? newRow : 1 }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                <span style={{ flex: 1, fontSize: 12, color: C.muted, fontFamily: F.ui }}>{r.date}</span>
+                <span style={{ flex: 1, fontSize: 12, color: C.muted, fontFamily: F.ui }}><span dir="ltr" style={{ unicodeBidi: 'isolate' }}>{r.date}</span></span>
                 <span style={{ fontSize: 12 }}>{r.items}</span>
               </div>
               <div style={{ margin: '6px 0' }}>{adjTag(s, r.type)}</div>
@@ -47,7 +47,7 @@ export function AdjustmentsView({ newRow = 0, highlight = -1 }) {
           rows={rows.map((r, i) => ({
             tid: `adj-${i}`,
             opacity: r.isNew ? newRow : 1,
-            cells: [<span key="d" style={{ fontSize: 12 }}>{r.date}</span>, adjTag(s, r.type), r.reason, r.items, attach, <span key="b" style={{ fontSize: 12 }}>{r.by}</span>],
+            cells: [<span key="d" dir="ltr" style={{ fontSize: 12, unicodeBidi: 'isolate' }}>{r.date}</span>, adjTag(s, r.type), r.reason, r.items, attach, <span key="b" style={{ fontSize: 12 }}>{r.by}</span>],
           }))}
         />
       )}
@@ -95,7 +95,7 @@ export function AdjDetail({ open }) {
         {[[L.colDate, '7 Nov, 04:05 pm'], [L.colBy, 'Omar Al Balushi'], [L.colBranch, 'Muscat Waterfront'], [null, '']].map(([lab, v], i) => (
           <div key={i} style={{ padding: '8px 10px', background: lab ? C.elevated : 'rgba(10,8,5,.1)', borderInlineEnd: i % 2 === 0 ? `1px solid ${C.strong}` : 'none', borderTop: i > 1 ? `1px solid ${C.strong}` : 'none' }}>
             {lab && <div style={{ ...caps(s.ar, 10), color: C.muted }}>{s.tx(lab)}</div>}
-            <div style={{ fontSize: s.phone ? 15 : 17, fontWeight: 500, marginTop: 4 }}>{v}</div>
+            <div style={{ fontSize: s.phone ? 15 : 17, fontWeight: 500, marginTop: 4 }}><span dir="ltr" style={{ unicodeBidi: 'isolate' }}>{v}</span></div>
           </div>
         ))}
       </div>
@@ -154,8 +154,8 @@ export function StocktakeView({ newRow = 0 }) {
           tid: `st-${i}`,
           opacity: r.isNew ? newRow : 1,
           cells: s.phone
-            ? [<span key="d" style={{ fontSize: 12 }}>{r.date}</span>, r.area, r.items, <b key="v" style={NUM}>{r.var}</b>]
-            : [<span key="d" style={{ fontSize: 12 }}>{r.date}</span>, r.area, r.items, <b key="v" style={NUM}>{r.var}</b>, r.notes, <span key="b" style={{ fontSize: 12 }}>{r.by}</span>],
+            ? [<span key="d" dir="ltr" style={{ fontSize: 12, unicodeBidi: 'isolate' }}>{r.date}</span>, r.area, r.items, <b key="v" style={NUM}>{r.var}</b>]
+            : [<span key="d" dir="ltr" style={{ fontSize: 12, unicodeBidi: 'isolate' }}>{r.date}</span>, r.area, r.items, <b key="v" style={NUM}>{r.var}</b>, r.notes, <span key="b" style={{ fontSize: 12 }}>{r.by}</span>],
         }))}
       />
     </>
@@ -214,7 +214,7 @@ export function TransfersView({ mode = 'single', glowEmpty, newRow = 0 }) {
           rowH={44}
           highlight={0}
           cols={[{ h: s.tx(L.colDate), w: s.phone ? 70 : 140 }, { h: s.tx(L.colFrom) }, { h: s.tx(L.colTo) }, { h: s.tx(L.colItems), w: 50 }, ...(s.phone ? [] : [{ h: s.tx(L.colBy), w: 130 }])]}
-          rows={[{ tid: 'tr-0', opacity: newRow, cells: [<span key="d" style={{ fontSize: 12 }}>2 Dec</span>, 'Muscat Waterfront', 'Al Mouj', 1, ...(s.phone ? [] : [<span key="b" style={{ fontSize: 12 }}>Maha Al Farsi</span>])] }]}
+          rows={[{ tid: 'tr-0', opacity: newRow, cells: [<span key="d" dir="ltr" style={{ fontSize: 12, unicodeBidi: 'isolate' }}>2 Dec</span>, 'Muscat Waterfront', 'Al Mouj', 1, ...(s.phone ? [] : [<span key="b" style={{ fontSize: 12 }}>Maha Al Farsi</span>])] }]}
         />
       )}
     </>

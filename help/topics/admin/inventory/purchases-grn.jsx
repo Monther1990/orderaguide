@@ -43,7 +43,9 @@ export default function PurchasesGrn() {
       <Finger
         moves={[
           [0, 24, 'tab-purchases'],
+          ...(s.phone ? [[0, 62, 'sec-head', false]] : []),
           [1, 16, 'new-grn'],
+          [1, 46, 'grn-vendor', false],
           [2, 10, 'grn-vendor'],
           [2, 30, 'vendor-opt-5'],
           [2, 46, 'grn-ref'],

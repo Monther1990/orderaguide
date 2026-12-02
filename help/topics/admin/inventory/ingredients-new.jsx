@@ -36,10 +36,13 @@ export default function IngredientsNew() {
       <Finger
         moves={[
           [0, 24, 'tab-ingredients'],
+          ...(s.phone ? [[0, 62, 'sec-head', false]] : []),
           [1, 16, 'new-ing'],
+          [1, 46, 'ing-name', false],
           [2, 10, 'ing-name'],
           [2, 40, 'ing-unit'],
           [2, 60, 'unit-opt-1'],
+          [2, 76, 'ing-unit', false],
           [3, 12, 'ing-cost'],
           [4, 12, 'ing-pack'],
           [4, 40, 'ing-packqty'],

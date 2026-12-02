@@ -39,9 +39,12 @@ export default function PurchasesReturn() {
       <Finger
         moves={[
           [0, 24, 'tab-purchases'],
+          ...(s.phone ? [[0, 62, 'sec-head', false]] : []),
           [1, 16, 'new-grn'],
+          [1, 46, 'grn-type', false],
           [2, 12, 'grn-type'],
           [2, 38, 'type-opt-1'],
+          [2, 56, 'grn-type', false],
           [3, 8, 'grn-vendor'],
           [3, 24, 'vendor-opt-4'],
           [3, 40, 'line0-item'],

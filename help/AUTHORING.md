@@ -11,7 +11,7 @@ reference: `labels.js` → `screens.jsx` → one file per topic → `index.js` (
 | `labels.js` | `export const L = { key: { en: '…', ar: '…' } }` — EVERY piece of text shown on the re-created screens, copied exactly from the live app (research/…/NOTES.md). Arabic from the Arabic research pass; leave `ar` out if not known yet (falls back to EN and `npm run check:i18n` lists it). |
 | `screens.jsx` | Reusable screen parts for this area (page with its tabs, lists, drawers, forms) taking a small state object, e.g. `<GrnDrawer st={{ open, vendor, … }} />`. Use `ui/kit.jsx` pieces (Btn, Field, Select, Checkbox, Table, Tag, Drawer, Toast, Money, Rial, PageTabs, Label) and `ui/AdminShell.jsx`. |
 | `<topic>.jsx` | `export default function X() { const s = useStage(); … }` — derives the screen state from the step clock and renders screens + `<Finger moves={…} />`. |
-| `index.js` | `export const area = { id, title:{en,ar}, description:{en,ar} }` and `export const topics = [ … ]` (registry entries, see below). Then add the module to `topics/index.js`. |
+| `index.js` | `export const area = { id, title:{en,ar}, description:{en,ar} }` and `export const topics = [ … ]` (registry entries, see below). Then add the module to `topics/source.js` (`topics/index.js` is generated from it by `scripts/build-registry.mjs`). |
 
 ## The step clock — `const s = useStage()`
 

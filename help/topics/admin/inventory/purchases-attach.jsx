@@ -22,7 +22,9 @@ export default function PurchasesAttach() {
       <Finger
         moves={[
           [0, 24, 'tab-purchases'],
+          ...(s.phone ? [[0, 62, 'grn-1', false]] : []),
           [1, 16, 'attach-MFM-1102'],
+          [1, 44, 'viewer-photo', false],
           [2, 16, 'viewer-photo'],
           [3, 14, 'viewer-close'],
           [3, 40, 'att-MFM-1102', false],

@@ -28,9 +28,12 @@ export default function Stocktake() {
       <Finger
         moves={[
           [0, 24, 'tab-stocktake'],
+          ...(s.phone ? [[0, 62, 'sec-head', false]] : []),
           [1, 16, 'new-st'],
+          [1, 46, 'st-area', false],
           [2, 12, 'st-area'],
           [2, 32, 'area-opt-4'],
+          [2, 50, 'st-area', false],
           [3, 14, 'st-load'],
           [4, 10, 'cnt0-qty'],
           [4, 36, 'cnt1-qty'],

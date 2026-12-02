@@ -19,7 +19,7 @@ function PrepCard({ p, tidPrefix, glow, servesGlow }) {
         <div style={{ ...display(s.ar, 24, 300), fontFamily: F.display }}>{p.name}</div>
         <div style={{ ...caps(s.ar, 10), color: C.muted, marginTop: 4 }}>{s.tx(p.batch)}</div>
         {p.note && <div style={{ fontFamily: F.display, fontStyle: 'italic', fontSize: 13, color: C.ink2, marginTop: 8, lineHeight: 1.4 }}>{p.note}</div>}
-        <div style={{ ...caps(s.ar, 10), color: C.ink2, marginTop: 8 }}>{p.uses}</div>
+        <div dir="ltr" style={{ ...caps(s.ar, 10), color: C.ink2, marginTop: 8, textAlign: s.ar ? 'right' : 'left' }}>{p.uses}</div>
         <div ref={s.target(`${tidPrefix}-serves`)} style={{ ...caps(s.ar, 10), color: C.accentSoft, marginTop: 4, padding: '2px 0', background: servesGlow ? C.tint : 'transparent' }}>{s.tx(p.serves)}</div>
         <div style={{ border: `1px solid ${C.strong}`, borderRadius: 2, marginTop: 12 }}>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr' }}>{stat(L.onHand, p.onHand)}{stat(L.min, p.min)}{stat(L.max, '—')}</div>
@@ -68,8 +68,8 @@ export function ProductionView({ pv = {} }) {
         rows={hist.map(([d, b, p, c, by], i) => ({
           tid: `batch-${i}`,
           cells: s.phone
-            ? [<span key="d" style={{ fontSize: 12 }}>{d}</span>, b, p, <b key="c" style={NUM}>{c}</b>]
-            : [<span key="d" style={{ fontSize: 12 }}>{d}</span>, 'Spiced Lamb Filling', b, p, <b key="c" style={NUM}>{c}</b>, '4.96', <span key="b" style={{ fontSize: 12 }}>{by}</span>],
+            ? [<span key="d" dir="ltr" style={{ fontSize: 12, unicodeBidi: 'isolate' }}>{d}</span>, b, p, <b key="c" style={NUM}>{c}</b>]
+            : [<span key="d" dir="ltr" style={{ fontSize: 12, unicodeBidi: 'isolate' }}>{d}</span>, 'Spiced Lamb Filling', b, p, <b key="c" style={NUM}>{c}</b>, '4.96', <span key="b" style={{ fontSize: 12 }}>{by}</span>],
         }))}
       />
     </>
@@ -134,7 +134,7 @@ export function PrepDrawer({ d }) {
           <Field label={s.tx(L.maxMl)} value={d.max} placeholder={s.tx(L.eg5000)} tid="prep-max" style={{ flex: 1 }} dirLtr />
         </div>
         <Label>{s.tx(L.ingPerBatch)}</Label>
-        {[0, 1].map((i) => {
+        {[0, 1].filter((i) => i === 0 || d.ing >= 1).map((i) => {
           const has = d.ing > i;
           return (
             <div key={i} style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8, opacity: i === 0 || d.ing >= 1 ? 1 : 0 }}>
@@ -320,7 +320,7 @@ export function ContentsDrawer({ d }) {
       {list.map(([n, q, isNew]) => (
         <div key={n} style={{ display: 'flex', alignItems: 'center', minHeight: 34, borderBottom: `1px solid ${C.border}`, fontSize: 13, background: isNew ? C.tint : 'transparent', opacity: isNew ? d.added : 1 }}>
           <span>{n}</span>
-          <span dir="ltr" style={{ ...caps(s.ar, 10), color: C.ink2, marginInlineStart: 8, fontFamily: F.ui }}>{q}</span>
+          <span dir="ltr" style={{ ...caps(s.ar, 10), color: C.ink2, margin: '0 8px', fontFamily: F.ui, unicodeBidi: 'isolate' }}>{q}</span>
           <span style={{ flex: 1 }} />
           <XIcon />
         </div>

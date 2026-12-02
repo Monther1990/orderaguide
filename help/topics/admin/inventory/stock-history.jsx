@@ -33,7 +33,7 @@ export default function StockHistory() {
       <Finger
         moves={[
           [0, 30, 'row-0', false],
-          ...(phone ? [[1, 14, 'row-0'], [1, 44, 'sheet-history']] : [[1, 16, 'log-0']]),
+          ...(phone ? [[1, 14, 'row-0'], [1, 44, 'sheet-history']] : [[1, 16, 'log-0'], [1, 48, 'hist-0', false]]),
           [2, 12, 'hist-0', false],
           [2, 44, 'hist-grn', false],
           [3, 16, 'hist-after', false],

@@ -27,8 +27,10 @@ export default function ProductionBatch() {
       <Finger
         moves={[
           [0, 24, 'tab-production'],
+          ...(s.phone ? [[0, 62, 'sec-head', false]] : []),
           [1, 20, 'lamb-card', false],
           [2, 16, 'lamb-produce'],
+          [2, 46, 'prod-n', false],
           [3, 12, 'prod-n'],
           [3, 44, 'prod-sum', false],
           [4, 14, 'prod-record'],

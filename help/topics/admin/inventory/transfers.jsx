@@ -44,12 +44,15 @@ export default function Transfers() {
       <Finger
         moves={[
           [0, 24, 'tab-transfers'],
+          ...(s.phone ? [[0, 62, 'sec-head', false]] : []),
           [1, 16, 'tr-empty', false],
           [2, 30, 'new-tr'],
+          [2, 62, 'tr-src', false],
           [3, 10, 'tr-src'],
           [3, 26, 'src-opt-0'],
           [3, 44, 'tr-dst'],
           [3, 60, 'dst-opt-1'],
+          [3, 78, 'tr-dst', false],
           [4, 8, 'tline-item'],
           [4, 34, 'tline-opt-0'],
           [4, 49, 'tline-qty'],

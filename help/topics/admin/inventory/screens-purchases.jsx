@@ -80,7 +80,7 @@ export function PurchasesView({ opts = {} }) {
           </div>
           {rows.slice(0, 6).map((r, i) => (
             <div key={r.ref} ref={s.target(`grn-${i}`)} style={{ display: 'flex', alignItems: 'center', minHeight: 66, padding: '8px 0', textAlign: 'center', borderBottom: `1px solid ${C.border}`, background: opts.highlight === r.ref || (i === 0 && opts.newRow) ? C.tint : 'transparent', opacity: i === 0 && opts.newRow ? opts.newOpacity ?? 1 : 1 }}>
-              <span style={{ flex: '0 0 62px', fontSize: 13, lineHeight: 1.3 }}>{r.date.replace(/ 2026$/, '')}<br />2026</span>
+              <span dir="ltr" style={{ flex: '0 0 62px', fontSize: 13, lineHeight: 1.3 }}>{r.date.replace(/ 2026$/, '')}<br />2026</span>
               <span style={{ flex: 1, minWidth: 0, fontSize: 13, lineHeight: 1.3 }}>
                 {r.vendor}
                 <div style={{ display: 'flex', gap: 6, justifyContent: 'center', alignItems: 'center', marginTop: 3 }}>
@@ -108,7 +108,7 @@ export function PurchasesView({ opts = {} }) {
             tid: `grn-${i}`,
             opacity: i === 0 && opts.newRow ? opts.newOpacity ?? 1 : 1,
             cells: [
-              <span key="d" style={{ fontSize: 12 }}>{r.date}</span>, typeTag(s, r.type), r.vendor, <span key="r" style={{ fontSize: 12 }}>{r.ref}</span>, r.items,
+              <span key="d" dir="ltr" style={{ fontSize: 12, unicodeBidi: 'isolate' }}>{r.date}</span>, typeTag(s, r.type), r.vendor, <span key="r" style={{ fontSize: 12 }}>{r.ref}</span>, r.items,
               <span key="t" style={{ lineHeight: 1.3 }}>
                 <b style={{ ...NUM }}>{r.total}</b>
                 {r.vat && <span style={{ display: 'block', fontSize: 10, color: C.muted }}>{s.tx(L.inclVatShort)} {r.vat}</span>}

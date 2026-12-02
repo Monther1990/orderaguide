@@ -34,8 +34,10 @@ export default function RecipesBuild() {
       <Finger
         moves={[
           [0, 24, 'tab-recipes'],
+          ...(s.phone ? [[0, 62, 'sec-head', false]] : []),
           [1, 10, 'rec-search'],
           [1, 44, 'dish-0'],
+          [1, 70, 'rec-add', false],
           [2, 12, 'rec-add'],
           [2, 30, 'rice-item'],
           [2, 50, 'rice-opt-0'],

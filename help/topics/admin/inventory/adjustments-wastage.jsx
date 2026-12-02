@@ -38,11 +38,14 @@ export default function AdjustmentsWastage() {
       <Finger
         moves={[
           [0, 24, 'tab-adjustments'],
+          ...(s.phone ? [[0, 62, 'sec-head', false]] : []),
           [1, 16, 'new-adj'],
+          [1, 46, 'adj-type', false],
           [2, 12, 'adj-type'],
           [2, 30, 'adjtype-opt-1', false],
           [2, 46, 'adjtype-opt-2', false],
           [2, 64, 'adjtype-opt-0'],
+          [2, 80, 'adj-type', false],
           [3, 10, 'adj-reason'],
           [3, 68, 'aline-item'],
           [3, 92, 'aline-opt-0'],
