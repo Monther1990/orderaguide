@@ -38,6 +38,8 @@ import * as waiterCollect from './waiter/collect/index.js';
 import * as qrOrdering from './qr/guest-ordering/index.js';
 import * as qrPaying from './qr/guest-paying/index.js';
 import * as qrService from './qr/guest-service/index.js';
+import * as roomRequests from './special-room/room-requests/index.js';
+import * as roomStation from './special-room/room-station/index.js';
 
 const MODULES = [
   ['admin', dashboard],
@@ -77,6 +79,8 @@ const MODULES = [
   ['qr', qrOrdering],
   ['qr', qrPaying],
   ['qr', qrService],
+  ['special-room', roomRequests],
+  ['special-room', roomStation],
 ];
 
 export const AREAS = Object.fromEntries(MODULES.map(([app, m]) => [`${app}.${m.area.id}`, m.area]));

@@ -99,14 +99,15 @@ button name while the text shows the Arabic one.
 | Kitchen display | 6 topics · 36 steps |
 | Waiter | 10 topics · 65 steps |
 | Guest QR menu | 11 topics · 55 steps |
-| **Total** | **173 topics · 1005 steps** |
+| Special room | 5 topics · 36 steps |
+| **Total** | **178 topics · 1041 steps** |
 
 | | |
 |---|---|
 | Help languages (text) | 8: en, ar, bn, ml, my, sw, fa, tl — every topic, every step |
-| Narration generated | en: 1005 clips · ar: 1005 clips (2010 clips) |
-| Characters sent to ElevenLabs | 108,165 (plus 1,426 for the 3-sentence voice samples) |
-| Audio size | 66.3 MB (mono MP3, 64 kbps) |
+| Narration generated | en: 1041 clips · ar: 1041 clips (2082 clips) |
+| Characters sent to ElevenLabs | 112,855 (plus 1,426 for the 3-sentence voice samples) |
+| Audio size | 69.2 MB (mono MP3, 64 kbps) |
 | Narration still to record | bn, ml, my, sw, fa, tl — in the coming months (ElevenLabs Creator plan, 121,096 characters/month; ~55k characters per language). Until then those languages play with the sentence on screen. |
 | Awaiting native-speaker review | bn (বাংলা), ml (മലയാളം), my (မြန်မာ), sw (Kiswahili), fa (فارسی), tl (Filipino) — all marked `review: true` |
 

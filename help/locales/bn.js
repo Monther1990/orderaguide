@@ -32,14 +32,16 @@ import p28 from '../topics/pos/till-shift/i18n/bn.js';
 import p29 from '../topics/qr/guest-ordering/i18n/bn.js';
 import p30 from '../topics/qr/guest-paying/i18n/bn.js';
 import p31 from '../topics/qr/guest-service/i18n/bn.js';
-import p32 from '../topics/waiter/cars/i18n/bn.js';
-import p33 from '../topics/waiter/collect/i18n/bn.js';
-import p34 from '../topics/waiter/floor/i18n/bn.js';
-import p35 from '../topics/waiter/guest-calls/i18n/bn.js';
-import p36 from '../topics/waiter/ordering/i18n/bn.js';
+import p32 from '../topics/special-room/room-requests/i18n/bn.js';
+import p33 from '../topics/special-room/room-station/i18n/bn.js';
+import p34 from '../topics/waiter/cars/i18n/bn.js';
+import p35 from '../topics/waiter/collect/i18n/bn.js';
+import p36 from '../topics/waiter/floor/i18n/bn.js';
+import p37 from '../topics/waiter/guest-calls/i18n/bn.js';
+import p38 from '../topics/waiter/ordering/i18n/bn.js';
 
-const parts = [p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16, p17, p18, p19, p20, p21, p22, p23, p24, p25, p26, p27, p28, p29, p30, p31, p32, p33, p34, p35, p36];
-const apps = ["admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","kds","kds","pos","pos","pos","pos","qr","qr","qr","waiter","waiter","waiter","waiter","waiter"];
+const parts = [p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16, p17, p18, p19, p20, p21, p22, p23, p24, p25, p26, p27, p28, p29, p30, p31, p32, p33, p34, p35, p36, p37, p38];
+const apps = ["admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","kds","kds","pos","pos","pos","pos","qr","qr","qr","special-room","special-room","waiter","waiter","waiter","waiter","waiter"];
 // Area texts are keyed "<app>.<area>" so areas with the same id in different apps do not clash.
 export default {
   review: true,

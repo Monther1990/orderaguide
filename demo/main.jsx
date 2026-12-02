@@ -9,6 +9,7 @@ const APPS = [
   { app: 'waiter', name: 'Waiter', route: '/waiter/' },
   { app: 'kds', name: 'Kitchen display', route: '/kds/' },
   { app: 'qr', name: 'Guest QR menu', route: '/menu/demo' },
+  { app: 'special-room', name: 'Special room', route: '/special-room/' },
 ];
 
 function Demo() {

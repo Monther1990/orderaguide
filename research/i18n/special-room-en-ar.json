@@ -1,0 +1,394 @@
+{
+ "prnSetup_signingFailed": {
+  "en": "Printing is switched off because requests cannot be signed — an unsigned request would be rejected by QZ.",
+  "ar": "الطباعة موقوفة لأن الطلبات لا يمكن توقيعها — سيرفض QZ أي طلب غير موقّع."
+ },
+ "prnSetup_fingerprint": {
+  "en": "Certificate",
+  "ar": "الشهادة"
+ },
+ "prnSetup_fingerprintHint": {
+  "en": "Compare this with the certificate installed in QZ Tray. They must match exactly.",
+  "ar": "قارنها بالشهادة المثبّتة في QZ Tray — يجب أن تتطابق تماماً."
+ },
+ "prnSetup_notFound": {
+  "en": "not found on this device",
+  "ar": "غير موجودة على هذا الجهاز"
+ },
+ "prnSetup_savedHint": {
+  "en": "Saved on this device. Connect QZ Tray to change it or run a test print.",
+  "ar": "محفوظة على هذا الجهاز. شغّل QZ Tray لتغييرها أو لتجربة الطباعة."
+ },
+ "prnSetup_signed": {
+  "en": "Requests are signed — QZ trusts this site",
+  "ar": "الطلبات موقّعة — QZ يثق بهذا الموقع"
+ },
+ "prnSetup_unsigned": {
+  "en": "Requests are NOT signed, so QZ will ask permission",
+  "ar": "الطلبات غير موقّعة، لذا سيطلب QZ الإذن"
+ },
+ "prnSetup_button": {
+  "en": "Printer",
+  "ar": "الطابعة"
+ },
+ "prnSetup_title": {
+  "en": "This device’s printers",
+  "ar": "طابعات هذا الجهاز"
+ },
+ "prnSetup_intro": {
+  "en": "Assign a printer to each job this device prints. Saved on this device only.",
+  "ar": "حدّد طابعة لكل مهمة يطبعها هذا الجهاز. تُحفظ على هذا الجهاز فقط."
+ },
+ "prnSetup_checking": {
+  "en": "Looking for QZ Tray…",
+  "ar": "جارٍ البحث عن QZ Tray…"
+ },
+ "prnSetup_running": {
+  "en": "QZ Tray is running",
+  "ar": "QZ Tray يعمل"
+ },
+ "prnSetup_missing": {
+  "en": "QZ Tray is not running on this device",
+  "ar": "QZ Tray لا يعمل على هذا الجهاز"
+ },
+ "prnSetup_agentRunning": {
+  "en": "ORDERA print agent is running on this device",
+  "ar": "وكيل ORDERA للطباعة يعمل على هذا الجهاز"
+ },
+ "prnSetup_agentCovers": {
+  "en": "This device prints through the ORDERA print agent — network and USB printers both. QZ Tray is optional; it is only needed to print Arabic on paper.",
+  "ar": "هذا الجهاز يطبع عبر وكيل ORDERA للطباعة — طابعات الشبكة وUSB معاً. QZ Tray اختياري ولا يلزم إلا لطباعة العربية على الورق."
+ },
+ "prnSetup_missingHelp": {
+  "en": "Install QZ Tray on this computer and open it, then press Refresh. Until then printing falls back to the browser dialog.",
+  "ar": "ثبّت QZ Tray على هذا الحاسوب وشغّله، ثم اضغط تحديث. حتى ذلك الحين تُستخدم نافذة طباعة المتصفح."
+ },
+ "prnSetup_refresh": {
+  "en": "Refresh",
+  "ar": "تحديث"
+ },
+ "prnSetup_rdpTitle": {
+  "en": "These are Remote Desktop printers, not this venue’s",
+  "ar": "هذه طابعات سطح مكتب بعيد، وليست طابعات هذا الفرع"
+ },
+ "prnSetup_goneTitle": {
+  "en": "This printer is no longer on this computer",
+  "ar": "لم تعد هذه الطابعة موجودة على هذا الجهاز"
+ },
+ "prnSetup_goneBody": {
+  "en": "It was renamed or removed in Windows. Nothing will print for this job until another one is chosen. If the new name is missing from the list above, press Refresh — and if it is still missing, restart QZ Tray.",
+  "ar": "تم تغيير اسمها أو إزالتها من ويندوز. لن يُطبع شيء لهذه المهمة حتى تختار طابعة أخرى. إن لم يظهر الاسم الجديد في القائمة أعلاه فاضغط تحديث — وإن ظل غائباً فأعد تشغيل QZ Tray."
+ },
+ "prnSetup_clearAssignment": {
+  "en": "Clear it",
+  "ar": "امسحها"
+ },
+ "prnSetup_found": {
+  "en": "Found",
+  "ar": "عُثر على"
+ },
+ "prnSetup_checkedAt": {
+  "en": "checked",
+  "ar": "آخر فحص"
+ },
+ "prnSetup_missingPrinter": {
+  "en": "Just added or renamed a printer in Windows and it is not listed? Press Refresh. If it still does not appear, restart QZ Tray — it reads the printer list once when it starts.",
+  "ar": "أضفت طابعة في ويندوز أو غيّرت اسمها ولا تظهر في القائمة؟ اضغط تحديث. وإن لم تظهر بعدها، أعد تشغيل QZ Tray — فهو يقرأ قائمة الطابعات مرة واحدة عند بدء تشغيله."
+ },
+ "prnSetup_none": {
+  "en": "No printer assigned",
+  "ar": "لم تُحدَّد طابعة"
+ },
+ "prnSetup_test": {
+  "en": "Test print",
+  "ar": "طباعة تجريبية"
+ },
+ "prnSetup_testAr": {
+  "en": "Test Arabic",
+  "ar": "تجربة العربية"
+ },
+ "prnSetup_testing": {
+  "en": "Sending…",
+  "ar": "جارٍ الإرسال…"
+ },
+ "prnSetup_sent": {
+  "en": "Sent to",
+  "ar": "أُرسلت إلى"
+ },
+ "prnSetup_failed": {
+  "en": "Could not print",
+  "ar": "تعذّرت الطباعة"
+ },
+ "prnSetup_noPrinters": {
+  "en": "QZ Tray is running but reports no installed printers.",
+  "ar": "QZ Tray يعمل لكنه لا يجد أي طابعة مثبّتة."
+ },
+ "prnSetup_useDefault": {
+  "en": "Use this device’s default",
+  "ar": "استخدم الطابعة الافتراضية لهذا الجهاز"
+ },
+ "brand": {
+  "en": "ORDERA",
+  "ar": "أوردرا"
+ },
+ "appName": {
+  "en": "Special room",
+  "ar": "الغرفة الخاصة"
+ },
+ "appNameShort": {
+  "en": "SPECIAL ROOM",
+  "ar": "الغرفة الخاصة"
+ },
+ "waitingCount": {
+  "en": "{n} waiting",
+  "ar": "{n} بالانتظار"
+ },
+ "modeScreen": {
+  "en": "Screen",
+  "ar": "الشاشة"
+ },
+ "modeBoth": {
+  "en": "Screen + Print",
+  "ar": "شاشة وطباعة"
+ },
+ "modePrint": {
+  "en": "Print only",
+  "ar": "طباعة فقط"
+ },
+ "modeHint": {
+  "en": "How this device handles requests",
+  "ar": "كيف يتعامل هذا الجهاز مع الطلبات"
+ },
+ "sound": {
+  "en": "Sound",
+  "ar": "الصوت"
+ },
+ "muted": {
+  "en": "Muted",
+  "ar": "صامت"
+ },
+ "live": {
+  "en": "Live",
+  "ar": "متصل"
+ },
+ "reconnecting": {
+  "en": "Reconnecting",
+  "ar": "جارٍ إعادة الاتصال"
+ },
+ "signOutShort": {
+  "en": "Out",
+  "ar": "خروج"
+ },
+ "enableSound": {
+  "en": "🔔 Tap once to enable sound alerts",
+  "ar": "🔔 اضغط مرة واحدة لتفعيل التنبيهات الصوتية"
+ },
+ "sourceQr": {
+  "en": "Guest",
+  "ar": "ضيف"
+ },
+ "sourcePos": {
+  "en": "Till",
+  "ar": "الكاشير"
+ },
+ "sourceWaiter": {
+  "en": "Waiter",
+  "ar": "النادل"
+ },
+ "sourceOrderItem": {
+  "en": "Order",
+  "ar": "طلب"
+ },
+ "serverUnreachable": {
+  "en": "Couldn’t reach the server.",
+  "ar": "تعذّر الوصول إلى الخادم."
+ },
+ "retry": {
+  "en": "Retry",
+  "ar": "إعادة المحاولة"
+ },
+ "queueEmpty": {
+  "en": "Nothing waiting. The room is clear.",
+  "ar": "لا يوجد شيء بالانتظار. الغرفة خالية."
+ },
+ "printerStation": {
+  "en": "Printer station — tickets print automatically as they arrive.",
+  "ar": "محطة طباعة — تُطبع التذاكر تلقائياً فور وصولها."
+ },
+ "table": {
+  "en": "Table {n}",
+  "ar": "طاولة {n}"
+ },
+ "printed": {
+  "en": "printed",
+  "ar": "طُبعت"
+ },
+ "printAgain": {
+  "en": "Print again",
+  "ar": "طباعة مرة أخرى"
+ },
+ "printAgainHint": {
+  "en": "Print this ticket again",
+  "ar": "إعادة طباعة هذه التذكرة"
+ },
+ "reprinting": {
+  "en": "Reprinting…",
+  "ar": "جارٍ إعادة الطباعة…"
+ },
+ "printFailed": {
+  "en": "That ticket did not print — check the printer, then reprint.",
+  "ar": "لم تُطبع هذه التذكرة — تحقق من الطابعة ثم أعد الطباعة."
+ },
+ "minutes": {
+  "en": "{n} min",
+  "ar": "{n} دقيقة"
+ },
+ "statusWaiting": {
+  "en": "waiting",
+  "ar": "بالانتظار"
+ },
+ "statusPreparing": {
+  "en": "in progress",
+  "ar": "قيد التحضير"
+ },
+ "start": {
+  "en": "Start",
+  "ar": "ابدأ"
+ },
+ "done": {
+  "en": "Done",
+  "ar": "تم"
+ },
+ "listSeparator": {
+  "en": ", ",
+  "ar": "، "
+ },
+ "email": {
+  "en": "Email",
+  "ar": "البريد الإلكتروني"
+ },
+ "password": {
+  "en": "Password",
+  "ar": "كلمة المرور"
+ },
+ "signIn": {
+  "en": "Sign in",
+  "ar": "تسجيل الدخول"
+ },
+ "signOut": {
+  "en": "Sign out",
+  "ar": "تسجيل الخروج"
+ },
+ "backToPasscode": {
+  "en": "Back to passcode",
+  "ar": "العودة إلى رمز الدخول"
+ },
+ "welcomeBack": {
+  "en": "Welcome back",
+  "ar": "أهلاً بعودتك"
+ },
+ "welcomeBackNamed": {
+  "en": "Welcome back, {name}",
+  "ar": "أهلاً بعودتك، {name}"
+ },
+ "enterPasscode": {
+  "en": "Enter your {n}-digit passcode",
+  "ar": "أدخل رمز الدخول المكوّن من {n} أرقام"
+ },
+ "lockedTryIn": {
+  "en": "Locked — try again in {time}",
+  "ar": "مقفل — أعد المحاولة خلال {time}"
+ },
+ "wrongPasscode": {
+  "en": "Wrong passcode.",
+  "ar": "رمز الدخول غير صحيح."
+ },
+ "digitsEntered": {
+  "en": "{a} of {b} digits entered",
+  "ar": "{a} من {b} أرقام"
+ },
+ "deleteDigit": {
+  "en": "Delete",
+  "ar": "حذف"
+ },
+ "forgotPasscode": {
+  "en": "Don’t remember your passcode? Click here",
+  "ar": "لا تتذكر رمز الدخول؟ اضغط هنا"
+ },
+ "notInPlanTitle": {
+  "en": "{app} isn’t part of this plan",
+  "ar": "{app} غير مشمولة في باقتك"
+ },
+ "notInPlanBody": {
+  "en": "Your subscription doesn’t include the {app} app. Contact your provider to add it to your package.",
+  "ar": "اشتراكك لا يشمل تطبيق {app}. تواصل مع مزوّد الخدمة لإضافته إلى باقتك."
+ },
+ "maintenanceTitle": {
+  "en": "Offline shortly",
+  "ar": "غير متاح مؤقتاً"
+ },
+ "maintenanceBody": {
+  "en": "This account is temporarily offline. Please check back soon.",
+  "ar": "هذا الحساب غير متاح مؤقتاً. يرجى المحاولة بعد قليل."
+ },
+ "cancel": {
+  "en": "Cancel",
+  "ar": "إلغاء"
+ },
+ "errorTitle": {
+  "en": "Something went sideways.",
+  "ar": "حدث خطأ غير متوقع."
+ },
+ "errorBody": {
+  "en": "The screen hit an unexpected snag. A reload usually sets it right.",
+  "ar": "واجهت الشاشة مشكلة غير متوقعة. عادةً ما يحلّ التحديث المشكلة."
+ },
+ "reload": {
+  "en": "Reload",
+  "ar": "تحديث الصفحة"
+ },
+ "updateReady": {
+  "en": "A new version is ready.",
+  "ar": "يتوفر إصدار جديد."
+ },
+ "updateReadyBlocked": {
+  "en": "Update ready —",
+  "ar": "التحديث جاهز —"
+ },
+ "refreshNow": {
+  "en": "Refresh now",
+  "ar": "حدّث الآن"
+ },
+ "updating": {
+  "en": "Updating…",
+  "ar": "جارٍ التحديث…"
+ },
+ "dismissNotice": {
+  "en": "Dismiss this notice",
+  "ar": "إخفاء هذا الإشعار"
+ },
+ "dismissHint": {
+  "en": "Dismiss — the notice returns next time the app starts",
+  "ar": "إخفاء — سيظهر الإشعار مجدداً عند تشغيل التطبيق"
+ },
+ "dayMode": {
+  "en": "Day mode",
+  "ar": "الوضع النهاري"
+ },
+ "nightMode": {
+  "en": "Night mode",
+  "ar": "الوضع الليلي"
+ },
+ "switchToDay": {
+  "en": "Switch to Day mode",
+  "ar": "التبديل إلى الوضع النهاري"
+ },
+ "switchToNight": {
+  "en": "Switch to Night mode",
+  "ar": "التبديل إلى الوضع الليلي"
+ },
+ "languageName": {
+  "en": "English",
+  "ar": "العربية"
+ }
+}
