@@ -24,6 +24,20 @@ import * as settings from './admin/settings/index.js';
 import * as zones from './admin/zones/index.js';
 import * as launch from './admin/launch/index.js';
 import * as onboarding from './admin/onboarding/index.js';
+import * as posOrders from './pos/till-orders/index.js';
+import * as posPayment from './pos/till-payment/index.js';
+import * as posShift from './pos/till-shift/index.js';
+import * as posExtras from './pos/till-extras/index.js';
+import * as kdsTickets from './kds/tickets/index.js';
+import * as kdsStation from './kds/station/index.js';
+import * as waiterFloor from './waiter/floor/index.js';
+import * as waiterOrdering from './waiter/ordering/index.js';
+import * as waiterCalls from './waiter/guest-calls/index.js';
+import * as waiterCars from './waiter/cars/index.js';
+import * as waiterCollect from './waiter/collect/index.js';
+import * as qrOrdering from './qr/guest-ordering/index.js';
+import * as qrPaying from './qr/guest-paying/index.js';
+import * as qrService from './qr/guest-service/index.js';
 
 const MODULES = [
   ['admin', dashboard],
@@ -49,6 +63,20 @@ const MODULES = [
   ['admin', settings],
   ['admin', launch],
   ['admin', onboarding],
+  ['pos', posShift],
+  ['pos', posOrders],
+  ['pos', posPayment],
+  ['pos', posExtras],
+  ['kds', kdsTickets],
+  ['kds', kdsStation],
+  ['waiter', waiterFloor],
+  ['waiter', waiterOrdering],
+  ['waiter', waiterCalls],
+  ['waiter', waiterCars],
+  ['waiter', waiterCollect],
+  ['qr', qrOrdering],
+  ['qr', qrPaying],
+  ['qr', qrService],
 ];
 
 export const AREAS = Object.fromEntries(MODULES.map(([app, m]) => [`${app}.${m.area.id}`, m.area]));

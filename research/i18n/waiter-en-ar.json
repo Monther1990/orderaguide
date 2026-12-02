@@ -1,0 +1,1322 @@
+{
+ "osysApps": {
+  "en": "Delivery apps",
+  "ar": "تطبيقات التوصيل"
+ },
+ "osysNewOrderNamed": {
+  "en": "+ New {p} order",
+  "ar": "+ طلب {p} جديد"
+ },
+ "osysTitleNamed": {
+  "en": "New {p} order",
+  "ar": "طلب {p} جديد"
+ },
+ "osysTodayNamed": {
+  "en": "{p} orders today · {n}",
+  "ar": "طلبات {p} اليوم · {n}"
+ },
+ "offerLine": {
+  "en": "Seasonal offer",
+  "ar": "عرض موسمي"
+ },
+ "loyRewardRemove": {
+  "en": "Remove",
+  "ar": "إزالة"
+ },
+ "loyRewardRemoveTitle": {
+  "en": "Remove the loyalty reward?",
+  "ar": "إزالة مكافأة الولاء؟"
+ },
+ "loyRewardRemoveBody": {
+  "en": "The {amount} reward comes off this bill and goes back to the guest's card, so they can use it another time. The bill goes up by that amount.",
+  "ar": "تُزال المكافأة ({amount}) من هذه الفاتورة وتعود إلى بطاقة الضيف ليستخدمها في زيارة أخرى، ويزيد المبلغ المطلوب بالقيمة نفسها."
+ },
+ "brand": {
+  "en": "ORDERA",
+  "ar": "أوردرا"
+ },
+ "appName": {
+  "en": "Waiter",
+  "ar": "النادل"
+ },
+ "tabTables": {
+  "en": "Tables",
+  "ar": "الطاولات"
+ },
+ "tabMap": {
+  "en": "Map",
+  "ar": "المخطط"
+ },
+ "tabCurbside": {
+  "en": "Curbside",
+  "ar": "السيارات"
+ },
+ "tabCalls": {
+  "en": "Calls",
+  "ar": "النداءات"
+ },
+ "tabOrders": {
+  "en": "Orders",
+  "ar": "الطلبات"
+ },
+ "tabMenu": {
+  "en": "Menu",
+  "ar": "القائمة"
+ },
+ "sections": {
+  "en": "Sections",
+  "ar": "الأقسام"
+ },
+ "live": {
+  "en": "Live",
+  "ar": "متصل"
+ },
+ "reconnecting": {
+  "en": "Reconnecting",
+  "ar": "جارٍ إعادة الاتصال"
+ },
+ "signOutShort": {
+  "en": "Out",
+  "ar": "خروج"
+ },
+ "billRequested": {
+  "en": "Bill requested",
+  "ar": "طلب الفاتورة"
+ },
+ "waiterCalled": {
+  "en": "Waiter called",
+  "ar": "طلب النادل"
+ },
+ "tableEvent": {
+  "en": "Table {table} — {label}",
+  "ar": "طاولة {table} — {label}"
+ },
+ "someoneOnTheWay": {
+  "en": "A team member is on the way.",
+  "ar": "أحد الموظفين في الطريق."
+ },
+ "tableCallingNote": {
+  "en": "Table {table} · “{note}”",
+  "ar": "طاولة {table} · \"{note}\""
+ },
+ "tableCalling": {
+  "en": "Table {table} is calling",
+  "ar": "طاولة {table} تناديك"
+ },
+ "orderReady": {
+  "en": "Order ready",
+  "ar": "طلب جاهز"
+ },
+ "orderReadyBody": {
+  "en": "An order is ready to deliver.",
+  "ar": "هناك طلب جاهز للتقديم."
+ },
+ "newOrder": {
+  "en": "New order",
+  "ar": "طلب جديد"
+ },
+ "newOrderTable": {
+  "en": "New order — table {table}",
+  "ar": "طلب جديد — طاولة {table}"
+ },
+ "newOrderBody": {
+  "en": "A guest just ordered.",
+  "ar": "قام ضيف بالطلب للتو."
+ },
+ "minutesShort": {
+  "en": "{n} min",
+  "ar": "{n} دقيقة"
+ },
+ "dotBill": {
+  "en": " · bill",
+  "ar": " · فاتورة"
+ },
+ "dotCalling": {
+  "en": " · calling",
+  "ar": " · تنادي"
+ },
+ "tableFreeHint": {
+  "en": "The table is free — start an order below.",
+  "ar": "الطاولة متاحة — ابدأ طلباً بالأسفل."
+ },
+ "nothingOrdered": {
+  "en": "Nothing ordered on this table yet.",
+  "ar": "لم يُطلب شيء على هذه الطاولة بعد."
+ },
+ "newOrderBtn": {
+  "en": "New order",
+  "ar": "طلب جديد"
+ },
+ "requestBill": {
+  "en": "Request bill",
+  "ar": "طلب الفاتورة"
+ },
+ "held": {
+  "en": "held",
+  "ar": "مؤجّل"
+ },
+ "servedTick": {
+  "en": "served ✓",
+  "ar": "قُدّم ✓"
+ },
+ "paidCash": {
+  "en": "paid · cash ✓",
+  "ar": "مدفوع · نقداً ✓"
+ },
+ "paidCard": {
+  "en": "paid · card ✓",
+  "ar": "مدفوع · بطاقة ✓"
+ },
+ "orderVoid": {
+  "en": "void",
+  "ar": "ملغي"
+ },
+ "orderStatusPending": {
+  "en": "pending",
+  "ar": "قيد الانتظار"
+ },
+ "orderStatusPreparing": {
+  "en": "preparing",
+  "ar": "قيد التحضير"
+ },
+ "orderStatusReady": {
+  "en": "ready",
+  "ar": "جاهز"
+ },
+ "orderStatusServed": {
+  "en": "served",
+  "ar": "قُدّم"
+ },
+ "emailCodeToRedeem": {
+  "en": "Email a code to redeem {n} pts",
+  "ar": "أرسل رمزاً بالبريد لاستبدال {n} نقطة"
+ },
+ "redeemPts": {
+  "en": "Redeem {n} pts",
+  "ar": "استبدل {n} نقطة"
+ },
+ "morePtsToRedeem": {
+  "en": "{n} more pts to redeem",
+  "ar": "تحتاج {n} نقطة إضافية للاستبدال"
+ },
+ "tablesUnreachable": {
+  "en": "Couldn’t load your tables.",
+  "ar": "تعذّر تحميل طاولاتك."
+ },
+ "retry": {
+  "en": "Retry",
+  "ar": "إعادة المحاولة"
+ },
+ "unassignedBranch": {
+  "en": "Unassigned",
+  "ar": "غير محدد"
+ },
+ "free": {
+  "en": "free",
+  "ar": "متاحة"
+ },
+ "booked": {
+  "en": "Booked",
+  "ar": "محجوزة"
+ },
+ "unconfirmed": {
+  "en": "unconfirmed",
+  "ar": "غير مؤكدة"
+ },
+ "paxSuffix": {
+  "en": " · {n} pax",
+  "ar": " · {n} ضيف"
+ },
+ "guests_1": {
+  "en": "1 guest",
+  "ar": "ضيف واحد"
+ },
+ "tableFreed": {
+  "en": "Table freed.",
+  "ar": "تم إخلاء الطاولة."
+ },
+ "reservationCancelled": {
+  "en": "Reservation cancelled.",
+  "ar": "أُلغي الحجز."
+ },
+ "addCovers": {
+  "en": "Add covers",
+  "ar": "إضافة ضيوف"
+ },
+ "seatGuests": {
+  "en": "Seat guests",
+  "ar": "إجلاس الضيوف"
+ },
+ "freeTable": {
+  "en": "Free table",
+  "ar": "إخلاء الطاولة"
+ },
+ "freeing": {
+  "en": "Freeing…",
+  "ar": "جارٍ الإخلاء…"
+ },
+ "paymentComplete": {
+  "en": "Payment complete ✓",
+  "ar": "اكتمل الدفع ✓"
+ },
+ "paymentCompleteOnline": {
+  "en": "Payment complete · paid online ✓",
+  "ar": "اكتمل الدفع · إلكترونياً ✓"
+ },
+ "confirmFreeTitle": {
+  "en": "Food isn’t ready yet — free the table?",
+  "ar": "الطعام لم يجهز بعد — هل تريد إخلاء الطاولة؟"
+ },
+ "confirmFreeAction": {
+  "en": "Free table anyway",
+  "ar": "إخلاء الطاولة على أي حال"
+ },
+ "confirmCancelResTitle": {
+  "en": "Cancel this reservation?",
+  "ar": "إلغاء هذا الحجز؟"
+ },
+ "confirmCancelResAction": {
+  "en": "Cancel reservation",
+  "ar": "إلغاء الحجز"
+ },
+ "selectItem": {
+  "en": "Select item",
+  "ar": "اختيار الصنف"
+ },
+ "deselectItem": {
+  "en": "Deselect item",
+  "ar": "إلغاء اختيار الصنف"
+ },
+ "loyalty": {
+  "en": "Loyalty",
+  "ar": "الولاء"
+ },
+ "member": {
+  "en": "Member",
+  "ar": "عضو"
+ },
+ "freeItemReady": {
+  "en": "Free item ready — add a punch-card item to this order first",
+  "ar": "صنف مجاني جاهز — أضف صنفاً من بطاقة الأختام إلى هذا الطلب أولاً"
+ },
+ "resendCode": {
+  "en": "Resend code to guest’s email",
+  "ar": "إعادة إرسال الرمز إلى بريد الضيف"
+ },
+ "redeemCodePlaceholder": {
+  "en": "6-digit code from the guest",
+  "ar": "الرمز المكوّن من 6 أرقام من الضيف"
+ },
+ "redeemCodeLabel": {
+  "en": "Loyalty redemption code",
+  "ar": "رمز استبدال الولاء"
+ },
+ "earnsPoints": {
+  "en": "Earns points on payment",
+  "ar": "يكسب نقاطاً عند الدفع"
+ },
+ "email": {
+  "en": "Email",
+  "ar": "البريد الإلكتروني"
+ },
+ "phone": {
+  "en": "Phone",
+  "ar": "رقم الجوال"
+ },
+ "nameOptional": {
+  "en": "Name (optional)",
+  "ar": "الاسم (اختياري)"
+ },
+ "phoneOptional": {
+  "en": "Phone (optional)",
+  "ar": "رقم الجوال (اختياري)"
+ },
+ "callTypeBill": {
+  "en": "Bill",
+  "ar": "الفاتورة"
+ },
+ "callTypeWaiter": {
+  "en": "Waiter",
+  "ar": "النادل"
+ },
+ "agoNow": {
+  "en": "now",
+  "ar": "الآن"
+ },
+ "agoMinutes": {
+  "en": "{n} min ago",
+  "ar": "قبل {n} دقيقة"
+ },
+ "callStatusPending": {
+  "en": "pending",
+  "ar": "قيد الانتظار"
+ },
+ "callStatusAcknowledged": {
+  "en": "on the way",
+  "ar": "في الطريق"
+ },
+ "callStatusResolved": {
+  "en": "resolved",
+  "ar": "تم"
+ },
+ "onMyWay": {
+  "en": "On my way",
+  "ar": "أنا في الطريق"
+ },
+ "resolveCall": {
+  "en": "Resolve",
+  "ar": "إنهاء"
+ },
+ "callsUnreachable": {
+  "en": "Couldn’t load calls.",
+  "ar": "تعذّر تحميل النداءات."
+ },
+ "ordersUnreachable": {
+  "en": "Couldn’t load ready orders.",
+  "ar": "تعذّر تحميل الطلبات الجاهزة."
+ },
+ "menuUnreachable": {
+  "en": "Couldn’t load the menu.",
+  "ar": "تعذّر تحميل القائمة."
+ },
+ "mapUnreachable": {
+  "en": "Couldn’t load the floor map.",
+  "ar": "تعذّر تحميل مخطط الصالة."
+ },
+ "noFloorMap": {
+  "en": "No floor map yet.",
+  "ar": "لا يوجد مخطط للصالة بعد."
+ },
+ "searchPlaceholder": {
+  "en": "Search…",
+  "ar": "بحث…"
+ },
+ "delivered": {
+  "en": "Delivered.",
+  "ar": "تم التقديم."
+ },
+ "deliver": {
+  "en": "Deliver",
+  "ar": "تقديم"
+ },
+ "deliveredToCar": {
+  "en": "Delivered to car",
+  "ar": "سُلّم إلى السيارة"
+ },
+ "deliveredToCarToast": {
+  "en": "Delivered to car.",
+  "ar": "سُلّم إلى السيارة."
+ },
+ "curbNoCars": {
+  "en": "No cars waiting.",
+  "ar": "لا توجد سيارات بالانتظار."
+ },
+ "curbReady": {
+  "en": "READY",
+  "ar": "جاهز"
+ },
+ "curbPreparing": {
+  "en": "preparing",
+  "ar": "قيد التحضير"
+ },
+ "curbOpen": {
+  "en": "open",
+  "ar": "مفتوح"
+ },
+ "curbsideUnreachable": {
+  "en": "Couldn’t load curbside.",
+  "ar": "تعذّر تحميل طلبات السيارات."
+ },
+ "orderCancelled": {
+  "en": "Order cancelled.",
+  "ar": "أُلغي الطلب."
+ },
+ "paidTick": {
+  "en": "paid ✓",
+  "ar": "مدفوع ✓"
+ },
+ "unpaid": {
+  "en": "unpaid",
+  "ar": "غير مدفوع"
+ },
+ "confirmCancelOrderTitle": {
+  "en": "Cancel order?",
+  "ar": "إلغاء الطلب؟"
+ },
+ "confirmCancelOrderBody": {
+  "en": "The order is voided with a reason and shows in the Void report.",
+  "ar": "سيُلغى الطلب مع ذكر السبب وسيظهر في تقرير الإلغاءات."
+ },
+ "confirmCancelOrderBodyPass": {
+  "en": "Cancelling needs a manager passcode and a reason. It’s logged in the Void report.",
+  "ar": "يتطلب الإلغاء رمز مدير وسبباً، ويُسجّل في تقرير الإلغاءات."
+ },
+ "confirmCancelOrderAction": {
+  "en": "Cancel order",
+  "ar": "إلغاء الطلب"
+ },
+ "sentToKitchen": {
+  "en": "Sent to kitchen.",
+  "ar": "أُرسل إلى المطبخ."
+ },
+ "close": {
+  "en": "Close",
+  "ar": "إغلاق"
+ },
+ "searchMenu": {
+  "en": "Search the menu…",
+  "ar": "ابحث في القائمة…"
+ },
+ "allCategories": {
+  "en": "All",
+  "ar": "الكل"
+ },
+ "decrease": {
+  "en": "Decrease",
+  "ar": "إنقاص"
+ },
+ "increase": {
+  "en": "Increase",
+  "ar": "زيادة"
+ },
+ "kitchenNote": {
+  "en": "Note for the kitchen…",
+  "ar": "ملاحظة للمطبخ…"
+ },
+ "tapDishes": {
+  "en": "Tap dishes to add",
+  "ar": "اضغط على الأصناف لإضافتها"
+ },
+ "reviewOrder": {
+  "en": "Review order",
+  "ar": "مراجعة الطلب"
+ },
+ "backToMenu": {
+  "en": "Back to menu",
+  "ar": "العودة إلى القائمة"
+ },
+ "total": {
+  "en": "Total",
+  "ar": "الإجمالي"
+ },
+ "subtotal": {
+  "en": "Subtotal",
+  "ar": "المجموع الفرعي"
+ },
+ "serviceCharge": {
+  "en": "Service",
+  "ar": "رسوم الخدمة"
+ },
+ "tax": {
+  "en": "Tax",
+  "ar": "الضريبة"
+ },
+ "discount": {
+  "en": "Discount",
+  "ar": "الخصم"
+ },
+ "loyaltyReward": {
+  "en": "Loyalty reward",
+  "ar": "مكافأة الولاء"
+ },
+ "tip": {
+  "en": "Tip",
+  "ar": "الإكرامية"
+ },
+ "deliveryFee": {
+  "en": "Delivery fee",
+  "ar": "رسوم التوصيل"
+ },
+ "paid": {
+  "en": "Paid",
+  "ar": "المدفوع"
+ },
+ "outstanding": {
+  "en": "Outstanding",
+  "ar": "المتبقي"
+ },
+ "paymentCollected": {
+  "en": "Payment collected.",
+  "ar": "تم استلام الدفعة."
+ },
+ "tendered": {
+  "en": "Tendered",
+  "ar": "المبلغ المستلم"
+ },
+ "change": {
+  "en": "Change",
+  "ar": "الباقي"
+ },
+ "processing": {
+  "en": "Processing…",
+  "ar": "جارٍ المعالجة…"
+ },
+ "saving": {
+  "en": "Saving…",
+  "ar": "جارٍ الحفظ…"
+ },
+ "cash": {
+  "en": "Cash",
+  "ar": "نقداً"
+ },
+ "card": {
+  "en": "Card",
+  "ar": "بطاقة"
+ },
+ "collect": {
+  "en": "Collect",
+  "ar": "تحصيل"
+ },
+ "splitBill": {
+  "en": "Split bill",
+  "ar": "تقسيم الفاتورة"
+ },
+ "splitSelected": {
+  "en": "Split selected",
+  "ar": "تقسيم المحدد"
+ },
+ "splitHowMany": {
+  "en": "Tap how many ways to split",
+  "ar": "اضغط لاختيار عدد أجزاء التقسيم"
+ },
+ "splitCancel": {
+  "en": "Cancel the split — collect normally",
+  "ar": "إلغاء التقسيم — التحصيل بالطريقة المعتادة"
+ },
+ "reasonPlaceholder": {
+  "en": "e.g. guest changed their mind, sent back, 86’d…",
+  "ar": "مثال: غيّر الضيف رأيه، أُعيد الصنف، نفد…"
+ },
+ "managerPasscode": {
+  "en": "Manager passcode",
+  "ar": "رمز المدير"
+ },
+ "managerPasscodePlaceholder": {
+  "en": "4–6 digit code from a manager",
+  "ar": "رمز من 4 إلى 6 أرقام من المدير"
+ },
+ "managerPasscodeLabel": {
+  "en": "Manager void passcode",
+  "ar": "رمز المدير للإلغاء"
+ },
+ "scanLoyaltyCard": {
+  "en": "Scan loyalty card",
+  "ar": "مسح بطاقة الولاء"
+ },
+ "cameraUnavailable": {
+  "en": "Camera unavailable",
+  "ar": "الكاميرا غير متاحة"
+ },
+ "startingCamera": {
+  "en": "Starting camera…",
+  "ar": "جارٍ تشغيل الكاميرا…"
+ },
+ "pointCamera": {
+  "en": "Point the camera at the QR on the member’s card.",
+  "ar": "وجّه الكاميرا نحو رمز QR على بطاقة العضو."
+ },
+ "guestsAtTable": {
+  "en": "Guests at this table",
+  "ar": "عدد الضيوف على هذه الطاولة"
+ },
+ "howManyGuests": {
+  "en": "How many guests?",
+  "ar": "كم عدد الضيوف؟"
+ },
+ "seatThisTable": {
+  "en": "Seat this table",
+  "ar": "إجلاس على هذه الطاولة"
+ },
+ "save": {
+  "en": "Save",
+  "ar": "حفظ"
+ },
+ "seatTable": {
+  "en": "Seat table",
+  "ar": "إجلاس"
+ },
+ "paxOffline": {
+  "en": "Offline — guest count saved locally and will sync when the connection returns.",
+  "ar": "غير متصل — حُفظ عدد الضيوف على الجهاز وسيُزامَن عند عودة الاتصال."
+ },
+ "tableNumber": {
+  "en": "Table {n}",
+  "ar": "طاولة {n}"
+ },
+ "thirteenOrMore": {
+  "en": "13 or more",
+  "ar": "13 أو أكثر"
+ },
+ "clear": {
+  "en": "Clear",
+  "ar": "مسح"
+ },
+ "addGuestDetails": {
+  "en": "+ Add guest name or phone",
+  "ar": "+ إضافة اسم الضيف أو رقمه"
+ },
+ "skip": {
+  "en": "Skip",
+  "ar": "تخطٍ"
+ },
+ "installIntroMac": {
+  "en": "Safari installs apps from its File menu — it has no install button of its own. This needs Safari 17 or later.",
+  "ar": "يثبّت سفاري التطبيقات من قائمة File — ولا يملك زر تثبيت خاصاً به. يتطلب سفاري 17 أو أحدث."
+ },
+ "installIntroIos": {
+  "en": "Safari and iPhone browsers have no install button — apps are added from the Share menu.",
+  "ar": "لا يوجد زر تثبيت في متصفحات الآيفون — تُضاف التطبيقات من قائمة المشاركة."
+ },
+ "installStepShare": {
+  "en": "Share",
+  "ar": "مشاركة"
+ },
+ "installStepAdd": {
+  "en": "Add",
+  "ar": "إضافة"
+ },
+ "installTap": {
+  "en": "Tap ",
+  "ar": "اضغط "
+ },
+ "installMenuInSafari": {
+  "en": " menu in Safari.",
+  "ar": " في سفاري."
+ },
+ "installMenuInBrowser": {
+  "en": " menu in your browser.",
+  "ar": " في متصفحك."
+ },
+ "installInToolbar": {
+  "en": " in the Safari toolbar.",
+  "ar": " في شريط أدوات سفاري."
+ },
+ "installUseSafari": {
+  "en": "If you cannot find it, open this page in",
+  "ar": "إذا لم تجده، افتح هذه الصفحة في"
+ },
+ "installUseSafariTail": {
+  "en": "— on iPhone and iPad it is the most reliable way to install an app.",
+  "ar": "— فهو الأكثر موثوقية لتثبيت التطبيقات على الآيفون والآيباد."
+ },
+ "installBenefit": {
+  "en": "It then opens full-screen, and call alerts arrive even when it is in the background.",
+  "ar": "سيفتح عندها بملء الشاشة، وستصلك تنبيهات النداء حتى وهو في الخلفية."
+ },
+ "installTitleDock": {
+  "en": "Add Waiter to the Dock",
+  "ar": "إضافة تطبيق النادل إلى الشريط"
+ },
+ "installTitleHome": {
+  "en": "Add Waiter to the home screen",
+  "ar": "إضافة تطبيق النادل إلى الشاشة الرئيسية"
+ },
+ "installOpenIn": {
+  "en": "Open the ",
+  "ar": "افتح "
+ },
+ "installChoose": {
+  "en": "Choose ",
+  "ar": "اختر "
+ },
+ "installAddToDock": {
+  "en": "Add to Dock",
+  "ar": "إضافة إلى الشريط"
+ },
+ "installNameIt": {
+  "en": "Name it and click ",
+  "ar": "سمِّه ثم اضغط "
+ },
+ "installScrollTo": {
+  "en": "Scroll to ",
+  "ar": "مرِّر إلى "
+ },
+ "installAddToHome": {
+  "en": "Add to Home Screen",
+  "ar": "إضافة إلى الشاشة الرئيسية"
+ },
+ "installCta": {
+  "en": "Install Waiter on this device",
+  "ar": "ثبّت تطبيق النادل على هذا الجهاز"
+ },
+ "installHowTo": {
+  "en": "How to install Waiter on this device",
+  "ar": "كيفية تثبيت تطبيق النادل على هذا الجهاز"
+ },
+ "password": {
+  "en": "Password",
+  "ar": "كلمة المرور"
+ },
+ "signIn": {
+  "en": "Sign in",
+  "ar": "تسجيل الدخول"
+ },
+ "signOut": {
+  "en": "Sign out",
+  "ar": "تسجيل الخروج"
+ },
+ "backToPasscode": {
+  "en": "Back to passcode",
+  "ar": "العودة إلى رمز الدخول"
+ },
+ "welcomeBack": {
+  "en": "Welcome back",
+  "ar": "أهلاً بعودتك"
+ },
+ "welcomeBackNamed": {
+  "en": "Welcome back, {name}",
+  "ar": "أهلاً بعودتك، {name}"
+ },
+ "enterPasscode": {
+  "en": "Enter your {n}-digit passcode",
+  "ar": "أدخل رمز الدخول المكوّن من {n} أرقام"
+ },
+ "lockedTryIn": {
+  "en": "Locked — try again in {time}",
+  "ar": "مقفل — أعد المحاولة خلال {time}"
+ },
+ "wrongPasscode": {
+  "en": "Wrong passcode.",
+  "ar": "رمز الدخول غير صحيح."
+ },
+ "digitsEntered": {
+  "en": "{a} of {b} digits entered",
+  "ar": "{a} من {b} أرقام"
+ },
+ "deleteDigit": {
+  "en": "Delete",
+  "ar": "حذف"
+ },
+ "forgotPasscode": {
+  "en": "Don’t remember your passcode? Click here",
+  "ar": "لا تتذكر رمز الدخول؟ اضغط هنا"
+ },
+ "notInPlanTitle": {
+  "en": "{app} isn’t part of this plan",
+  "ar": "{app} غير مشمول في باقتك"
+ },
+ "notInPlanBody": {
+  "en": "Your subscription doesn’t include the {app} app. Contact your provider to add it to your package.",
+  "ar": "اشتراكك لا يشمل تطبيق {app}. تواصل مع مزوّد الخدمة لإضافته إلى باقتك."
+ },
+ "maintenanceTitle": {
+  "en": "Offline shortly",
+  "ar": "غير متاح مؤقتاً"
+ },
+ "maintenanceBody": {
+  "en": "This account is temporarily offline. Please check back soon.",
+  "ar": "هذا الحساب غير متاح مؤقتاً. يرجى المحاولة بعد قليل."
+ },
+ "mlAcknowledge": {
+  "en": "Acknowledge",
+  "ar": "استلام"
+ },
+ "mlAddMore": {
+  "en": "Add more",
+  "ar": "إضافة المزيد"
+ },
+ "mlAddOrder": {
+  "en": "Add order",
+  "ar": "إضافة طلب"
+ },
+ "mlAllQuiet": {
+  "en": "All quiet on the floor.",
+  "ar": "لا توجد نداءات في الصالة."
+ },
+ "mlCardFullRedeem": {
+  "en": "Card full — redeem FREE item",
+  "ar": "البطاقة ممتلئة — استبدل الصنف المجاني"
+ },
+ "mlChooseSeated": {
+  "en": "Choose how many are sitting here to carry on to the menu.",
+  "ar": "اختر عدد الجالسين هنا للمتابعة إلى القائمة."
+ },
+ "mlCloseDay": {
+  "en": "Close day",
+  "ar": "إقفال اليوم"
+ },
+ "mlCloseShift": {
+  "en": "Close shift",
+  "ar": "إغلاق الوردية"
+ },
+ "mlCollectPayment": {
+  "en": "Collect payment",
+  "ar": "تحصيل الدفعة"
+ },
+ "mlDayTotalsFailed": {
+  "en": "Couldn’t load today’s totals — the day close needs the server.",
+  "ar": "تعذّر تحميل إجماليات اليوم — يتطلب إقفال اليوم اتصالاً بالخادم."
+ },
+ "mlCountDrawer": {
+  "en": "Count the drawer before taking the first order.",
+  "ar": "عُدّ الدرج قبل استلام أول طلب."
+ },
+ "mlCountedCash": {
+  "en": "Counted cash",
+  "ar": "النقد المعدود"
+ },
+ "mlEditOrder": {
+  "en": "Edit order",
+  "ar": "تعديل الطلب"
+ },
+ "mlGotIt": {
+  "en": "Got it",
+  "ar": "حسناً"
+ },
+ "mlKitchenPreparing": {
+  "en": "Kitchen is still preparing this order.",
+  "ar": "ما زال المطبخ يحضّر هذا الطلب."
+ },
+ "mlNewOrder": {
+  "en": "New order",
+  "ar": "طلب جديد"
+ },
+ "mlNoTablesMatch": {
+  "en": "No tables match this filter.",
+  "ar": "لا توجد طاولات مطابقة لهذا التصفية."
+ },
+ "mlNotYet": {
+  "en": "Not yet",
+  "ar": "ليس بعد"
+ },
+ "mlNothingAtPass": {
+  "en": "Nothing waiting at the pass.",
+  "ar": "لا يوجد شيء بانتظار التسليم."
+ },
+ "mlOnMyWay": {
+  "en": "On my way",
+  "ar": "أنا في الطريق"
+ },
+ "mlOpenShift": {
+  "en": "Open shift",
+  "ar": "فتح الوردية"
+ },
+ "mlOutForDelivery": {
+  "en": "Out for delivery",
+  "ar": "في طريقه للتوصيل"
+ },
+ "mlPrintBill": {
+  "en": "Print bill",
+  "ar": "طباعة الفاتورة"
+ },
+ "mlPrintKotOnSend": {
+  "en": "Print kitchen ticket on send",
+  "ar": "اطبع تذكرة المطبخ عند الإرسال"
+ },
+ "mlPrintReceiptWhenPaid": {
+  "en": "Print receipt when paid",
+  "ar": "اطبع الإيصال عند الدفع"
+ },
+ "mlPrinter": {
+  "en": "Printer",
+  "ar": "الطابعة"
+ },
+ "mlReprint": {
+  "en": "Reprint",
+  "ar": "إعادة الطباعة"
+ },
+ "mlResolve": {
+  "en": "Resolve",
+  "ar": "إنهاء"
+ },
+ "mlRestore": {
+  "en": "Restore",
+  "ar": "استعادة"
+ },
+ "mlRunCard": {
+  "en": "Run the card on the terminal, then record it here once it’s approved.",
+  "ar": "مرّر البطاقة على الجهاز، ثم سجّلها هنا بعد الموافقة."
+ },
+ "mlServed": {
+  "en": "Served",
+  "ar": "قُدّم"
+ },
+ "mlTapDish": {
+  "en": "Tap a dish to start the ticket.",
+  "ar": "اضغط على صنف لبدء الطلب."
+ },
+ "mlTapTable": {
+  "en": "Tap a table to begin.",
+  "ar": "اضغط على طاولة للبدء."
+ },
+ "mlTableFree": {
+  "en": "The table is free.",
+  "ar": "الطاولة متاحة."
+ },
+ "mlTicketEmpty": {
+  "en": "The ticket is empty.",
+  "ar": "الطلب فارغ."
+ },
+ "mlCarryTomorrow": {
+  "en": "They carry into tomorrow — closing is still fine.",
+  "ar": "ستُرحّل إلى الغد — الإقفال ممكن على أي حال."
+ },
+ "mlTickItems": {
+  "en": "Tick items to collect or split per guest.",
+  "ar": "أشّر على الأصناف للتحصيل أو التقسيم لكل ضيف."
+ },
+ "cancel": {
+  "en": "Cancel",
+  "ar": "إلغاء"
+ },
+ "listSeparator": {
+  "en": ", ",
+  "ar": "، "
+ },
+ "errorTitle": {
+  "en": "Something went sideways.",
+  "ar": "حدث خطأ غير متوقع."
+ },
+ "errorBody": {
+  "en": "The screen hit an unexpected snag. A reload usually sets it right.",
+  "ar": "واجهت الشاشة مشكلة غير متوقعة. عادةً ما يحلّ التحديث المشكلة."
+ },
+ "reload": {
+  "en": "Reload",
+  "ar": "تحديث الصفحة"
+ },
+ "updateReady": {
+  "en": "A new version is ready.",
+  "ar": "يتوفر إصدار جديد."
+ },
+ "updateReadyBlocked": {
+  "en": "Update ready —",
+  "ar": "التحديث جاهز —"
+ },
+ "refreshNow": {
+  "en": "Refresh now",
+  "ar": "حدّث الآن"
+ },
+ "updating": {
+  "en": "Updating…",
+  "ar": "جارٍ التحديث…"
+ },
+ "dismissNotice": {
+  "en": "Dismiss this notice",
+  "ar": "إخفاء هذا الإشعار"
+ },
+ "dismissHint": {
+  "en": "Dismiss — the notice returns next time the app starts",
+  "ar": "إخفاء — سيظهر الإشعار مجدداً عند تشغيل التطبيق"
+ },
+ "dayMode": {
+  "en": "Day mode",
+  "ar": "الوضع النهاري"
+ },
+ "nightMode": {
+  "en": "Night mode",
+  "ar": "الوضع الليلي"
+ },
+ "switchToDay": {
+  "en": "Switch to Day mode",
+  "ar": "التبديل إلى الوضع النهاري"
+ },
+ "switchToNight": {
+  "en": "Switch to Night mode",
+  "ar": "التبديل إلى الوضع الليلي"
+ },
+ "languageName": {
+  "en": "English",
+  "ar": "العربية"
+ },
+ "remove": {
+  "en": "Remove",
+  "ar": "إزالة"
+ },
+ "obTapToAdd": {
+  "en": "Tap dishes to add",
+  "ar": "اضغط على الأطباق للإضافة"
+ },
+ "obNoMatch": {
+  "en": "No dishes match “{q}”.",
+  "ar": "لا أطباق تطابق «{q}»."
+ },
+ "obReviewBar": {
+  "en": "Review order · {n} ·",
+  "ar": "مراجعة الطلب · {n} ·"
+ },
+ "obSendN": {
+  "en": "Send {n} to kitchen",
+  "ar": "إرسال {n} إلى المطبخ"
+ },
+ "obHoldsWait": {
+  "en": "(holds wait)",
+  "ar": "(المؤجّل ينتظر)"
+ },
+ "obHold": {
+  "en": "Hold",
+  "ar": "تأجيل"
+ },
+ "obHeld": {
+  "en": "Held",
+  "ar": "مؤجّل"
+ },
+ "obSoldOut": {
+  "en": "Sold out",
+  "ar": "نفد"
+ },
+ "obBuilderBusy": {
+  "en": "an order is being written and has not been sent",
+  "ar": "هناك طلب قيد الكتابة لم يُرسل بعد"
+ },
+ "obToggleView": {
+  "en": "Switch card size",
+  "ar": "تبديل حجم البطاقات"
+ },
+ "wtrPrintHere": {
+  "en": "Print the receipt on this device",
+  "ar": "اطبع الإيصال على هذا الجهاز"
+ },
+ "wtrPrintFailed": {
+  "en": "The receipt could not be printed here — the payment is saved.",
+  "ar": "تعذّرت طباعة الإيصال هنا — الدفعة محفوظة."
+ },
+ "wtrPrintBill": {
+  "en": "Print the bill",
+  "ar": "طباعة الفاتورة"
+ },
+ "curbNewOrder": {
+  "en": "+ New curbside order",
+  "ar": "+ طلب استلام من السيارة"
+ },
+ "curbCarType": {
+  "en": "Car — type / colour (optional)",
+  "ar": "السيارة — النوع / اللون (اختياري)"
+ },
+ "curbPlate": {
+  "en": "Plate number",
+  "ar": "رقم اللوحة"
+ },
+ "curbCustomerName": {
+  "en": "Customer name (optional)",
+  "ar": "اسم الزبون (اختياري)"
+ },
+ "curbCreateAndOrder": {
+  "en": "Create & add items",
+  "ar": "إنشاء وإضافة الأصناف"
+ },
+ "curbPhone": {
+  "en": "Mobile number (optional)",
+  "ar": "رقم الهاتف (اختياري)"
+ },
+ "curbPhoneHint": {
+  "en": "With a number, the customer joins the loyalty programme automatically and can receive offers later.",
+  "ar": "مع الرقم، ينضم الزبون لبرنامج الولاء تلقائياً ويمكن إرسال العروض له لاحقاً."
+ },
+ "obSendCollect": {
+  "en": "Send & collect payment",
+  "ar": "إرسال وتحصيل الدفع"
+ },
+ "obCollectPay": {
+  "en": "Collect payment",
+  "ar": "تحصيل الدفع"
+ },
+ "optRequired": {
+  "en": "Required",
+  "ar": "مطلوب"
+ },
+ "optOptional": {
+  "en": "Optional",
+  "ar": "اختياري"
+ },
+ "optUpTo": {
+  "en": "Choose up to {n}",
+  "ar": "اختر حتى {n}"
+ },
+ "optNone": {
+  "en": "This dish has no options.",
+  "ar": "لا توجد خيارات لهذا الصنف."
+ },
+ "optAdd": {
+  "en": "Add",
+  "ar": "إضافة"
+ },
+ "optChooseFirst": {
+  "en": "Choose {name} first",
+  "ar": "اختر {name} أولاً"
+ },
+ "obPayLater": {
+  "en": "Pay later",
+  "ar": "الدفع لاحقاً"
+ },
+ "obCarStep": {
+  "en": "Car details",
+  "ar": "بيانات السيارة"
+ },
+ "back": {
+  "en": "Back",
+  "ar": "رجوع"
+ },
+ "wtrPrintKot": {
+  "en": "Print kitchen ticket",
+  "ar": "طباعة تذكرة المطبخ"
+ },
+ "wtrPayFirst": {
+  "en": "Collect payment before handing over",
+  "ar": "حصّل الدفع قبل تسليم الطلب"
+ },
+ "wtrScanRedeem": {
+  "en": "Scan card — redeem {n} pts",
+  "ar": "امسح البطاقة — استبدل {n} نقطة"
+ },
+ "scanWedgeHint": {
+  "en": "Or use the device scanner / type the card code:",
+  "ar": "أو استخدم ماسح الجهاز / اكتب رمز البطاقة:"
+ },
+ "scanWedgePlaceholder": {
+  "en": "Scan, or type the 6-char card code…",
+  "ar": "امسح أو اكتب رمز البطاقة المكوّن من 6 خانات…"
+ },
+ "scanWedgeUse": {
+  "en": "Use",
+  "ar": "استخدام"
+ },
+ "cameraBlockedHint": {
+  "en": "Camera is blocked for this browser — allow Camera in Android Settings → Apps → Chrome (or this app) → Permissions, then try again.",
+  "ar": "الكاميرا محظورة لهذا المتصفح — فعّل إذن الكاميرا من إعدادات أندرويد ← التطبيقات ← Chrome (أو هذا التطبيق) ← الأذونات ثم حاول مجدداً."
+ },
+ "cameraNoneHint": {
+  "en": "No camera was found on this device.",
+  "ar": "لم يُعثر على كاميرا في هذا الجهاز."
+ },
+ "cameraBusyHint": {
+  "en": "The camera is in use by another app — close it and try again.",
+  "ar": "الكاميرا مستخدمة من تطبيق آخر — أغلقه وحاول مجدداً."
+ },
+ "curbAddMember": {
+  "en": "Add loyalty member",
+  "ar": "إضافة عضو ولاء"
+ },
+ "menuTabToggleView": {
+  "en": "Switch list / photo view",
+  "ar": "تبديل عرض القائمة / الصور"
+ },
+ "qdTitle": {
+  "en": "Discount",
+  "ar": "خصم"
+ },
+ "qdApplied": {
+  "en": "Discount",
+  "ar": "خصم"
+ },
+ "qdRemove": {
+  "en": "Remove",
+  "ar": "إلغاء"
+ },
+ "osysNewOrder": {
+  "en": "+ Order from another system",
+  "ar": "+ طلب من نظام آخر"
+ },
+ "osysTitle": {
+  "en": "Where did this order come from?",
+  "ar": "من أين جاء هذا الطلب؟"
+ },
+ "osysHint": {
+  "en": "The other system already took the payment. This records the sale so the kitchen, the stock and the reports see it.",
+  "ar": "النظام الآخر استلم المبلغ بالفعل. هذا التسجيل يجعل المطبخ والمخزون والتقارير ترى الطلب."
+ },
+ "osysUnnamed": {
+  "en": "Other system",
+  "ar": "نظام آخر"
+ },
+ "osysRef": {
+  "en": "Their order number",
+  "ar": "رقم الطلب لديهم"
+ },
+ "osysRefOptional": {
+  "en": "optional",
+  "ar": "اختياري"
+ },
+ "osysRefHint": {
+  "en": "What that platform calls this order — worth having when they ring about it.",
+  "ar": "الرقم الذي يسمّي به تلك المنصة هذا الطلب — مفيد عند الاتصال بشأنه."
+ },
+ "osysStart": {
+  "en": "Add the items",
+  "ar": "إضافة الأصناف"
+ },
+ "osysSend": {
+  "en": "Send to kitchen",
+  "ar": "إرسال للمطبخ"
+ },
+ "osysPaidThere": {
+  "en": "Already paid on {source}",
+  "ar": "مدفوع مسبقاً عبر {source}"
+ },
+ "osysSent": {
+  "en": "Recorded — {source} {pickup}",
+  "ar": "تم التسجيل — {source} {pickup}"
+ },
+ "osysToday": {
+  "en": "Other-system orders today · {n}",
+  "ar": "طلبات الأنظمة الأخرى اليوم · {n}"
+ },
+ "osysVoidHint": {
+  "en": "Entered by mistake? Cancel it here. The kitchen is told, anything not yet cooked goes back to stock, and it leaves the sales.",
+  "ar": "أُدخل بالخطأ؟ ألغِه من هنا. يُبلَّغ المطبخ، ويعود للمخزون ما لم يُطبخ بعد، ويخرج الطلب من المبيعات."
+ },
+ "osysAlreadyVoided": {
+  "en": "This order was cancelled.",
+  "ar": "أُلغي هذا الطلب."
+ },
+ "curbCardUnknown": {
+  "en": "That card is not a member of this restaurant.",
+  "ar": "هذه البطاقة ليست لعضو في هذا المطعم."
+ },
+ "curbSaveMember": {
+  "en": "Save member",
+  "ar": "حفظ العضو"
+ },
+ "curbMemberPending": {
+  "en": "Loyalty member rides this car — the card goes to {email}.",
+  "ar": "عضو الولاء مسجل على هذه السيارة — البطاقة سترسل إلى {email}."
+ },
+ "curbEmailHint": {
+  "en": "With an email, they join loyalty and their card is emailed to them — same as at a table.",
+  "ar": "بإدخال البريد الإلكتروني ينضم للولاء وتُرسل بطاقته إلى بريده — تماماً كما في الطاولة."
+ },
+ "curbCardAttached": {
+  "en": "Loyalty card scanned — this order earns on their card.",
+  "ar": "تم مسح بطاقة الولاء — هذا الطلب يُحتسب على بطاقته."
+ },
+ "curbCardSent": {
+  "en": "Loyalty card is on its way to their email.",
+  "ar": "بطاقة الولاء في طريقها إلى بريده الإلكتروني."
+ },
+ "wtrDevPrint": {
+  "en": "Printer on this device",
+  "ar": "الطابعة على هذا الجهاز"
+ },
+ "wtrDevPrintHint": {
+  "en": "How the bill and receipt come out of this handheld. These switches belong to this device only.",
+  "ar": "كيف تخرج الفاتورة والإيصال من هذا الجهاز. هذه الإعدادات خاصة بهذا الجهاز فقط."
+ },
+ "wtrTestPrint": {
+  "en": "Test print",
+  "ar": "طباعة تجريبية"
+ },
+ "wtrTestSent": {
+  "en": "Test sent — paper should be coming out. Nothing printed? Open RawBT and check it is set to your printer.",
+  "ar": "تم إرسال التجربة — يفترض أن تخرج الورقة الآن. لم تُطبع؟ افتح RawBT وتأكد من ضبطه على طابعتك."
+ },
+ "wtrTestFailed": {
+  "en": "The test could not be sent from this device.",
+  "ar": "تعذر إرسال التجربة من هذا الجهاز."
+ },
+ "wtrSunmiFound": {
+  "en": "Sunmi printer bridge found — silent printing needs nothing else on this device.",
+  "ar": "تم العثور على جسر طابعة Sunmi — الطباعة الصامتة لا تحتاج شيئاً آخر على هذا الجهاز."
+ },
+ "wtrSunmiNone": {
+  "en": "No Sunmi bridge in this browser — silent printing goes through the RawBT app.",
+  "ar": "لا يوجد جسر Sunmi في هذا المتصفح — الطباعة الصامتة تتم عبر تطبيق RawBT."
+ },
+ "wtrSilentPrint": {
+  "en": "Silent print",
+  "ar": "طباعة صامتة"
+ },
+ "wtrSilentPrintHint": {
+  "en": "No print dialog — works in the Sunmi browser directly, or in Chrome with the free RawBT app set to the built-in printer.",
+  "ar": "بدون نافذة طباعة — يعمل مباشرة في متصفح Sunmi، أو في Chrome مع تطبيق RawBT المجاني مضبوطاً على الطابعة المدمجة."
+ }
+}

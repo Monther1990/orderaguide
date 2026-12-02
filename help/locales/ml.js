@@ -23,10 +23,26 @@ import p19 from '../topics/admin/shifts/i18n/ml.js';
 import p20 from '../topics/admin/tables/i18n/ml.js';
 import p21 from '../topics/admin/team/i18n/ml.js';
 import p22 from '../topics/admin/zones/i18n/ml.js';
+import p23 from '../topics/kds/station/i18n/ml.js';
+import p24 from '../topics/kds/tickets/i18n/ml.js';
+import p25 from '../topics/pos/till-extras/i18n/ml.js';
+import p26 from '../topics/pos/till-orders/i18n/ml.js';
+import p27 from '../topics/pos/till-payment/i18n/ml.js';
+import p28 from '../topics/pos/till-shift/i18n/ml.js';
+import p29 from '../topics/qr/guest-ordering/i18n/ml.js';
+import p30 from '../topics/qr/guest-paying/i18n/ml.js';
+import p31 from '../topics/qr/guest-service/i18n/ml.js';
+import p32 from '../topics/waiter/cars/i18n/ml.js';
+import p33 from '../topics/waiter/collect/i18n/ml.js';
+import p34 from '../topics/waiter/floor/i18n/ml.js';
+import p35 from '../topics/waiter/guest-calls/i18n/ml.js';
+import p36 from '../topics/waiter/ordering/i18n/ml.js';
 
-const parts = [p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16, p17, p18, p19, p20, p21, p22];
+const parts = [p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16, p17, p18, p19, p20, p21, p22, p23, p24, p25, p26, p27, p28, p29, p30, p31, p32, p33, p34, p35, p36];
+const apps = ["admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","admin","kds","kds","pos","pos","pos","pos","qr","qr","qr","waiter","waiter","waiter","waiter","waiter"];
+// Area texts are keyed "<app>.<area>" so areas with the same id in different apps do not clash.
 export default {
   review: true,
-  areas: Object.assign({}, ...parts.map((p) => p.areas || {})),
+  areas: Object.assign({}, ...parts.map((p, i) => Object.fromEntries(Object.entries(p.areas || {}).map(([k, v]) => [apps[i] + "." + k, v])))),
   topics: Object.assign({}, ...parts.map((p) => p.topics || {})),
 };

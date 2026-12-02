@@ -30,8 +30,9 @@ export function fillLabels(raw, labels, screenLang, helpLang) {
 
 /** The screen language the narration was recorded for: Arabic screens for ar/fa, English otherwise. */
 export const voiceScreenLang = (helpLang) => (helpLang === 'ar' || helpLang === 'fa' ? 'ar' : 'en');
-export function areaText(area, field, helpLang, locale, appLang) {
+/** key = "<app>.<area>" (the AREAS key). */
+export function areaText(area, field, helpLang, locale, appLang, key) {
   if (!area) return '';
   if (helpLang === 'en' || helpLang === 'ar') return area[field]?.[helpLang] ?? area[field]?.en ?? '';
-  return locale?.areas?.[area.id]?.[field] ?? area[field]?.[appLang] ?? area[field]?.en ?? '';
+  return locale?.areas?.[key]?.[field] ?? area[field]?.[appLang] ?? area[field]?.en ?? '';
 }

@@ -1,0 +1,586 @@
+{
+ "prnSetup_signingFailed": {
+  "en": "Printing is switched off because requests cannot be signed — an unsigned request would be rejected by QZ.",
+  "ar": "الطباعة موقوفة لأن الطلبات لا يمكن توقيعها — سيرفض QZ أي طلب غير موقّع."
+ },
+ "prnSetup_fingerprint": {
+  "en": "Certificate",
+  "ar": "الشهادة"
+ },
+ "prnSetup_fingerprintHint": {
+  "en": "Compare this with the certificate installed in QZ Tray. They must match exactly.",
+  "ar": "قارنها بالشهادة المثبّتة في QZ Tray — يجب أن تتطابق تماماً."
+ },
+ "prnSetup_notFound": {
+  "en": "not found on this device",
+  "ar": "غير موجودة على هذا الجهاز"
+ },
+ "prnSetup_savedHint": {
+  "en": "Saved on this device. Connect QZ Tray to change it or run a test print.",
+  "ar": "محفوظة على هذا الجهاز. شغّل QZ Tray لتغييرها أو لتجربة الطباعة."
+ },
+ "prnSetup_signed": {
+  "en": "Requests are signed — QZ trusts this site",
+  "ar": "الطلبات موقّعة — QZ يثق بهذا الموقع"
+ },
+ "prnSetup_unsigned": {
+  "en": "Requests are NOT signed, so QZ will ask permission",
+  "ar": "الطلبات غير موقّعة، لذا سيطلب QZ الإذن"
+ },
+ "prnSetup_button": {
+  "en": "Printer",
+  "ar": "الطابعة"
+ },
+ "prnSetup_title": {
+  "en": "This device’s printers",
+  "ar": "طابعات هذا الجهاز"
+ },
+ "prnSetup_intro": {
+  "en": "Assign a printer to each job this device prints. Saved on this device only.",
+  "ar": "حدّد طابعة لكل مهمة يطبعها هذا الجهاز. تُحفظ على هذا الجهاز فقط."
+ },
+ "prnSetup_checking": {
+  "en": "Looking for QZ Tray…",
+  "ar": "جارٍ البحث عن QZ Tray…"
+ },
+ "prnSetup_running": {
+  "en": "QZ Tray is running",
+  "ar": "QZ Tray يعمل"
+ },
+ "prnSetup_missing": {
+  "en": "QZ Tray is not running on this device",
+  "ar": "QZ Tray لا يعمل على هذا الجهاز"
+ },
+ "prnSetup_agentRunning": {
+  "en": "ORDERA print agent is running on this device",
+  "ar": "وكيل ORDERA للطباعة يعمل على هذا الجهاز"
+ },
+ "prnSetup_agentCovers": {
+  "en": "This device prints through the ORDERA print agent — network and USB printers both. QZ Tray is optional; it is only needed to print Arabic on paper.",
+  "ar": "هذا الجهاز يطبع عبر وكيل ORDERA للطباعة — طابعات الشبكة وUSB معاً. QZ Tray اختياري ولا يلزم إلا لطباعة العربية على الورق."
+ },
+ "prnSetup_missingHelp": {
+  "en": "Install QZ Tray on this computer and open it, then press Refresh. Until then printing falls back to the browser dialog.",
+  "ar": "ثبّت QZ Tray على هذا الحاسوب وشغّله، ثم اضغط تحديث. حتى ذلك الحين تُستخدم نافذة طباعة المتصفح."
+ },
+ "prnSetup_refresh": {
+  "en": "Refresh",
+  "ar": "تحديث"
+ },
+ "prnSetup_rdpTitle": {
+  "en": "These are Remote Desktop printers, not this venue’s",
+  "ar": "هذه طابعات سطح مكتب بعيد، وليست طابعات هذا الفرع"
+ },
+ "prnSetup_goneTitle": {
+  "en": "This printer is no longer on this computer",
+  "ar": "لم تعد هذه الطابعة موجودة على هذا الجهاز"
+ },
+ "prnSetup_goneBody": {
+  "en": "It was renamed or removed in Windows. Nothing will print for this job until another one is chosen. If the new name is missing from the list above, press Refresh — and if it is still missing, restart QZ Tray.",
+  "ar": "تم تغيير اسمها أو إزالتها من ويندوز. لن يُطبع شيء لهذه المهمة حتى تختار طابعة أخرى. إن لم يظهر الاسم الجديد في القائمة أعلاه فاضغط تحديث — وإن ظل غائباً فأعد تشغيل QZ Tray."
+ },
+ "prnSetup_clearAssignment": {
+  "en": "Clear it",
+  "ar": "امسحها"
+ },
+ "prnSetup_found": {
+  "en": "Found",
+  "ar": "عُثر على"
+ },
+ "prnSetup_checkedAt": {
+  "en": "checked",
+  "ar": "آخر فحص"
+ },
+ "prnSetup_missingPrinter": {
+  "en": "Just added or renamed a printer in Windows and it is not listed? Press Refresh. If it still does not appear, restart QZ Tray — it reads the printer list once when it starts.",
+  "ar": "أضفت طابعة في ويندوز أو غيّرت اسمها ولا تظهر في القائمة؟ اضغط تحديث. وإن لم تظهر بعدها، أعد تشغيل QZ Tray — فهو يقرأ قائمة الطابعات مرة واحدة عند بدء تشغيله."
+ },
+ "prnSetup_none": {
+  "en": "No printer assigned",
+  "ar": "لم تُحدَّد طابعة"
+ },
+ "prnSetup_test": {
+  "en": "Test print",
+  "ar": "طباعة تجريبية"
+ },
+ "prnSetup_testAr": {
+  "en": "Test Arabic",
+  "ar": "تجربة العربية"
+ },
+ "prnSetup_testing": {
+  "en": "Sending…",
+  "ar": "جارٍ الإرسال…"
+ },
+ "prnSetup_sent": {
+  "en": "Sent to",
+  "ar": "أُرسلت إلى"
+ },
+ "prnSetup_failed": {
+  "en": "Could not print",
+  "ar": "تعذّرت الطباعة"
+ },
+ "prnSetup_noPrinters": {
+  "en": "QZ Tray is running but reports no installed printers.",
+  "ar": "QZ Tray يعمل لكنه لا يجد أي طابعة مثبّتة."
+ },
+ "prnSetup_useDefault": {
+  "en": "Use this device’s default",
+  "ar": "استخدم الطابعة الافتراضية لهذا الجهاز"
+ },
+ "brand": {
+  "en": "ORDERA",
+  "ar": "أوردرا"
+ },
+ "allZones": {
+  "en": "All zones",
+  "ar": "كل الأقسام"
+ },
+ "zone": {
+  "en": "zone",
+  "ar": "القسم"
+ },
+ "modeScreen": {
+  "en": "Screen",
+  "ar": "الشاشة"
+ },
+ "modeBoth": {
+  "en": "Screen + Print",
+  "ar": "شاشة وطباعة"
+ },
+ "modePrint": {
+  "en": "Print only",
+  "ar": "طباعة فقط"
+ },
+ "modeHint": {
+  "en": "How this station receives orders — click to change",
+  "ar": "كيف تستقبل هذه المحطة الطلبات — اضغط للتغيير"
+ },
+ "soundOn": {
+  "en": "Sound on",
+  "ar": "الصوت مفعّل"
+ },
+ "muted": {
+  "en": "Muted",
+  "ar": "صامت"
+ },
+ "muteAlerts": {
+  "en": "Mute alerts",
+  "ar": "كتم التنبيهات"
+ },
+ "unmuteAlerts": {
+  "en": "Unmute alerts",
+  "ar": "تشغيل التنبيهات"
+ },
+ "live": {
+  "en": "Live",
+  "ar": "متصل"
+ },
+ "reconnecting": {
+  "en": "Reconnecting — polling continues",
+  "ar": "جارٍ إعادة الاتصال — التحديث مستمر"
+ },
+ "signOutShort": {
+  "en": "Out",
+  "ar": "خروج"
+ },
+ "enableSound": {
+  "en": "🔔 Tap once to enable sound alerts for new orders",
+  "ar": "🔔 اضغط مرة واحدة لتفعيل تنبيهات الطلبات الجديدة"
+ },
+ "paperKitchen": {
+  "en": "This kitchen runs on printed tickets — the till prints them. This screen is here to look at, and does not print.",
+  "ar": "هذا المطبخ يعمل بالتذاكر المطبوعة — الكاشير هو من يطبعها. هذه الشاشة للعرض فقط ولا تطبع."
+ },
+ "feedUnreachable": {
+  "en": "Couldn’t reach the kitchen feed.",
+  "ar": "تعذّر الوصول إلى طلبات المطبخ."
+ },
+ "retry": {
+  "en": "Retry",
+  "ar": "إعادة المحاولة"
+ },
+ "emptyZone": {
+  "en": "Nothing for {zone} right now.",
+  "ar": "لا يوجد شيء لـ{zone} حالياً."
+ },
+ "emptyBoard": {
+  "en": "No orders yet this evening.",
+  "ar": "لا توجد طلبات حتى الآن."
+ },
+ "unassignedBranch": {
+  "en": "Unassigned",
+  "ar": "غير محدد"
+ },
+ "orderVoided": {
+  "en": "Order voided",
+  "ar": "أُلغي الطلب"
+ },
+ "itemRemoved": {
+  "en": "{item} removed",
+  "ar": "حُذف {item}"
+ },
+ "itemVoided": {
+  "en": "{item} voided",
+  "ar": "أُلغي {item}"
+ },
+ "billRequested": {
+  "en": "Table {table} — bill requested",
+  "ar": "طاولة {table} — طلب الفاتورة"
+ },
+ "waiterCalled": {
+  "en": "Table {table} — waiter called",
+  "ar": "طاولة {table} — طلب النادل"
+ },
+ "confirm86Title": {
+  "en": "Mark “{item}” as sold out?",
+  "ar": "تعليم \"{item}\" كنافد؟"
+ },
+ "confirm86Body": {
+  "en": "It disappears from the guest menu, POS and waiter app instantly.",
+  "ar": "سيختفي فوراً من قائمة الضيوف ومن الكاشير وتطبيق النادل."
+ },
+ "confirm86Action": {
+  "en": "86 it",
+  "ar": "تأكيد النفاد"
+ },
+ "holdTo86": {
+  "en": "Hold to mark sold out (86)",
+  "ar": "اضغط مطولاً لتعليمه كنافد"
+ },
+ "printerStation": {
+  "en": "🖨 Printer station",
+  "ar": "🖨 محطة الطباعة"
+ },
+ "printerStationZone": {
+  "en": "🖨 Printer station — {zone}",
+  "ar": "🖨 محطة الطباعة — {zone}"
+ },
+ "printerStationHint": {
+  "en": "New orders print automatically on this device — keep this tab open.",
+  "ar": "تُطبع الطلبات الجديدة تلقائياً على هذا الجهاز — أبقِ هذه الصفحة مفتوحة."
+ },
+ "testPrint": {
+  "en": "Test print",
+  "ar": "طباعة تجريبية"
+ },
+ "testPrintItem": {
+  "en": "Printer check — not an order",
+  "ar": "اختبار الطابعة — ليس طلباً"
+ },
+ "testPrintModifier": {
+  "en": "Sample modifier",
+  "ar": "إضافة تجريبية"
+ },
+ "testPrintNote": {
+  "en": "sample kitchen note",
+  "ar": "ملاحظة مطبخ تجريبية"
+ },
+ "print": {
+  "en": "Print",
+  "ar": "طباعة"
+ },
+ "printAgain": {
+  "en": "Print again",
+  "ar": "طباعة مرة أخرى"
+ },
+ "allPrinted": {
+  "en": "All tickets printed.",
+  "ar": "طُبعت كل التذاكر."
+ },
+ "waitingForOrders": {
+  "en": "Waiting for orders…",
+  "ar": "بانتظار الطلبات…"
+ },
+ "printedHeading": {
+  "en": "Printed",
+  "ar": "المطبوعة"
+ },
+ "printFailed": {
+  "en": "That ticket did not print — check the printer, then press Print.",
+  "ar": "لم تُطبع هذه التذكرة — تحقق من الطابعة ثم اضغط طباعة."
+ },
+ "items_1": {
+  "en": "1 item",
+  "ar": "صنف واحد"
+ },
+ "statusNew": {
+  "en": "new",
+  "ar": "جديد"
+ },
+ "statusPreparing": {
+  "en": "preparing",
+  "ar": "قيد التحضير"
+ },
+ "statusReady": {
+  "en": "ready",
+  "ar": "جاهز"
+ },
+ "waitUrgent": {
+  "en": "URGENT",
+  "ar": "عاجل"
+ },
+ "waitDelayed": {
+  "en": "DELAYED",
+  "ar": "متأخر"
+ },
+ "waitWaiting": {
+  "en": "WAITING",
+  "ar": "بالانتظار"
+ },
+ "typeWalkIn": {
+  "en": "walk-in",
+  "ar": "من المحل"
+ },
+ "typeCurbside": {
+  "en": "curbside",
+  "ar": "من السيارة"
+ },
+ "typeDelivery": {
+  "en": "delivery",
+  "ar": "توصيل"
+ },
+ "typeTakeaway": {
+  "en": "takeaway",
+  "ar": "سفري"
+ },
+ "paidFinishServe": {
+  "en": "Paid · finish & serve",
+  "ar": "مدفوع · أكمل وقدّم"
+ },
+ "onHold": {
+  "en": "On hold",
+  "ar": "مؤجّل"
+ },
+ "markReady": {
+  "en": "Mark ready",
+  "ar": "جاهز"
+ },
+ "startPreparing": {
+  "en": "Start preparing",
+  "ar": "ابدأ التحضير"
+ },
+ "appName": {
+  "en": "Kitchen Display",
+  "ar": "شاشة المطبخ"
+ },
+ "email": {
+  "en": "Email",
+  "ar": "البريد الإلكتروني"
+ },
+ "password": {
+  "en": "Password",
+  "ar": "كلمة المرور"
+ },
+ "signIn": {
+  "en": "Sign in",
+  "ar": "تسجيل الدخول"
+ },
+ "signOut": {
+  "en": "Sign out",
+  "ar": "تسجيل الخروج"
+ },
+ "backToPasscode": {
+  "en": "Back to passcode",
+  "ar": "العودة إلى رمز الدخول"
+ },
+ "welcomeBack": {
+  "en": "Welcome back",
+  "ar": "أهلاً بعودتك"
+ },
+ "welcomeBackNamed": {
+  "en": "Welcome back, {name}",
+  "ar": "أهلاً بعودتك، {name}"
+ },
+ "enterPasscode": {
+  "en": "Enter your {n}-digit passcode",
+  "ar": "أدخل رمز الدخول المكوّن من {n} أرقام"
+ },
+ "lockedTryIn": {
+  "en": "Locked — try again in {time}",
+  "ar": "مقفل — أعد المحاولة خلال {time}"
+ },
+ "wrongPasscode": {
+  "en": "Wrong passcode.",
+  "ar": "رمز الدخول غير صحيح."
+ },
+ "digitsEntered": {
+  "en": "{a} of {b} digits entered",
+  "ar": "{a} من {b} أرقام"
+ },
+ "deleteDigit": {
+  "en": "Delete",
+  "ar": "حذف"
+ },
+ "forgotPasscode": {
+  "en": "Don’t remember your passcode? Click here",
+  "ar": "لا تتذكر رمز الدخول؟ اضغط هنا"
+ },
+ "notInPlanTitle": {
+  "en": "{app} isn’t part of this plan",
+  "ar": "{app} غير مشمولة في باقتك"
+ },
+ "notInPlanBody": {
+  "en": "Your subscription doesn’t include the {app} app. Contact your provider to add it to your package.",
+  "ar": "اشتراكك لا يشمل تطبيق {app}. تواصل مع مزوّد الخدمة لإضافته إلى باقتك."
+ },
+ "maintenanceTitle": {
+  "en": "Offline shortly",
+  "ar": "غير متاح مؤقتاً"
+ },
+ "maintenanceBody": {
+  "en": "This account is temporarily offline. Please check back soon.",
+  "ar": "هذا الحساب غير متاح مؤقتاً. يرجى المحاولة بعد قليل."
+ },
+ "cancel": {
+  "en": "Cancel",
+  "ar": "إلغاء"
+ },
+ "listSeparator": {
+  "en": ", ",
+  "ar": "، "
+ },
+ "errorTitle": {
+  "en": "Something went sideways.",
+  "ar": "حدث خطأ غير متوقع."
+ },
+ "errorBody": {
+  "en": "The screen hit an unexpected snag. A reload usually sets it right.",
+  "ar": "واجهت الشاشة مشكلة غير متوقعة. عادةً ما يحلّ التحديث المشكلة."
+ },
+ "reload": {
+  "en": "Reload",
+  "ar": "تحديث الصفحة"
+ },
+ "updateReady": {
+  "en": "A new version is ready.",
+  "ar": "يتوفر إصدار جديد."
+ },
+ "updateReadyBlocked": {
+  "en": "Update ready —",
+  "ar": "التحديث جاهز —"
+ },
+ "refreshNow": {
+  "en": "Refresh now",
+  "ar": "حدّث الآن"
+ },
+ "updating": {
+  "en": "Updating…",
+  "ar": "جارٍ التحديث…"
+ },
+ "dismissNotice": {
+  "en": "Dismiss this notice",
+  "ar": "إخفاء هذا الإشعار"
+ },
+ "dismissHint": {
+  "en": "Dismiss — the notice returns next time the app starts",
+  "ar": "إخفاء — سيظهر الإشعار مجدداً عند تشغيل التطبيق"
+ },
+ "dayMode": {
+  "en": "Day mode",
+  "ar": "الوضع النهاري"
+ },
+ "nightMode": {
+  "en": "Night mode",
+  "ar": "الوضع الليلي"
+ },
+ "switchToDay": {
+  "en": "Switch to Day mode",
+  "ar": "التبديل إلى الوضع النهاري"
+ },
+ "switchToNight": {
+  "en": "Switch to Night mode",
+  "ar": "التبديل إلى الوضع الليلي"
+ },
+ "installTitleDock": {
+  "en": "Add the kitchen screen to the Dock",
+  "ar": "إضافة شاشة المطبخ إلى الشريط"
+ },
+ "installTitleHome": {
+  "en": "Add the kitchen screen to the home screen",
+  "ar": "إضافة شاشة المطبخ إلى الشاشة الرئيسية"
+ },
+ "installCta": {
+  "en": "Install the kitchen screen on this device",
+  "ar": "ثبّت شاشة المطبخ على هذا الجهاز"
+ },
+ "installHowTo": {
+  "en": "How to install the kitchen screen on this device",
+  "ar": "كيفية تثبيت شاشة المطبخ على هذا الجهاز"
+ },
+ "installIntroMac": {
+  "en": "Safari installs apps from its File menu — it has no install button of its own. This needs Safari 17 or later.",
+  "ar": "يثبّت سفاري التطبيقات من قائمة File — ولا يملك زر تثبيت خاصاً به. يتطلب سفاري 17 أو أحدث."
+ },
+ "installIntroIos": {
+  "en": "Safari and iPhone browsers have no install button — apps are added from the Share menu.",
+  "ar": "لا يوجد زر تثبيت في متصفحات الآيفون — تُضاف التطبيقات من قائمة المشاركة."
+ },
+ "installStepShare": {
+  "en": "Share",
+  "ar": "مشاركة"
+ },
+ "installStepAdd": {
+  "en": "Add",
+  "ar": "إضافة"
+ },
+ "installTap": {
+  "en": "Tap ",
+  "ar": "اضغط "
+ },
+ "installOpenIn": {
+  "en": "Open the ",
+  "ar": "افتح "
+ },
+ "installChoose": {
+  "en": "Choose ",
+  "ar": "اختر "
+ },
+ "installNameIt": {
+  "en": "Name it and click ",
+  "ar": "سمِّه ثم اضغط "
+ },
+ "installScrollTo": {
+  "en": "Scroll to ",
+  "ar": "مرِّر إلى "
+ },
+ "installAddToDock": {
+  "en": "Add to Dock",
+  "ar": "إضافة إلى الشريط"
+ },
+ "installAddToHome": {
+  "en": "Add to Home Screen",
+  "ar": "إضافة إلى الشاشة الرئيسية"
+ },
+ "installMenuInSafari": {
+  "en": " menu in Safari.",
+  "ar": " في سفاري."
+ },
+ "installMenuInBrowser": {
+  "en": " menu in your browser.",
+  "ar": " في متصفحك."
+ },
+ "installInToolbar": {
+  "en": " in the Safari toolbar.",
+  "ar": " في شريط أدوات سفاري."
+ },
+ "installUseSafari": {
+  "en": "If you cannot find it, open this page in",
+  "ar": "إذا لم تجده، افتح هذه الصفحة في"
+ },
+ "installUseSafariTail": {
+  "en": "— on iPhone and iPad it is the most reliable way to install an app.",
+  "ar": "— فهو الأكثر موثوقية لتثبيت التطبيقات على الآيفون والآيباد."
+ },
+ "installBenefit": {
+  "en": "It then opens full-screen with no address bar to mis-tap, and new-order alerts arrive even when it is in the background.",
+  "ar": "سيفتح عندها بملء الشاشة دون شريط عنوان، وستصلك تنبيهات الطلبات الجديدة حتى وهو في الخلفية."
+ },
+ "gotIt": {
+  "en": "Got it",
+  "ar": "حسناً"
+ },
+ "languageName": {
+  "en": "English",
+  "ar": "العربية"
+ }
+}

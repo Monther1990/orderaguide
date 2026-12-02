@@ -191,8 +191,8 @@ export default function HelpPanel({ app, lang = 'en', onClose, initialTopic, rou
                 const area = AREAS[`${app}.${areaId}`];
                 return (
                   <section key={areaId} className="oh-group">
-                    <h3>{areaText(area, 'title', helpLang, locale, screenLang) || areaId}</h3>
-                    {area?.description && <p className="oh-group-desc">{areaText(area, 'description', helpLang, locale, screenLang)}</p>}
+                    <h3>{areaText(area, 'title', helpLang, locale, screenLang, `${app}.${areaId}`) || areaId}</h3>
+                    {area?.description && <p className="oh-group-desc">{areaText(area, 'description', helpLang, locale, screenLang, `${app}.${areaId}`)}</p>}
                     <div className="oh-grid">{items.map(card)}</div>
                   </section>
                 );

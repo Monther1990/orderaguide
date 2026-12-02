@@ -50,7 +50,7 @@ for (const t of topics) {
     if ((lt.steps || []).length !== t.steps.length) problems.push(`${t.id}: ${code} has ${(lt.steps || []).length}/${t.steps.length} steps`);
   }
 }
-for (const [id, a] of Object.entries(AREAS)) for (const [code, loc] of Object.entries(locales)) if (!loc.areas?.[a.id]) problems.push(`area ${id}: no ${code} translation`);
+for (const [id, a] of Object.entries(AREAS)) for (const [code, loc] of Object.entries(locales)) if (!loc.areas?.[id]) problems.push(`area ${id}: no ${code} translation`);
 
 const review = LANGS.filter((l) => l.review || locales[l.code]?.review).map((l) => `${l.code} (${l.name})`);
 console.log(`${topics.length} topics · ${topics.reduce((a, t) => a + t.steps.length, 0)} steps`);

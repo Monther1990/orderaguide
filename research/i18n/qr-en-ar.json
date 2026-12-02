@@ -1,0 +1,946 @@
+{
+ "menu": {
+  "en": "Menu",
+  "ar": "قائمة الطعام"
+ },
+ "viewFullMenu": {
+  "en": "View full menu",
+  "ar": "عرض القائمة كاملة"
+ },
+ "items": {
+  "en": "items",
+  "ar": "أصناف"
+ },
+ "item": {
+  "en": "item",
+  "ar": "صنف"
+ },
+ "addToOrder": {
+  "en": "Add to order",
+  "ar": "أضِف إلى الطلب"
+ },
+ "add": {
+  "en": "Add",
+  "ar": "أضِف"
+ },
+ "unavailable": {
+  "en": "Not available",
+  "ar": "غير متوفر"
+ },
+ "soldOut": {
+  "en": "Not available this evening",
+  "ar": "غير متاح هذا المساء"
+ },
+ "offHoursBadge": {
+  "en": "Not served right now",
+  "ar": "غير متاح في هذا الوقت"
+ },
+ "servedBetween": {
+  "en": "Served {from} – {until}",
+  "ar": "يُقدَّم {from} – {until}"
+ },
+ "closedNow": {
+  "en": "We’re closed right now",
+  "ar": "نحن مغلقون حالياً"
+ },
+ "opensAt": {
+  "en": "Ordering opens again at {time}",
+  "ar": "يبدأ استقبال الطلبات الساعة {time}"
+ },
+ "sectorRestaurant": {
+  "en": "Restaurant",
+  "ar": "مطعم"
+ },
+ "sectorCafe": {
+  "en": "Coffee shop",
+  "ar": "مقهى"
+ },
+ "sectorBakery": {
+  "en": "Bakery",
+  "ar": "مخبز"
+ },
+ "sectorCafeBakery": {
+  "en": "Coffee shop & Bakery",
+  "ar": "مقهى ومخبز"
+ },
+ "sectorFastFood": {
+  "en": "Fast food",
+  "ar": "وجبات سريعة"
+ },
+ "featured": {
+  "en": "Featured",
+  "ar": "مختارات"
+ },
+ "yourOrder": {
+  "en": "Your order",
+  "ar": "طلبك"
+ },
+ "searchMenu": {
+  "en": "Search the menu",
+  "ar": "ابحث في القائمة"
+ },
+ "curbsideOrder": {
+  "en": "Curbside pickup",
+  "ar": "استلام من السيارة"
+ },
+ "clearSearch": {
+  "en": "Clear search",
+  "ar": "مسح البحث"
+ },
+ "noMatches": {
+  "en": "No matches",
+  "ar": "لا نتائج"
+ },
+ "noMatchesBody": {
+  "en": "Nothing on the menu matches “{q}”.",
+  "ar": "لا يوجد في القائمة ما يطابق «{q}»."
+ },
+ "matchCount": {
+  "en": "{n} found",
+  "ar": "{n} نتيجة"
+ },
+ "oneItem": {
+  "en": "1 item",
+  "ar": "صنف واحد"
+ },
+ "nItems": {
+  "en": "{n} items",
+  "ar": "{n} أصناف"
+ },
+ "emptyCart": {
+  "en": "Nothing here yet — the menu awaits.",
+  "ar": "لا شيء هنا بعد — القائمة بانتظارك."
+ },
+ "browseMenu": {
+  "en": "Browse the menu",
+  "ar": "تصفّح القائمة"
+ },
+ "orderNotes": {
+  "en": "Notes for the kitchen",
+  "ar": "ملاحظات للمطبخ"
+ },
+ "orderNotesHint": {
+  "en": "Allergies, preferences…",
+  "ar": "حساسية، تفضيلات…"
+ },
+ "discountCode": {
+  "en": "Discount code",
+  "ar": "رمز الخصم"
+ },
+ "apply": {
+  "en": "Apply",
+  "ar": "تطبيق"
+ },
+ "applied": {
+  "en": "Applied",
+  "ar": "مُطبَّق"
+ },
+ "subtotal": {
+  "en": "Subtotal",
+  "ar": "المجموع الفرعي"
+ },
+ "discount": {
+  "en": "Discount",
+  "ar": "الخصم"
+ },
+ "loyaltyReward": {
+  "en": "Loyalty reward",
+  "ar": "مكافأة الولاء"
+ },
+ "serviceCharge": {
+  "en": "Service charge",
+  "ar": "رسوم الخدمة"
+ },
+ "tax": {
+  "en": "Tax",
+  "ar": "الضريبة"
+ },
+ "tip": {
+  "en": "Tip",
+  "ar": "الإكرامية"
+ },
+ "total": {
+  "en": "Total",
+  "ar": "الإجمالي"
+ },
+ "placeOrder": {
+  "en": "Place order",
+  "ar": "إرسال الطلب"
+ },
+ "orderPlaced": {
+  "en": "Order placed",
+  "ar": "تم إرسال الطلب"
+ },
+ "reviewOrderTitle": {
+  "en": "Review your order",
+  "ar": "راجع طلبك"
+ },
+ "reviewOrderBody": {
+  "en": "One last look before it goes to the kitchen.",
+  "ar": "نظرة أخيرة قبل أن يذهب إلى المطبخ."
+ },
+ "confirmNoteFinal": {
+  "en": "Once you confirm, this order is sent and can no longer be cancelled from your phone. Please check it over — a member of staff can help if something isn’t right.",
+  "ar": "بعد التأكيد يُرسل الطلب ولا يمكن إلغاؤه من هاتفك. يرجى مراجعته — يسعد أحد الموظفين بمساعدتك إذا كان هناك خطأ."
+ },
+ "confirmPlace": {
+  "en": "Confirm order",
+  "ar": "تأكيد الطلب"
+ },
+ "confirmBack": {
+  "en": "Not yet — back to my cart",
+  "ar": "ليس بعد — العودة إلى السلة"
+ },
+ "placing": {
+  "en": "Sending…",
+  "ar": "جارٍ الإرسال…"
+ },
+ "quantity": {
+  "en": "Quantity",
+  "ar": "الكمية"
+ },
+ "required": {
+  "en": "Required",
+  "ar": "مطلوب"
+ },
+ "chooseUpTo": {
+  "en": "Choose up to",
+  "ar": "اختر حتى"
+ },
+ "pairsWith": {
+  "en": "Pairs beautifully with",
+  "ar": "يتناغم جميلاً مع"
+ },
+ "addTip": {
+  "en": "Add a tip",
+  "ar": "إضافة إكرامية"
+ },
+ "noTip": {
+  "en": "No tip",
+  "ar": "بدون إكرامية"
+ },
+ "custom": {
+  "en": "Custom",
+  "ar": "مخصص"
+ },
+ "payAtCounter": {
+  "en": "Pay at the counter",
+  "ar": "الدفع عند الكاونتر"
+ },
+ "payOnline": {
+  "en": "Pay online",
+  "ar": "الدفع إلكترونياً"
+ },
+ "paymentComingSoon": {
+  "en": "Online payment arrives soon — pay at the counter for now.",
+  "ar": "الدفع الإلكتروني قريباً — تفضّل بالدفع عند الكاونتر حالياً."
+ },
+ "payProcessing": {
+  "en": "Opening secure payment…",
+  "ar": "جارٍ فتح الدفع الآمن…"
+ },
+ "paymentCancelled": {
+  "en": "Payment cancelled.",
+  "ar": "أُلغيت عملية الدفع."
+ },
+ "paymentFailed": {
+  "en": "Payment didn’t go through — try again or pay at the counter.",
+  "ar": "لم تتم عملية الدفع — حاول مجدداً أو ادفع عند الكاونتر."
+ },
+ "orderStatus": {
+  "en": "Order status",
+  "ar": "حالة الطلب"
+ },
+ "placed": {
+  "en": "Placed",
+  "ar": "تم الاستلام"
+ },
+ "confirmed": {
+  "en": "Confirmed",
+  "ar": "مؤكَّد"
+ },
+ "preparing": {
+  "en": "Preparing",
+  "ar": "قيد التحضير"
+ },
+ "ready": {
+  "en": "Ready",
+  "ar": "جاهز"
+ },
+ "served": {
+  "en": "Served",
+  "ar": "قُدِّم"
+ },
+ "cancelled": {
+  "en": "Cancelled",
+  "ar": "أُلغي"
+ },
+ "orderNumber": {
+  "en": "Order",
+  "ar": "طلب"
+ },
+ "table": {
+  "en": "Table",
+  "ar": "طاولة"
+ },
+ "callWaiter": {
+  "en": "Call waiter",
+  "ar": "نداء النادل"
+ },
+ "quickRequests": {
+  "en": "Ask for",
+  "ar": "اطلب"
+ },
+ "requestSent": {
+  "en": "on its way",
+  "ar": "في الطريق"
+ },
+ "requestBill": {
+  "en": "Request the bill",
+  "ar": "طلب الحساب"
+ },
+ "billConfirmQuestion": {
+  "en": "Would you like us to bring your bill?",
+  "ar": "هل ترغب في إحضار الحساب؟"
+ },
+ "confirmBill": {
+  "en": "Yes, request the bill",
+  "ar": "نعم، اطلب الحساب"
+ },
+ "staffNotified": {
+  "en": "Staff notified",
+  "ar": "تم إبلاغ الفريق"
+ },
+ "staffOnTheWay": {
+  "en": "A team member is on the way",
+  "ar": "أحد أفراد الفريق في الطريق إليك"
+ },
+ "payWaiter": {
+  "en": "Pay with a waiter",
+  "ar": "الدفع عند النادل"
+ },
+ "payWaiterSent": {
+  "en": "A member of staff is on the way to take your payment.",
+  "ar": "أحد الموظفين في طريقه إليك لاستلام الدفع."
+ },
+ "payWaiterDone": {
+  "en": "A waiter is on the way",
+  "ar": "النادل في الطريق إليك"
+ },
+ "payWaiterDoneBody": {
+  "en": "Pay them at the table — no need to pay online.",
+  "ar": "ادفع له عند الطاولة — لا حاجة للدفع عبر الإنترنت."
+ },
+ "payWaiterPromptTitle": {
+  "en": "One last thing",
+  "ar": "خطوة أخيرة"
+ },
+ "payWaiterPromptSent": {
+  "en": "Your order is with the kitchen. Press \"Pay with a waiter\" and a member of staff will come to your car to take payment.",
+  "ar": "طلبك وصل إلى المطبخ. اضغط «الدفع عند النادل» وسيأتي أحد الموظفين إلى سيارتك لاستلام المبلغ."
+ },
+ "payWaiterPromptHeld": {
+  "en": "One more step — press \"Pay with a waiter\" to send your order to the kitchen and bring a member of staff to your car.",
+  "ar": "خطوة واحدة بعد — اضغط «الدفع عند النادل» لإرسال طلبك إلى المطبخ وحضور أحد الموظفين إلى سيارتك."
+ },
+ "payWaiterLater": {
+  "en": "Not now",
+  "ar": "ليس الآن"
+ },
+ "orderMore": {
+  "en": "Order more",
+  "ar": "اطلب المزيد"
+ },
+ "viewReceipt": {
+  "en": "View receipt",
+  "ar": "عرض الإيصال"
+ },
+ "receipt": {
+  "en": "Receipt",
+  "ar": "الإيصال"
+ },
+ "paymentConfirmed": {
+  "en": "Payment confirmed",
+  "ar": "تم تأكيد الدفع"
+ },
+ "paid": {
+  "en": "Paid",
+  "ar": "مدفوع"
+ },
+ "saveReceipt": {
+  "en": "Save receipt",
+  "ar": "حفظ الإيصال"
+ },
+ "shareFeedback": {
+  "en": "Share your impressions",
+  "ar": "شاركنا انطباعك"
+ },
+ "howWasIt": {
+  "en": "How was everything?",
+  "ar": "كيف كان كل شيء؟"
+ },
+ "foodRating": {
+  "en": "The food",
+  "ar": "الطعام"
+ },
+ "serviceRating": {
+  "en": "The service",
+  "ar": "الخدمة"
+ },
+ "commentHint": {
+  "en": "A few words, if you wish…",
+  "ar": "كلمات قليلة، إن شئت…"
+ },
+ "submitFeedback": {
+  "en": "Send",
+  "ar": "إرسال"
+ },
+ "skip": {
+  "en": "Skip",
+  "ar": "تخطّي"
+ },
+ "thankYou": {
+  "en": "Thank you.",
+  "ar": "شكراً لك."
+ },
+ "feedbackReceived": {
+  "en": "Your impressions help us refine every detail.",
+  "ar": "انطباعاتك تساعدنا على صقل كل التفاصيل."
+ },
+ "backToMenu": {
+  "en": "Back to menu",
+  "ar": "العودة إلى القائمة"
+ },
+ "invalidQr": {
+  "en": "This QR code is no longer valid.",
+  "ar": "رمز QR هذا لم يعد صالحاً."
+ },
+ "askStaff": {
+  "en": "Please ask a member of staff for assistance.",
+  "ar": "يرجى طلب المساعدة من أحد أفراد الفريق."
+ },
+ "noTenantTitle": {
+  "en": "Scan your table QR",
+  "ar": "امسح رمز طاولتك"
+ },
+ "noTenantBody": {
+  "en": "This page opens from the QR code on your table — scan it to see the menu and order.",
+  "ar": "تُفتح هذه الصفحة من رمز QR الموجود على طاولتك — امسحه لعرض القائمة والطلب."
+ },
+ "offlineShortly": {
+  "en": "Offline shortly",
+  "ar": "غير متاح مؤقتاً"
+ },
+ "offlineShortlyBody": {
+  "en": "We’re briefly offline. Please ask a member of staff or try again soon.",
+  "ar": "نحن غير متصلين مؤقتاً. يرجى سؤال أحد أفراد الفريق أو المحاولة قريباً."
+ },
+ "previewMenu": {
+  "en": "Menu",
+  "ar": "القائمة"
+ },
+ "scanToOrder": {
+  "en": "Scan the QR code on your table to order",
+  "ar": "امسح رمز QR على طاولتك لتقديم الطلب"
+ },
+ "couldntLoad": {
+  "en": "Couldn’t load the menu.",
+  "ar": "تعذّر تحميل القائمة."
+ },
+ "retry": {
+  "en": "Retry",
+  "ar": "إعادة المحاولة"
+ },
+ "couldntReach": {
+  "en": "Couldn’t reach the restaurant. Retry",
+  "ar": "تعذّر الوصول إلى المطعم. أعد المحاولة"
+ },
+ "menuLoading": {
+  "en": "Bringing you the menu…",
+  "ar": "جارٍ إحضار القائمة…"
+ },
+ "emptyMenu": {
+  "en": "Nothing on the menu just yet — please ask a member of staff.",
+  "ar": "لا توجد أصناف في القائمة بعد — يُرجى سؤال أحد الموظفين."
+ },
+ "minutes": {
+  "en": "min",
+  "ar": "دقيقة"
+ },
+ "readyIn": {
+  "en": "Ready in",
+  "ar": "جاهز خلال"
+ },
+ "yourSession": {
+  "en": "This sitting so far",
+  "ar": "جلستك حتى الآن"
+ },
+ "sessionTotal": {
+  "en": "Sitting total",
+  "ar": "إجمالي الجلسة"
+ },
+ "highDemand": {
+  "en": "We’re experiencing high demand — preparation may take longer",
+  "ar": "نشهد إقبالاً كبيراً — قد يستغرق التحضير وقتاً أطول"
+ },
+ "waitToCall": {
+  "en": "Available again in",
+  "ar": "متاح مجدداً خلال"
+ },
+ "ringBell": {
+  "en": "Ring for service",
+  "ar": "طلب الخدمة"
+ },
+ "bellNotePlaceholder": {
+  "en": "Extra napkins, water, a high chair… (optional)",
+  "ar": "مناديل، ماء، كرسي أطفال… (اختياري)"
+ },
+ "closeSheet": {
+  "en": "Close",
+  "ar": "إغلاق"
+ },
+ "chefNote": {
+  "en": "From the kitchen",
+  "ar": "من المطبخ"
+ },
+ "calories": {
+  "en": "kcal",
+  "ar": "سعرة"
+ },
+ "promotion": {
+  "en": "Offer",
+  "ar": "عرض"
+ },
+ "loyaltyJoin": {
+  "en": "Earn rewards on this order",
+  "ar": "اجمع نقاط المكافآت على هذا الطلب"
+ },
+ "loyaltyAlready": {
+  "en": "You are already a member.",
+  "ar": "أنت عضو بالفعل."
+ },
+ "loyaltyAlreadyBody": {
+  "en": "Your points are being collected on this order. Your card was emailed when you joined, and we do not resend it every visit.",
+  "ar": "نقاطك تُجمع على هذا الطلب. أُرسلت بطاقتك عند انضمامك — ولا نعيد إرسالها كل زيارة."
+ },
+ "loyaltyResendCard": {
+  "en": "Email my card again",
+  "ar": "أرسل بطاقتي مرة أخرى"
+ },
+ "loyaltyResent": {
+  "en": "Sent to {email} — check your inbox, and your spam folder.",
+  "ar": "أُرسلت إلى {email} — تحقق من بريدك ومن مجلد الرسائل غير المرغوبة."
+ },
+ "loyaltyUseNow": {
+  "en": "Already have points? You can spend them on this bill below, before you pay.",
+  "ar": "لديك نقاط؟ يمكنك استخدامها على هذه الفاتورة أدناه قبل الدفع."
+ },
+ "sending": {
+  "en": "Sending…",
+  "ar": "جارٍ الإرسال…"
+ },
+ "loyaltyEarnRate": {
+  "en": "Collect {n} points for every OMR you spend.",
+  "ar": "احصل على {n} نقطة لكل ريال تنفقه."
+ },
+ "punchPitch": {
+  "en": "Buy {n} coffees — the next one is on us.",
+  "ar": "اشترِ {n} أكواب قهوة — والتالي علينا."
+ },
+ "punchProgress": {
+  "en": "{c} of {n} stamps",
+  "ar": "{c} من {n} أختام"
+ },
+ "punchStamped": {
+  "en": "Stamped! Your card just earned {k}.",
+  "ar": "تم الختم! بطاقتك كسبت {k}."
+ },
+ "punchStampOne": {
+  "en": "a new stamp",
+  "ar": "ختماً جديداً"
+ },
+ "punchStampMany": {
+  "en": "{k} new stamps",
+  "ar": "{k} أختام جديدة"
+ },
+ "punchFreeReady": {
+  "en": "Your FREE coffee is ready — show this card at the counter.",
+  "ar": "قهوتك المجانية جاهزة — أظهر هذه البطاقة عند الكاشير."
+ },
+ "punchDone": {
+  "en": "Done",
+  "ar": "تم"
+ },
+ "punchFree": {
+  "en": "FREE",
+  "ar": "مجاناً"
+ },
+ "punchClaimTitle": {
+  "en": "Your card is full — this one’s on us",
+  "ar": "بطاقتك اكتملت — هذا الطلب علينا"
+ },
+ "punchClaimBody": {
+  "en": "Your stamps plus this order’s coffees cover a free item — claim it before you pay. The free one never uses a stamp.",
+  "ar": "أختامك مع أكواب هذا الطلب تكفي لصنف مجاني — اطلبه قبل الدفع. الصنف المجاني لا يستهلك ختماً إضافياً."
+ },
+ "punchClaimCta": {
+  "en": "Claim my free item",
+  "ar": "أريد صنفي المجاني"
+ },
+ "punchClaiming": {
+  "en": "Claiming…",
+  "ar": "جارٍ التطبيق…"
+ },
+ "punchClaimVerify": {
+  "en": "Verify it’s you — we’ll email a code to the address on your card.",
+  "ar": "تأكيد الهوية — سنرسل رمزاً إلى البريد المسجّل في بطاقتك."
+ },
+ "punchClaimedFree": {
+  "en": "{item} is on us — nothing to pay. Enjoy!",
+  "ar": "{item} علينا — لا شيء للدفع. بالهناء!"
+ },
+ "punchClaimedPartial": {
+  "en": "{item} is free — the bill has been updated.",
+  "ar": "{item} مجاناً — تم تحديث الفاتورة."
+ },
+ "curbsideSessionExpired": {
+  "en": "Your previous car session has ended — please enter your details again and place the order.",
+  "ar": "انتهت جلسة سيارتك السابقة — يرجى إدخال بياناتك مرة أخرى ثم إرسال الطلب."
+ },
+ "cartPunchPitch": {
+  "en": "Collect stamps — buy {n} coffees, the next one is free. Add your email to join.",
+  "ar": "اجمع الأختام — اشترِ {n} أكواب قهوة والتالي مجاناً. أضف بريدك الإلكتروني للانضمام."
+ },
+ "cartLoyaltyPitch": {
+  "en": "Earn {n} points per OMR on this order — add your email to join.",
+  "ar": "اكسب {n} نقطة لكل ريال في هذا الطلب — أضف بريدك الإلكتروني للانضمام."
+ },
+ "googleReviewCta": {
+  "en": "Share your review on Google ⭐",
+  "ar": "شارك تقييمك على جوجل ⭐"
+ },
+ "googleReviewCopied": {
+  "en": "Your words are copied — just paste them on Google.",
+  "ar": "تم نسخ كلماتك — الصقها في جوجل مباشرة."
+ },
+ "googleReviewHint": {
+  "en": "Opens Google — your review is posted from your own Google account.",
+  "ar": "يفتح جوجل — يُنشر التقييم من حسابك الخاص في جوجل."
+ },
+ "loyaltyEmail": {
+  "en": "Email address",
+  "ar": "البريد الإلكتروني"
+ },
+ "loyaltyMemberTitle": {
+  "en": "Loyalty member",
+  "ar": "عضو الولاء"
+ },
+ "loyaltyMemberBadge": {
+  "en": "This device holds your card — rewards are added to this order automatically.",
+  "ar": "بطاقتك محفوظة على هذا الجهاز — تُضاف المكافآت إلى طلبك تلقائياً."
+ },
+ "loyaltyEmailWhy": {
+  "en": "New members join with email + mobile — rewards are redeemed with a code sent to your email. Already a member? Your mobile alone finds your card.",
+  "ar": "الأعضاء الجدد يسجّلون بالبريد الإلكتروني ورقم الجوال — تُستبدل المكافآت برمز يُرسل إلى بريدك. عضو من قبل؟ رقم جوالك وحده يكفي للعثور على بطاقتك."
+ },
+ "loyaltyPhone": {
+  "en": "Mobile number",
+  "ar": "رقم الجوال"
+ },
+ "loyaltyCardCode": {
+  "en": "Loyalty card code",
+  "ar": "رمز بطاقة الولاء"
+ },
+ "loyaltyName": {
+  "en": "Your name (optional)",
+  "ar": "اسمك (اختياري)"
+ },
+ "loyaltyJoinCta": {
+  "en": "Join & earn",
+  "ar": "انضم واجمع النقاط"
+ },
+ "loyaltyJoining": {
+  "en": "Joining…",
+  "ar": "جارٍ الانضمام…"
+ },
+ "loyaltyJoined": {
+  "en": "You’re in — points land when you pay.",
+  "ar": "تم انضمامك — تُضاف النقاط عند الدفع."
+ },
+ "loyaltyError": {
+  "en": "Couldn’t enroll just now — please try again.",
+  "ar": "تعذّر التسجيل الآن — يرجى المحاولة مجدداً."
+ },
+ "loyaltyViewCard": {
+  "en": "View my loyalty card",
+  "ar": "عرض بطاقة الولاء"
+ },
+ "cardTitle": {
+  "en": "Loyalty Card",
+  "ar": "بطاقة الولاء"
+ },
+ "cardPoints": {
+  "en": "points",
+  "ar": "نقطة"
+ },
+ "cardWorth": {
+  "en": "worth {n} OMR",
+  "ar": "بقيمة {n} ر.ع"
+ },
+ "cardScanHint": {
+  "en": "Show this QR to our staff to redeem your points.",
+  "ar": "أظهر رمز QR لموظفينا لاستبدال نقاطك."
+ },
+ "cardSave": {
+  "en": "Save card image",
+  "ar": "حفظ صورة البطاقة"
+ },
+ "cardSaved": {
+  "en": "Card saved.",
+  "ar": "تم حفظ البطاقة."
+ },
+ "cardNotFound": {
+  "en": "This loyalty card could not be found.",
+  "ar": "تعذّر العثور على بطاقة الولاء هذه."
+ },
+ "cardMember": {
+  "en": "Member",
+  "ar": "العضو"
+ },
+ "cardCodeLabel": {
+  "en": "Card code",
+  "ar": "رمز البطاقة"
+ },
+ "cardCodeHint": {
+  "en": "Enter this code in the app to spend points on your bill.",
+  "ar": "أدخل هذا الرمز في التطبيق لاستخدام نقاطك على فاتورتك."
+ },
+ "cardCopy": {
+  "en": "Copy code",
+  "ar": "نسخ الرمز"
+ },
+ "cardCopied": {
+  "en": "Code copied.",
+  "ar": "تم نسخ الرمز."
+ },
+ "loyaltyRedeemTitle": {
+  "en": "Already a member? Use your points",
+  "ar": "عضو معنا؟ استخدم نقاطك"
+ },
+ "loyaltyRedeemIntro": {
+  "en": "Enter the code from your loyalty card to apply points to this bill.",
+  "ar": "أدخل الرمز الموجود على بطاقة الولاء لخصم النقاط من هذه الفاتورة."
+ },
+ "loyaltySavedCard": {
+  "en": "Your card is saved on this device — no code to type.",
+  "ar": "بطاقتك محفوظة على هذا الجهاز — لا حاجة لكتابة الرمز."
+ },
+ "loyaltyUseAnotherCard": {
+  "en": "Use a different card",
+  "ar": "استخدام بطاقة أخرى"
+ },
+ "loyaltyUseCard": {
+  "en": "Card code",
+  "ar": "رمز البطاقة"
+ },
+ "loyaltyUseEmail": {
+  "en": "Email me a code",
+  "ar": "أرسل رمزاً إلى بريدي"
+ },
+ "loyaltySendRegistered": {
+  "en": "Email my code — to my registered address",
+  "ar": "أرسل الرمز إلى بريدي المسجّل"
+ },
+ "loyaltySentTo": {
+  "en": "Code sent to {e} — check your inbox (and spam).",
+  "ar": "أُرسل الرمز إلى {e} — تحقق من بريدك (والرسائل غير المرغوبة)."
+ },
+ "loyaltyOtherEmail": {
+  "en": "Use a different email",
+  "ar": "استخدام بريد آخر"
+ },
+ "loyaltyResendIn": {
+  "en": "Resend in {s}s",
+  "ar": "إعادة الإرسال خلال {s} ث"
+ },
+ "loyaltyEmailIntro": {
+  "en": "Forgot your card? Enter your account email and we'll send a one-time code.",
+  "ar": "نسيت بطاقتك؟ أدخل بريدك الإلكتروني وسنرسل لك رمزاً لمرة واحدة."
+ },
+ "loyaltyEmailPlaceholder": {
+  "en": "Email on your loyalty account",
+  "ar": "البريد الإلكتروني لحساب الولاء"
+ },
+ "loyaltySendCode": {
+  "en": "Send code",
+  "ar": "إرسال الرمز"
+ },
+ "loyaltySendingCode": {
+  "en": "Sending…",
+  "ar": "جارٍ الإرسال…"
+ },
+ "loyaltyOtpSent": {
+  "en": "If that email has a loyalty card, a code is on the way.",
+  "ar": "إذا كان لهذا البريد بطاقة ولاء، فسيصلك الرمز قريباً."
+ },
+ "loyaltyOtpPlaceholder": {
+  "en": "Enter the 6-digit code",
+  "ar": "أدخل الرمز المكوّن من 6 أرقام"
+ },
+ "loyaltyVerify": {
+  "en": "Verify & continue",
+  "ar": "تحقّق وتابع"
+ },
+ "loyaltyVerifying": {
+  "en": "Verifying…",
+  "ar": "جارٍ التحقق…"
+ },
+ "loyaltyResend": {
+  "en": "Send a new code",
+  "ar": "إرسال رمز جديد"
+ },
+ "loyaltyEmailVerified": {
+  "en": "Email verified — checking your points…",
+  "ar": "تم التحقق من البريد — جارٍ عرض نقاطك…"
+ },
+ "loyaltyCheckPoints": {
+  "en": "Find my points",
+  "ar": "اعرض نقاطي"
+ },
+ "loyaltyChecking": {
+  "en": "Checking…",
+  "ar": "جارٍ التحقق…"
+ },
+ "loyaltyBalanceLine": {
+  "en": "You have {p} points · {v} OMR available",
+  "ar": "لديك {p} نقطة · {v} ر.ع متاحة"
+ },
+ "loyaltyApply": {
+  "en": "Apply {p} points · −{v} OMR",
+  "ar": "استخدم {p} نقطة · −{v} ر.ع"
+ },
+ "loyaltyApplying": {
+  "en": "Applying…",
+  "ar": "جارٍ التطبيق…"
+ },
+ "loyaltyRedeemed": {
+  "en": "Points applied — your bill is lower.",
+  "ar": "تم خصم النقاط — انخفضت فاتورتك."
+ },
+ "loyaltyNoMember": {
+  "en": "We couldn't find that loyalty card.",
+  "ar": "تعذّر العثور على بطاقة الولاء هذه."
+ },
+ "loyaltyNothingToRedeem": {
+  "en": "You need at least {m} points before you can redeem — keep earning!",
+  "ar": "تحتاج {m} نقطة على الأقل قبل الاستبدال — واصل جمع النقاط!"
+ },
+ "pointsEarnedKicker": {
+  "en": "Reward earned",
+  "ar": "مكافأة مكتسبة"
+ },
+ "pointsEarnedUnit": {
+  "en": "points",
+  "ar": "نقطة"
+ },
+ "pointsEarnedAdded": {
+  "en": "added to your account",
+  "ar": "أُضيفت إلى رصيدك"
+ },
+ "pointsBalanceNow": {
+  "en": "New balance · {n} points",
+  "ar": "رصيدك الجديد · {n} نقطة"
+ },
+ "curbside": {
+  "en": "Curbside",
+  "ar": "من السيارة"
+ },
+ "curbsideTitle": {
+  "en": "Order to your car",
+  "ar": "اطلب إلى سيارتك"
+ },
+ "curbsideIntro": {
+  "en": "Tell us your name and your car, and we’ll bring your order out to you.",
+  "ar": "أخبرنا باسمك وسيارتك، وسنُحضر طلبك إليك."
+ },
+ "curbsideDetailsTitle": {
+  "en": "Your car — so we bring it out to you",
+  "ar": "سيارتك — لنحضر طلبك إليها"
+ },
+ "curbsideCarType": {
+  "en": "Car type and colour (optional)",
+  "ar": "نوع السيارة ولونها (اختياري)"
+ },
+ "curbsideCarPlate": {
+  "en": "Car number",
+  "ar": "رقم السيارة"
+ },
+ "curbsideSavedCars": {
+  "en": "Your cars",
+  "ar": "سياراتك"
+ },
+ "curbsideForgetCar": {
+  "en": "Remove this car",
+  "ar": "إزالة هذه السيارة"
+ },
+ "curbsideName": {
+  "en": "Your name",
+  "ar": "اسمك"
+ },
+ "curbsideCar": {
+  "en": "Car / plate number",
+  "ar": "رقم السيارة / اللوحة"
+ },
+ "curbsideCarHint": {
+  "en": "e.g. White Land Cruiser · ‪DHO 1234‬",
+  "ar": "مثال: لاندكروزر أبيض · ‪DHO 1234‬"
+ },
+ "curbsidePhone": {
+  "en": "Mobile number (optional)",
+  "ar": "رقم الجوال (اختياري)"
+ },
+ "curbsideStart": {
+  "en": "Start my order",
+  "ar": "ابدأ طلبي"
+ },
+ "curbsideStarting": {
+  "en": "Starting…",
+  "ar": "جارٍ البدء…"
+ },
+ "curbsideNeedFields": {
+  "en": "Please enter your car number so we can find you.",
+  "ar": "يرجى إدخال رقم سيارتك حتى نتمكن من الوصول إليك."
+ },
+ "curbsideContinue": {
+  "en": "Continue your order",
+  "ar": "متابعة طلبك"
+ },
+ "curbsideNewCar": {
+  "en": "Not you? Start over",
+  "ar": "لست أنت؟ ابدأ من جديد"
+ },
+ "curbsidePickup": {
+  "en": "Pickup",
+  "ar": "الاستلام"
+ },
+ "curbsidePayFirst": {
+  "en": "Pay online — your order goes to the kitchen once payment is confirmed.",
+  "ar": "ادفع إلكترونياً — يُرسَل طلبك إلى المطبخ بمجرد تأكيد الدفع."
+ },
+ "curbsidePayStaff": {
+  "en": "Your order goes to the kitchen — pay a member of staff at your car.",
+  "ar": "يُرسَل طلبك إلى المطبخ — ادفع لأحد الموظفين عند سيارتك."
+ },
+ "curbsidePayNow": {
+  "en": "Pay now to send to the kitchen",
+  "ar": "ادفع الآن لإرسال الطلب إلى المطبخ"
+ },
+ "curbsideAwaiting": {
+  "en": "Awaiting payment",
+  "ar": "بانتظار الدفع"
+ },
+ "languageName": {
+  "en": "English",
+  "ar": "العربية"
+ }
+}
