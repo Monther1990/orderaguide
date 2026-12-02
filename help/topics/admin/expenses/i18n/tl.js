@@ -1,0 +1,102 @@
+export default {
+  areas: {
+    expenses: {
+      title: 'Gastos',
+      description: 'Dito mo inilalagay ang mga bill ng restaurant gaya ng renta, kuryente at sweldo, minamarkahan kapag bayad na, at nakikita ang totoong kita pagkatapos nito.',
+    },
+  },
+  topics: {
+    'admin.expenses.add-bill': {
+      title: 'Pagdagdag ng bill',
+      subtitle: 'Ilagay ang renta, kuryente o anumang gastos',
+      about: 'Ilagay dito ang bawat bill na dumarating sa restaurant, para totoo ang kitang nakikita mo.',
+      steps: [
+        'Dito naka-save ang mga bill mo at makikita ang totoong kita pagkatapos bayaran.',
+        'I-tap ang {newExpense}.',
+        'Pumili ng category at bigyan ng malinaw na pangalan ang bill.',
+        'I-type ang halaga at ang petsa kung kailan dapat bayaran.',
+        'Kung may VAT ang bill, i-type ang rate at sabihin kung kasama na ito sa halaga.',
+        'Iwanang {pending} kung hindi pa bayad. Gamitin ang {attach} para sa litrato.',
+        'I-tap ang {saveExpense}. Kusang nadadagdag ang reference number.',
+      ],
+    },
+    'admin.expenses.recurring': {
+      title: 'Paulit-ulit na bill',
+      subtitle: 'Renta o sweldo na bumabalik bawat buwan',
+      about: 'Ang paulit-ulit na bill ay kusang gumagawa ng susunod, kaya hindi makakalimutan ang renta at sweldo.',
+      steps: [
+        'Para sa bill na bumabalik, gaya ng renta, i-tap ang {newExpense}.',
+        'Punan ang category, pangalan at halaga gaya ng dati.',
+        'I-tick ang {recurringBill}. Gagawin para sa iyo ang susunod na bill.',
+        'Piliin kung gaano kadalas ito uulit at kung anong araw ng buwan.',
+        'Sabihin kung ang bawat bill ay para sa period na ito o sa nakaraan.',
+        'I-tap ang {saveExpense}. May {auto} sa listahan ang paulit-ulit na bill.',
+        'I-tap ang {recurring} para makita lang ang paulit-ulit na bill.',
+      ],
+    },
+    'admin.expenses.pay-dues': {
+      title: 'Pagbayad ng utang',
+      subtitle: 'Markahang bayad ang ilang bill nang sabay',
+      about: 'Kapag binayaran mo ang mga bill na dapat nang bayaran, markahan dito para mawala sa utang at mabilang sa kita.',
+      steps: [
+        'Ipinapakita ng banner na ito ang mga bill na due o late na at hindi pa bayad.',
+        'I-tap ang {payDues} para makita lahat sa isang listahan.',
+        'Alisin ang tick sa bill na hindi mo babayaran ngayon.',
+        'Tingnan ang petsa ng bayad, tapos piliin kung paano nagbayad sa {paidBy}.',
+        'I-tap ang {pay}. Nagiging {paid} ang mga bill at nawawala sa utang.',
+        'Para isang bill lang ang bayaran, gamitin ang button sa sarili nitong row.',
+      ],
+    },
+    'admin.expenses.profit': {
+      title: 'Kita at lugi',
+      subtitle: 'Tingnan ang totoong natitira pagkatapos ng pagkain, sweldo at bill',
+      about: 'Kinukuha ng profit panel ang benta at ibinabawas ang gastos sa pagkain, sweldo at bayad na bill, para makita ang totoong kita.',
+      steps: [
+        'Ipinapakita ng panel na ito ang totoong kinita ng restaurant sa pagitan ng dalawang petsa.',
+        'Piliin ang unang araw ng period na gusto mong tingnan.',
+        'Benta bawas gastos sa pagkain (COGS) ay ang gross profit.',
+        'Pagkatapos, ibinabawas ang sweldo at ang mga bill na binayaran mo.',
+        '{netProfit} ang natitira. Kapag green, kumita ka.',
+        '{duesToPay} ay mga bill na hindi pa bayad; {profitOnce} ang kita pagkabayad nila.',
+      ],
+    },
+    'admin.expenses.analytics': {
+      title: 'Analytics ng gastos',
+      subtitle: 'Tingnan kung aling gastos ang pinakamalaki',
+      about: 'Ipinapakita ng analytics kung saan napupunta ang pera mo, ayon sa category at sa araw, para sa mga petsang pinili mo.',
+      steps: [
+        'I-tap ang {analytics} para makita kung saan napupunta ang pera mo.',
+        'Ipinapakita ng {whereMoney} ang bawat gastos at ang parte nito sa lahat ng bill.',
+        'Ipinapakita ng {spendByDay} kung magkano ang binayaran mo bawat araw.',
+        'Sa ilalim: average bawat araw, pinakamalaking gastos at VAT ng mga bill na ito.',
+        'I-tap ang {hideAnalytics} para isara ang panel.',
+      ],
+    },
+    'admin.expenses.categories': {
+      title: 'Mga category ng gastos',
+      subtitle: 'Magdagdag ng sariling grupo at markahan ang sweldo',
+      about: 'Inaayos ng category ang mga bill sa grupo gaya ng renta o kuryente, para makita kung alin ang pinakamagastos.',
+      steps: [
+        'I-tap ang {categories} para makita ang mga grupo ng bill mo.',
+        'Handa na ang karaniwang category, may bilang ng bill ang bawat isa.',
+        'Sa {labour}, nabibilang bilang sweldo sa kita ang category, gaya ng Payroll.',
+        'Mag-type ng bagong pangalan, tapos i-tap ang {add}.',
+        'I-tap ang {retire} para itago ang category na hindi na ginagamit.',
+      ],
+    },
+    'admin.expenses.filters': {
+      title: 'Paghanap at pag-edit ng bill',
+      subtitle: 'I-filter, hanapin, i-export at ayusin ang bill',
+      about: 'Nasa listahan ang bawat bill sa mga petsa mo. I-filter, i-export, o buksan ang bill para ayusin.',
+      steps: [
+        'Ipinapakita ng listahan ang bawat bill sa pagitan ng dalawang petsa sa itaas.',
+        'I-tap ang {overdue} para makita lang ang mga late na bill.',
+        'I-tap ulit ang {all}, tapos maghanap ayon sa pangalan, vendor o reference.',
+        'Ang category at payment box ay nagpapaikli rin ng listahan.',
+        'Sine-save ng {exportCsv} o {exportPdf} ang listahan para sa accountant mo.',
+        'I-tap ang {edit} sa bill para baguhin ito o ayusin ang mali.',
+        'Baguhin ang kailangan at i-tap ang {saveExpense}. Binubura ito ng {deleteExpense}.',
+      ],
+    },
+  },
+};

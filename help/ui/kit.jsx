@@ -56,7 +56,7 @@ export function Btn({ kind = 'outline', active, children, tid, style, pressed, s
   const base = {
     display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: 6,
     height: h, padding: `0 ${size === 'sm' ? 10 : 14}px`, borderRadius: 2, whiteSpace: 'nowrap',
-    border: `1px solid ${C.strong}`, background: 'transparent', color: C.ink2, ...caps(s.ar),
+    borderWidth: 1, borderStyle: 'solid', borderColor: C.strong, background: 'transparent', color: C.ink2, ...caps(s.ar),
     width: full ? '100%' : undefined, transform: pressed ? 'scale(0.97)' : undefined,
   };
   const kinds = {
@@ -67,8 +67,8 @@ export function Btn({ kind = 'outline', active, children, tid, style, pressed, s
     disabled: { background: C.muted, borderColor: C.muted, color: C.base },
     accent: { color: C.accentSoft, borderColor: C.strong },
     danger: { color: C.accent, borderColor: C.accent },
-    ghost: { border: '1px solid transparent', color: C.muted },
-    link: { border: '1px solid transparent', color: C.accentSoft, padding: 0, height: 'auto' },
+    ghost: { borderColor: 'transparent', color: C.muted },
+    link: { borderColor: 'transparent', color: C.accentSoft, padding: 0, height: 'auto' },
   };
   return (
     <span ref={tid ? s.target(tid) : undefined} style={{ ...base, ...kinds[kind], ...style }}>

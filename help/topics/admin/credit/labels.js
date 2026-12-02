@@ -1,0 +1,45 @@
+// Credit accounts screen text, copied from the live app (EN) — research/admin/credit/NOTES.md.
+// AR = the live app's own strings (research/i18n/admin-en-ar.json). A missing `ar` falls back to EN.
+export const L = {
+  title: { en: 'Credit accounts', ar: 'الحسابات الآجلة' },
+  subHouse: { en: 'House accounts the POS can charge bills to' },
+  outstanding: { en: 'outstanding' },
+  newAccount: { en: 'New account', ar: 'حساب جديد' },
+  colAccount: { en: 'Account', ar: 'الحساب' },
+  colContact: { en: 'Contact', ar: 'وسيلة التواصل' },
+  colLimit: { en: 'Limit', ar: 'الحد' },
+  colBalance: { en: 'Balance owed', ar: 'الرصيد المستحق' },
+  colStatus: { en: 'Status', ar: 'الحالة' },
+  active: { en: 'Active', ar: 'نشط' },
+  edit: { en: 'Edit', ar: 'تعديل' },
+
+  // Ledger drawer
+  balanceOwed: { en: 'Balance owed', ar: 'الرصيد المستحق' },
+  creditLimit: { en: 'Credit limit', ar: 'حد الائتمان' },
+  recordPayment: { en: 'Record a payment', ar: 'تسجيل دفعة' },
+  amount: { en: 'Amount', ar: 'المبلغ' },
+  noteOpt: { en: 'Note (optional)', ar: 'ملاحظة (اختياري)' },
+  receive: { en: 'Receive', ar: 'استلام' },
+  ledger: { en: 'Ledger', ar: 'دفتر الحساب' },
+  charge: { en: 'Charge' },
+  payment: { en: 'Payment' },
+  adjustment: { en: 'Adjustment' },
+  owes: { en: 'Owes' },
+  close: { en: 'Close', ar: 'إغلاق' },
+
+  // New / edit account drawer
+  newTitle: { en: 'New credit account', ar: 'حساب آجل جديد' },
+  editTitle: { en: 'Edit account', ar: 'تعديل الحساب' },
+  accountName: { en: 'Account name', ar: 'اسم الحساب' },
+  accountPh: { en: 'e.g. Al Noor Trading LLC', ar: 'مثال: شركة النور للتجارة' },
+  contactPerson: { en: 'Contact person', ar: 'الشخص المسؤول' },
+  phone: { en: 'Phone', ar: 'رقم الجوال' },
+  email: { en: 'Email', ar: 'البريد الإلكتروني' },
+  limitHelp: { en: 'The POS refuses charges past this. Leave blank for no limit.', ar: 'يرفض الكاشير أي مبلغ يتجاوز هذا. اتركه فارغاً لبلا حد.' },
+  noLimit: { en: 'No limit', ar: 'بلا حد' },
+  notes: { en: 'Notes', ar: 'ملاحظات' },
+  cancel: { en: 'Cancel', ar: 'إلغاء' },
+  createAccount: { en: 'Create account', ar: 'إنشاء الحساب' },
+  save: { en: 'Save', ar: 'حفظ' },
+  activeHelp: { en: 'Disabled accounts can’t take new charges; the balance stays collectable.' },
+};

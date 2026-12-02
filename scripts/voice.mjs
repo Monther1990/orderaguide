@@ -91,12 +91,14 @@ async function tts(text, v, lang) {
   throw new Error(`ElevenLabs kept failing for ${lang}`);
 }
 
-/** Make sure every voice id exists on the account before spending characters. */
+/** Name of the voice, from the account's voices or the shared library (library voices work directly). */
 async function checkVoice(lang, v) {
-  const res = await fetch(`https://api.elevenlabs.io/v1/voices/${v.voice_id}`, { headers: { 'xi-api-key': KEY } });
-  if (!res.ok) throw new Error(`Voice for ${lang} (${v.voice_id}) not usable: ${res.status} ${(await res.text()).slice(0, 160)}`);
-  const j = await res.json();
-  return j.name;
+  const own = await fetch(`https://api.elevenlabs.io/v1/voices/${v.voice_id}`, { headers: { 'xi-api-key': KEY } });
+  if (own.ok) return (await own.json()).name;
+  const lib = await fetch(`https://api.elevenlabs.io/v1/shared-voices?search=${v.voice_id}&page_size=1`, { headers: { 'xi-api-key': KEY } });
+  const name = lib.ok ? (await lib.json()).voices?.[0]?.name : null;
+  if (!name) console.warn(`! ${lang}: voice ${v.voice_id} not found in the account or the library — trying anyway`);
+  return name || v.voice_id;
 }
 
 let chars = 0, made = 0, kept = 0, bytes = 0;

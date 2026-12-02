@@ -1,0 +1,102 @@
+export default {
+  areas: {
+    expenses: {
+      title: 'Matumizi',
+      description: 'Hapa unaandika bili za mgahawa kama kodi, umeme na mishahara, unazitia alama zikilipwa, na unaona faida halisi baada yake.',
+    },
+  },
+  topics: {
+    'admin.expenses.add-bill': {
+      title: 'Kuongeza bili',
+      subtitle: 'Andika kodi, umeme au gharama yoyote ya kila siku',
+      about: 'Andika hapa kila bili inayokuja mgahawani, ili faida unayoona iwe ya kweli.',
+      steps: [
+        'Matumizi huhifadhi bili zako na kuonyesha faida halisi baada ya kuzilipa.',
+        'Gusa {newExpense}.',
+        'Chagua aina na upe bili jina lililo wazi.',
+        'Andika kiasi na tarehe ya kulipa bili.',
+        'Kama bili ina VAT, andika kiwango na useme kama kiasi kinajumuisha VAT.',
+        'Iache {pending} kama bado haijalipwa. Tumia {attach} kuweka picha yake.',
+        'Gusa {saveExpense}. Nambari ya kumbukumbu inaongezwa yenyewe.',
+      ],
+    },
+    'admin.expenses.recurring': {
+      title: 'Bili zinazorudia',
+      subtitle: 'Kodi au mishahara inayorudi kila mwezi',
+      about: 'Bili inayorudia hutengeneza bili inayofuata yenyewe, kwa hiyo kodi na mishahara havisahauliki.',
+      steps: [
+        'Kwa bili inayorudi, kama kodi, gusa {newExpense}.',
+        'Jaza aina, jina na kiasi kama kawaida.',
+        'Weka tiki kwenye {recurringBill}. Bili inayofuata itatengenezwa kwako.',
+        'Chagua inarudia mara ngapi na siku gani ya mwezi.',
+        'Sema kama kila bili inalipia kipindi hiki au kilichopita.',
+        'Gusa {saveExpense}. Bili zinazorudia zinaonyesha {auto} kwenye orodha.',
+        'Gusa {recurring} kuona bili zinazorudia tu.',
+      ],
+    },
+    'admin.expenses.pay-dues': {
+      title: 'Kulipa madeni',
+      subtitle: 'Tia alama bili kadhaa kuwa zimelipwa kwa mara moja',
+      about: 'Ukilipa bili zinazodaiwa, ziwekee alama hapa ili ziondoke kwenye madeni na zihesabiwe kwenye faida.',
+      steps: [
+        'Bango hili linaonyesha bili zilizofika au kuchelewa na bado hazijalipwa.',
+        'Gusa {payDues} kuziona zote kwenye orodha moja.',
+        'Ondoa tiki kwenye bili yoyote usiyolipa sasa.',
+        'Angalia tarehe ya kulipa, kisha chagua ulivyolipa kwenye {paidBy}.',
+        'Gusa {pay}. Bili zinakuwa {paid} na kuondoka kwenye madeni.',
+        'Kulipa bili moja tu, tumia kitufe kilicho kwenye mstari wake.',
+      ],
+    },
+    'admin.expenses.profit': {
+      title: 'Faida na hasara',
+      subtitle: 'Ona kinachobaki kweli baada ya chakula, mishahara na bili',
+      about: 'Paneli ya faida inachukua mauzo yako na kutoa gharama ya chakula, mishahara na bili zilizolipwa, ili uone faida halisi.',
+      steps: [
+        'Paneli hii inaonyesha mgahawa ulipata kiasi gani kweli kati ya tarehe mbili.',
+        'Chagua siku ya kwanza ya kipindi unachotaka kuangalia.',
+        'Mauzo ukitoa gharama ya chakula (COGS) unapata faida ghafi.',
+        'Kisha mishahara na bili ulizolipa zinatolewa.',
+        '{netProfit} ndicho kinachobaki. Kijani maana yake umepata faida.',
+        '{duesToPay} ni bili ambazo hazijalipwa; {profitOnce} ni faida baada ya kuzilipa.',
+      ],
+    },
+    'admin.expenses.analytics': {
+      title: 'Uchambuzi wa matumizi',
+      subtitle: 'Ona gharama zipi ni kubwa zaidi',
+      about: 'Uchambuzi unaonyesha pesa zako zinakwenda wapi, kwa aina na kwa siku, kwa tarehe ulizochagua.',
+      steps: [
+        'Gusa {analytics} kuona pesa zako zinakwenda wapi.',
+        '{whereMoney} inaonyesha kila gharama na sehemu yake ya bili zote.',
+        '{spendByDay} inaonyesha ulilipa kiasi gani kila siku.',
+        'Chini yake: wastani wa siku, gharama kubwa zaidi na VAT ya bili hizi.',
+        'Gusa {hideAnalytics} kufunga paneli.',
+      ],
+    },
+    'admin.expenses.categories': {
+      title: 'Aina za matumizi',
+      subtitle: 'Ongeza makundi yako na tia alama za mishahara',
+      about: 'Aina hupanga bili zako kwenye makundi kama kodi au umeme, ili uone kinachogharimu zaidi.',
+      steps: [
+        'Gusa {categories} kuona makundi ambamo bili zako zimepangwa.',
+        'Aina za kawaida ziko tayari, kila moja na idadi ya bili zake.',
+        '{labour} hufanya aina ihesabiwe kama mishahara kwenye faida, kama Payroll.',
+        'Andika jina jipya, kisha gusa {add}.',
+        'Gusa {retire} kuficha aina usiyotumia tena.',
+      ],
+    },
+    'admin.expenses.filters': {
+      title: 'Kutafuta na kubadilisha bili',
+      subtitle: 'Chuja, tafuta, toa nje na urekebishe bili',
+      about: 'Orodha ya bili ina kila bili ya tarehe zako. Ichuje, itoe nje, au fungua bili kuirekebisha.',
+      steps: [
+        'Orodha inaonyesha kila bili kati ya tarehe mbili za juu.',
+        'Gusa {overdue} kuona bili zilizochelewa tu.',
+        'Gusa {all} tena, kisha tafuta kwa jina, msambazaji au kumbukumbu.',
+        'Visanduku vya aina na malipo vinapunguza orodha kwa njia hiyo hiyo.',
+        '{exportCsv} au {exportPdf} huhifadhi orodha unayoona kwa mhasibu wako.',
+        'Gusa {edit} kwenye bili kuibadilisha au kurekebisha kosa.',
+        'Badilisha unachohitaji na ugusa {saveExpense}. {deleteExpense} inaifuta.',
+      ],
+    },
+  },
+};
