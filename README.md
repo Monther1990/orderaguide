@@ -92,19 +92,28 @@ button name while the text shows the Arabic one.
 ## Status
 
 <!-- STATUS:START -->
-**Delivery: Admin (all sections).** 
+| App | Walkthroughs |
+|---|---|
+| Admin | 128 topics · 745 steps |
+| POS | 18 topics · 104 steps |
+| Kitchen display | 6 topics · 36 steps |
+| Waiter | 10 topics · 65 steps |
+| Guest QR menu | 11 topics · 55 steps |
+| **Total** | **173 topics · 1005 steps** |
+
 | | |
 |---|---|
-| Admin topics | 128 topics · 745 steps · 23 areas (Dashboard → Settings, Open app, Setup guide) |
-| Help languages (text) | 8: en, ar, bn, ml, my, sw, fa, tl |
-| Narration generated | en: 745 clips · ar: 745 clips |
-| Characters sent to ElevenLabs | 79,214 (plus 1,426 for the 3-sentence voice samples) |
-| Audio size | 48.5 MB (mono MP3, 64 kbps) |
-| Narration still to record | bn, ml, my, sw, fa, tl — scheduled for the coming months (ElevenLabs Creator plan: 121,096 characters/month) |
+| Help languages (text) | 8: en, ar, bn, ml, my, sw, fa, tl — every topic, every step |
+| Narration generated | en: 1005 clips · ar: 1005 clips (2010 clips) |
+| Characters sent to ElevenLabs | 108,165 (plus 1,426 for the 3-sentence voice samples) |
+| Audio size | 66.3 MB (mono MP3, 64 kbps) |
+| Narration still to record | bn, ml, my, sw, fa, tl — in the coming months (ElevenLabs Creator plan, 121,096 characters/month; ~55k characters per language). Until then those languages play with the sentence on screen. |
 | Awaiting native-speaker review | bn (বাংলা), ml (മലയാളം), my (မြန်မာ), sw (Kiswahili), fa (فارسی), tl (Filipino) — all marked `review: true` |
-| In progress | POS, waiter, kitchen display and guest QR menu guides |
 
-Notes: some on-screen labels show in English on the Arabic screens because the live app itself shows them only in English (hard-coded strings, not in its translations); names of dishes, ingredients, vendors and people are the restaurant's own data and stay as typed. In the live app the Stock tab's "Low stock" / "Out of stock" filters do not filter correctly, so the walkthrough explains the LOW tag instead of animating them.
+Notes:
+- Some on-screen labels show in English on the Arabic screens because the live apps themselves show them only in English (hard-coded strings, not in their translations). Names of dishes, ingredients, vendors and people are the restaurant's own data and stay as typed.
+- Parts that had no live data in the demo tenant (e.g. new KDS tickets, the POS shift sheet, Talabat orders, online card payment, refund approval, the punch card, the floor map) are rebuilt from each app's own code and text; research/<app>/NOTES.md marks them.
+- Issues seen in the live apps: Inventory → Stock "Low stock" / "Out of stock" filters don't filter correctly (the walkthrough explains the LOW tag instead); the KDS "Printer" panel opens under the header and can't be seen; a few waiter/POS labels stay English in Arabic mode.
 <!-- STATUS:END -->
 
 ## Research and privacy

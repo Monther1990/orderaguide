@@ -11918,5 +11918,4165 @@
   "duration": 5.695,
   "voice": "XdoLPWNt7ytn6BtU4FBf",
   "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.open/1": {
+  "hash": "63579f570a8495b6",
+  "chars": 61,
+  "bytes": 28046,
+  "duration": 3.5,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.open/2": {
+  "hash": "eed398f6c03b5e74",
+  "chars": 61,
+  "bytes": 28046,
+  "duration": 3.5,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.open/3": {
+  "hash": "4a88345209fbc7df",
+  "chars": 54,
+  "bytes": 27001,
+  "duration": 3.37,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.open/4": {
+  "hash": "d51f70697e5b711f",
+  "chars": 56,
+  "bytes": 29509,
+  "duration": 3.683,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.open/5": {
+  "hash": "1f423a9dca09afeb",
+  "chars": 56,
+  "bytes": 25538,
+  "duration": 3.187,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.close-shift/1": {
+  "hash": "fa71e6f916a2afd3",
+  "chars": 61,
+  "bytes": 27001,
+  "duration": 3.37,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.close-shift/2": {
+  "hash": "520cebf91995ecf6",
+  "chars": 27,
+  "bytes": 15716,
+  "duration": 1.959,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.close-shift/3": {
+  "hash": "7cb15d02c28bc58d",
+  "chars": 48,
+  "bytes": 21776,
+  "duration": 2.717,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.close-shift/4": {
+  "hash": "8a79196c55bb2e49",
+  "chars": 46,
+  "bytes": 31807,
+  "duration": 3.971,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.close-shift/5": {
+  "hash": "cdef8171696bad9e",
+  "chars": 64,
+  "bytes": 32434,
+  "duration": 4.049,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.close-shift/6": {
+  "hash": "ba599b8f14b58cbd",
+  "chars": 53,
+  "bytes": 30972,
+  "duration": 3.866,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.close-day/1": {
+  "hash": "b1167fb9acbbd245",
+  "chars": 58,
+  "bytes": 27210,
+  "duration": 3.396,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.close-day/2": {
+  "hash": "758e5e4d9b9c4c6a",
+  "chars": 49,
+  "bytes": 25747,
+  "duration": 3.213,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.close-day/3": {
+  "hash": "0d12bf8fff06297f",
+  "chars": 64,
+  "bytes": 27628,
+  "duration": 3.448,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.close-day/4": {
+  "hash": "4f3140df5839da2c",
+  "chars": 62,
+  "bytes": 30345,
+  "duration": 3.788,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.close-day/5": {
+  "hash": "a20f12ffcfbfaab6",
+  "chars": 72,
+  "bytes": 33688,
+  "duration": 4.206,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-shift.close-day/6": {
+  "hash": "07a3812761e44ff2",
+  "chars": 39,
+  "bytes": 20940,
+  "duration": 2.612,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.floor/1": {
+  "hash": "b691e5f120bac9fd",
+  "chars": 70,
+  "bytes": 32225,
+  "duration": 4.023,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.floor/2": {
+  "hash": "92fb46e63b3fd7db",
+  "chars": 78,
+  "bytes": 41003,
+  "duration": 5.12,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.floor/3": {
+  "hash": "1ebb3a614300b14d",
+  "chars": 29,
+  "bytes": 16134,
+  "duration": 2.011,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.floor/4": {
+  "hash": "2816350c5a20e013",
+  "chars": 67,
+  "bytes": 42256,
+  "duration": 5.277,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.floor/5": {
+  "hash": "469c35bfc349a5cd",
+  "chars": 71,
+  "bytes": 32852,
+  "duration": 4.101,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.floor/6": {
+  "hash": "f67d36dda82f8297",
+  "chars": 65,
+  "bytes": 35778,
+  "duration": 4.467,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.table/1": {
+  "hash": "0ed85f088d232126",
+  "chars": 64,
+  "bytes": 27628,
+  "duration": 3.448,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.table/2": {
+  "hash": "d391336777e4a352",
+  "chars": 51,
+  "bytes": 26165,
+  "duration": 3.265,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.table/3": {
+  "hash": "499ffb32ee899c7d",
+  "chars": 46,
+  "bytes": 27210,
+  "duration": 3.396,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.table/4": {
+  "hash": "7d1a30c81276a2bd",
+  "chars": 62,
+  "bytes": 29927,
+  "duration": 3.736,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.table/5": {
+  "hash": "89c00d052196e792",
+  "chars": 52,
+  "bytes": 24284,
+  "duration": 3.03,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.table/6": {
+  "hash": "fcff0ae600c49dd9",
+  "chars": 76,
+  "bytes": 39540,
+  "duration": 4.937,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.takeaway/1": {
+  "hash": "8ba985c9a9cc20a6",
+  "chars": 68,
+  "bytes": 33688,
+  "duration": 4.206,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.takeaway/2": {
+  "hash": "0ccd45bbd1b67236",
+  "chars": 53,
+  "bytes": 31389,
+  "duration": 3.918,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.takeaway/3": {
+  "hash": "752e95819cf24e98",
+  "chars": 51,
+  "bytes": 25538,
+  "duration": 3.187,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.takeaway/4": {
+  "hash": "b6e10ff81f4a3517",
+  "chars": 55,
+  "bytes": 30345,
+  "duration": 3.788,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.takeaway/5": {
+  "hash": "9ddcea2490550384",
+  "chars": 67,
+  "bytes": 32225,
+  "duration": 4.023,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.takeaway/6": {
+  "hash": "f9df1c63dd5ac957",
+  "chars": 66,
+  "bytes": 30554,
+  "duration": 3.814,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.takeaway/7": {
+  "hash": "89d0440fa97a5e89",
+  "chars": 69,
+  "bytes": 35151,
+  "duration": 4.389,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.curbside-delivery/1": {
+  "hash": "94ce92ef2c0655a5",
+  "chars": 73,
+  "bytes": 38495,
+  "duration": 4.807,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.curbside-delivery/2": {
+  "hash": "0a737096c0a1517c",
+  "chars": 57,
+  "bytes": 30554,
+  "duration": 3.814,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.curbside-delivery/3": {
+  "hash": "d4cd2da04424c65d",
+  "chars": 68,
+  "bytes": 35151,
+  "duration": 4.389,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.curbside-delivery/4": {
+  "hash": "e6e67ebb424ea616",
+  "chars": 53,
+  "bytes": 24284,
+  "duration": 3.03,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.curbside-delivery/5": {
+  "hash": "2f844d0503775e6c",
+  "chars": 68,
+  "bytes": 37659,
+  "duration": 4.702,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.curbside-delivery/6": {
+  "hash": "72868e47d90b352b",
+  "chars": 57,
+  "bytes": 29927,
+  "duration": 3.736,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.options/1": {
+  "hash": "a3b3e7d21750bb0f",
+  "chars": 53,
+  "bytes": 26165,
+  "duration": 3.265,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.options/2": {
+  "hash": "1a9f64ab01d38af8",
+  "chars": 42,
+  "bytes": 23866,
+  "duration": 2.978,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.options/3": {
+  "hash": "41bdfa9e78c46d1e",
+  "chars": 73,
+  "bytes": 40376,
+  "duration": 5.042,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.options/4": {
+  "hash": "e28fef66084e12ec",
+  "chars": 44,
+  "bytes": 27001,
+  "duration": 3.37,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.options/5": {
+  "hash": "fe585e56f5ae35bf",
+  "chars": 59,
+  "bytes": 28046,
+  "duration": 3.5,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.options/6": {
+  "hash": "8bf4cd4ceee68ae2",
+  "chars": 62,
+  "bytes": 29091,
+  "duration": 3.631,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.void/1": {
+  "hash": "a17d364280b7d9d5",
+  "chars": 76,
+  "bytes": 37032,
+  "duration": 4.624,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.void/2": {
+  "hash": "b57148af2e52839a",
+  "chars": 28,
+  "bytes": 16134,
+  "duration": 2.011,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.void/3": {
+  "hash": "9b76feffb158035e",
+  "chars": 51,
+  "bytes": 29091,
+  "duration": 3.631,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.void/4": {
+  "hash": "e54799f8978b1f95",
+  "chars": 73,
+  "bytes": 40376,
+  "duration": 5.042,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-orders.void/5": {
+  "hash": "6dccc60b8db26faf",
+  "chars": 63,
+  "bytes": 30554,
+  "duration": 3.814,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.cash/1": {
+  "hash": "abdb96eac55828f6",
+  "chars": 69,
+  "bytes": 31807,
+  "duration": 3.971,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.cash/2": {
+  "hash": "37e00091c4d08ef2",
+  "chars": 45,
+  "bytes": 25538,
+  "duration": 3.187,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.cash/3": {
+  "hash": "e805b41cf69eaa72",
+  "chars": 48,
+  "bytes": 23657,
+  "duration": 2.952,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.cash/4": {
+  "hash": "e0474ad732ec204f",
+  "chars": 39,
+  "bytes": 18433,
+  "duration": 2.299,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.cash/5": {
+  "hash": "df9c279df685963f",
+  "chars": 66,
+  "bytes": 33897,
+  "duration": 4.232,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.cash/6": {
+  "hash": "fe5987c94ca92da3",
+  "chars": 68,
+  "bytes": 35569,
+  "duration": 4.441,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.card-account/1": {
+  "hash": "ad1344a4e892588d",
+  "chars": 58,
+  "bytes": 28882,
+  "duration": 3.605,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.card-account/2": {
+  "hash": "d092fb96d05b8066",
+  "chars": 63,
+  "bytes": 31389,
+  "duration": 3.918,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.card-account/3": {
+  "hash": "e513da55cc89583f",
+  "chars": 55,
+  "bytes": 38077,
+  "duration": 4.754,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.card-account/4": {
+  "hash": "81332fad2b9f9d2b",
+  "chars": 46,
+  "bytes": 23866,
+  "duration": 2.978,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.card-account/5": {
+  "hash": "1239ed76ee3ab07d",
+  "chars": 57,
+  "bytes": 27628,
+  "duration": 3.448,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.card-account/6": {
+  "hash": "4830171a069a068d",
+  "chars": 75,
+  "bytes": 48108,
+  "duration": 6.008,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.split/1": {
+  "hash": "22ee014c55cf083e",
+  "chars": 60,
+  "bytes": 27210,
+  "duration": 3.396,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.split/2": {
+  "hash": "8aabfee390685fc3",
+  "chars": 72,
+  "bytes": 39958,
+  "duration": 4.989,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.split/3": {
+  "hash": "e1f9c5b38ee5530d",
+  "chars": 60,
+  "bytes": 29091,
+  "duration": 3.631,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.split/4": {
+  "hash": "449df75c101535c4",
+  "chars": 51,
+  "bytes": 28464,
+  "duration": 3.553,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.split/5": {
+  "hash": "3f67475cc5039178",
+  "chars": 76,
+  "bytes": 36196,
+  "duration": 4.519,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.discount/1": {
+  "hash": "559c9d883f514b3d",
+  "chars": 77,
+  "bytes": 37032,
+  "duration": 4.624,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.discount/2": {
+  "hash": "4830126b0ad2af42",
+  "chars": 63,
+  "bytes": 31807,
+  "duration": 3.971,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.discount/3": {
+  "hash": "9d913b91904bc7c9",
+  "chars": 63,
+  "bytes": 30972,
+  "duration": 3.866,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.discount/4": {
+  "hash": "01b49d3afb2c96a7",
+  "chars": 44,
+  "bytes": 21776,
+  "duration": 2.717,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.discount/5": {
+  "hash": "8cdc7da3181aa329",
+  "chars": 31,
+  "bytes": 15716,
+  "duration": 1.959,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.loyalty/1": {
+  "hash": "38c700d3121baab5",
+  "chars": 56,
+  "bytes": 26165,
+  "duration": 3.265,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.loyalty/2": {
+  "hash": "95e93e38d81fb142",
+  "chars": 62,
+  "bytes": 29091,
+  "duration": 3.631,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.loyalty/3": {
+  "hash": "cfc1a9ab3dbb4d46",
+  "chars": 41,
+  "bytes": 21358,
+  "duration": 2.664,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.loyalty/4": {
+  "hash": "a8e122f206499254",
+  "chars": 75,
+  "bytes": 43928,
+  "duration": 5.486,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.loyalty/5": {
+  "hash": "954f74e7ac7f78ec",
+  "chars": 68,
+  "bytes": 51869,
+  "duration": 6.478,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.loyalty/6": {
+  "hash": "07527f188b4827c2",
+  "chars": 68,
+  "bytes": 33897,
+  "duration": 4.232,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.print/1": {
+  "hash": "690df8a37339bb6b",
+  "chars": 63,
+  "bytes": 24284,
+  "duration": 3.03,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.print/2": {
+  "hash": "d3cef3bd69225000",
+  "chars": 70,
+  "bytes": 35151,
+  "duration": 4.389,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.print/3": {
+  "hash": "ef21e006da9d02ee",
+  "chars": 73,
+  "bytes": 35151,
+  "duration": 4.389,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.print/4": {
+  "hash": "e02adf431621ce94",
+  "chars": 35,
+  "bytes": 16970,
+  "duration": 2.116,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.print/5": {
+  "hash": "d4c0b424b4ba640c",
+  "chars": 66,
+  "bytes": 41003,
+  "duration": 5.12,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-payment.print/6": {
+  "hash": "bcf79494ae48a1ec",
+  "chars": 65,
+  "bytes": 32434,
+  "duration": 4.049,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.calls/1": {
+  "hash": "6f215f6cd0589c11",
+  "chars": 72,
+  "bytes": 33688,
+  "duration": 4.206,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.calls/2": {
+  "hash": "8254caab6adfc90f",
+  "chars": 55,
+  "bytes": 28882,
+  "duration": 3.605,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.calls/3": {
+  "hash": "809c795f532348a1",
+  "chars": 65,
+  "bytes": 33897,
+  "duration": 4.232,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.calls/4": {
+  "hash": "bc801ab64c0a752e",
+  "chars": 51,
+  "bytes": 23657,
+  "duration": 2.952,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.calls/5": {
+  "hash": "a2ba5bc90d276e8f",
+  "chars": 49,
+  "bytes": 33688,
+  "duration": 4.206,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.filters-map/1": {
+  "hash": "49852b5087bcba94",
+  "chars": 56,
+  "bytes": 27001,
+  "duration": 3.37,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.filters-map/2": {
+  "hash": "dde2f6ffca01ce76",
+  "chars": 44,
+  "bytes": 23866,
+  "duration": 2.978,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.filters-map/3": {
+  "hash": "0840bbdb90345820",
+  "chars": 59,
+  "bytes": 27001,
+  "duration": 3.37,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.filters-map/4": {
+  "hash": "fb63826d5836e54f",
+  "chars": 33,
+  "bytes": 18015,
+  "duration": 2.247,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.filters-map/5": {
+  "hash": "13e38d8857ba28b0",
+  "chars": 49,
+  "bytes": 23657,
+  "duration": 2.952,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.filters-map/6": {
+  "hash": "18a92bd66d041dc1",
+  "chars": 63,
+  "bytes": 39122,
+  "duration": 4.885,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.top-bar/1": {
+  "hash": "ca5e510de79eca6f",
+  "chars": 56,
+  "bytes": 29927,
+  "duration": 3.736,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.top-bar/2": {
+  "hash": "1b6132cfe9bff79a",
+  "chars": 56,
+  "bytes": 24702,
+  "duration": 3.082,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.top-bar/3": {
+  "hash": "9bdc2aaa46ff6d8f",
+  "chars": 64,
+  "bytes": 34315,
+  "duration": 4.284,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.top-bar/4": {
+  "hash": "45bc7341346fb4ef",
+  "chars": 35,
+  "bytes": 18433,
+  "duration": 2.299,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.top-bar/5": {
+  "hash": "7f5a63fed5b9c88c",
+  "chars": 70,
+  "bytes": 35778,
+  "duration": 4.467,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/pos.till-extras.top-bar/6": {
+  "hash": "9c85813f91ba7012",
+  "chars": 54,
+  "bytes": 26583,
+  "duration": 3.318,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.reading/1": {
+  "hash": "3985bc4af0574b15",
+  "chars": 76,
+  "bytes": 38495,
+  "duration": 4.807,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.reading/2": {
+  "hash": "07251ee7cd99c657",
+  "chars": 73,
+  "bytes": 37032,
+  "duration": 4.624,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.reading/3": {
+  "hash": "c1c81b69c1d1a9bb",
+  "chars": 74,
+  "bytes": 41003,
+  "duration": 5.12,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.reading/4": {
+  "hash": "1c810c1e3aa77f43",
+  "chars": 66,
+  "bytes": 39122,
+  "duration": 4.885,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.reading/5": {
+  "hash": "de8a9b98c941d7c5",
+  "chars": 65,
+  "bytes": 36614,
+  "duration": 4.571,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.reading/6": {
+  "hash": "8eb0862ba56f9d59",
+  "chars": 77,
+  "bytes": 43928,
+  "duration": 5.486,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.start-ready/1": {
+  "hash": "9adcdec54c3257af",
+  "chars": 62,
+  "bytes": 32225,
+  "duration": 4.023,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.start-ready/2": {
+  "hash": "6e475527bd85e2da",
+  "chars": 53,
+  "bytes": 27210,
+  "duration": 3.396,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.start-ready/3": {
+  "hash": "9275fd1105a7442e",
+  "chars": 76,
+  "bytes": 37241,
+  "duration": 4.65,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.start-ready/4": {
+  "hash": "9247c38f41a46cec",
+  "chars": 46,
+  "bytes": 24702,
+  "duration": 3.082,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.start-ready/5": {
+  "hash": "df094f2d25009936",
+  "chars": 75,
+  "bytes": 40585,
+  "duration": 5.068,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.sold-out/1": {
+  "hash": "5b1d15ca7c18972c",
+  "chars": 63,
+  "bytes": 28046,
+  "duration": 3.5,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.sold-out/2": {
+  "hash": "fc766efa27f10734",
+  "chars": 49,
+  "bytes": 24284,
+  "duration": 3.03,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.sold-out/3": {
+  "hash": "7aba4d8b9894db6c",
+  "chars": 82,
+  "bytes": 44346,
+  "duration": 5.538,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.sold-out/4": {
+  "hash": "12af87bfc7a0fc1d",
+  "chars": 55,
+  "bytes": 28464,
+  "duration": 3.553,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.tickets.sold-out/5": {
+  "hash": "b3758ded4bebf400",
+  "chars": 51,
+  "bytes": 29927,
+  "duration": 3.736,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.zones/1": {
+  "hash": "bdf9679511d13d08",
+  "chars": 60,
+  "bytes": 29091,
+  "duration": 3.631,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.zones/2": {
+  "hash": "db267963ea8a9694",
+  "chars": 52,
+  "bytes": 24284,
+  "duration": 3.03,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.zones/3": {
+  "hash": "bc92c4ca55a8b2cf",
+  "chars": 42,
+  "bytes": 21358,
+  "duration": 2.664,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.zones/4": {
+  "hash": "d7b2f2112e7954fc",
+  "chars": 75,
+  "bytes": 36196,
+  "duration": 4.519,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.zones/5": {
+  "hash": "a48b1b2dda023f81",
+  "chars": 55,
+  "bytes": 26583,
+  "duration": 3.318,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.zones/6": {
+  "hash": "81aac11c0b143c2a",
+  "chars": 79,
+  "bytes": 38495,
+  "duration": 4.807,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.zones/7": {
+  "hash": "7e0ae747bbd30f85",
+  "chars": 71,
+  "bytes": 36614,
+  "duration": 4.571,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.print-modes/1": {
+  "hash": "2fe0897cdbe6ebef",
+  "chars": 77,
+  "bytes": 38077,
+  "duration": 4.754,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.print-modes/2": {
+  "hash": "2ad5b85cb946a7f8",
+  "chars": 57,
+  "bytes": 30554,
+  "duration": 3.814,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.print-modes/3": {
+  "hash": "2f88823894817bd6",
+  "chars": 77,
+  "bytes": 42256,
+  "duration": 5.277,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.print-modes/4": {
+  "hash": "cf8555dd869e0ce5",
+  "chars": 61,
+  "bytes": 31389,
+  "duration": 3.918,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.print-modes/5": {
+  "hash": "a8157d685983cb1c",
+  "chars": 73,
+  "bytes": 45600,
+  "duration": 5.695,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.print-modes/6": {
+  "hash": "08864bc77d2ca914",
+  "chars": 48,
+  "bytes": 27628,
+  "duration": 3.448,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.print-modes/7": {
+  "hash": "44f8fe0e626e5fd8",
+  "chars": 74,
+  "bytes": 36196,
+  "duration": 4.519,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.sound/1": {
+  "hash": "c2970743cc6df335",
+  "chars": 65,
+  "bytes": 31389,
+  "duration": 3.918,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.sound/2": {
+  "hash": "35bcab07767394e7",
+  "chars": 77,
+  "bytes": 37659,
+  "duration": 4.702,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.sound/3": {
+  "hash": "9df59b801444a883",
+  "chars": 58,
+  "bytes": 28464,
+  "duration": 3.553,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.sound/4": {
+  "hash": "74338167785dac2c",
+  "chars": 68,
+  "bytes": 43928,
+  "duration": 5.486,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.sound/5": {
+  "hash": "442723e1fc140b8e",
+  "chars": 69,
+  "bytes": 35569,
+  "duration": 4.441,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/kds.station.sound/6": {
+  "hash": "86ac011bacf096cc",
+  "chars": 73,
+  "bytes": 34733,
+  "duration": 4.336,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.floor.overview/1": {
+  "hash": "96ecab38a3c5e8c0",
+  "chars": 66,
+  "bytes": 32852,
+  "duration": 4.101,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.floor.overview/2": {
+  "hash": "185c5022d875aed1",
+  "chars": 82,
+  "bytes": 42256,
+  "duration": 5.277,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.floor.overview/3": {
+  "hash": "2acfe780402363a8",
+  "chars": 54,
+  "bytes": 27210,
+  "duration": 3.396,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.floor.overview/4": {
+  "hash": "c2407ed370494918",
+  "chars": 71,
+  "bytes": 37241,
+  "duration": 4.65,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.floor.overview/5": {
+  "hash": "ad822063bf48fb53",
+  "chars": 67,
+  "bytes": 37659,
+  "duration": 4.702,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.floor.overview/6": {
+  "hash": "bf8018abb53a1786",
+  "chars": 50,
+  "bytes": 24284,
+  "duration": 3.03,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.floor.overview/7": {
+  "hash": "20486baad1e718a6",
+  "chars": 78,
+  "bytes": 41838,
+  "duration": 5.224,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.floor.seat/1": {
+  "hash": "64461b5ce3580f1c",
+  "chars": 64,
+  "bytes": 30972,
+  "duration": 3.866,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.floor.seat/2": {
+  "hash": "4d73048ab672fc67",
+  "chars": 39,
+  "bytes": 23657,
+  "duration": 2.952,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.floor.seat/3": {
+  "hash": "d5c93c3abdd8109c",
+  "chars": 39,
+  "bytes": 18851,
+  "duration": 2.351,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.floor.seat/4": {
+  "hash": "f64911c79bbf630d",
+  "chars": 47,
+  "bytes": 24702,
+  "duration": 3.082,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.floor.seat/5": {
+  "hash": "39c9dcf41b59707b",
+  "chars": 66,
+  "bytes": 35778,
+  "duration": 4.467,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.floor.seat/6": {
+  "hash": "7b9f382346ea8d81",
+  "chars": 57,
+  "bytes": 29509,
+  "duration": 3.683,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.floor.seat/7": {
+  "hash": "35fadc331ae10833",
+  "chars": 58,
+  "bytes": 37659,
+  "duration": 4.702,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.take-order/1": {
+  "hash": "2d8fa9f7b679e448",
+  "chars": 66,
+  "bytes": 28882,
+  "duration": 3.605,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.take-order/2": {
+  "hash": "85aa6ef3c6978133",
+  "chars": 68,
+  "bytes": 39540,
+  "duration": 4.937,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.take-order/3": {
+  "hash": "794806aaec85e358",
+  "chars": 66,
+  "bytes": 33270,
+  "duration": 4.153,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.take-order/4": {
+  "hash": "5e9baa31e0f6ad56",
+  "chars": 64,
+  "bytes": 34733,
+  "duration": 4.336,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.take-order/5": {
+  "hash": "94bacc012a33d50f",
+  "chars": 50,
+  "bytes": 22194,
+  "duration": 2.769,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.take-order/6": {
+  "hash": "308cb8814c16579a",
+  "chars": 64,
+  "bytes": 31807,
+  "duration": 3.971,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.take-order/7": {
+  "hash": "4de68abc5e94b762",
+  "chars": 64,
+  "bytes": 30972,
+  "duration": 3.866,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.serve/1": {
+  "hash": "096aa8d22081c11a",
+  "chars": 63,
+  "bytes": 31807,
+  "duration": 3.971,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.serve/2": {
+  "hash": "4fd23125f5132b6a",
+  "chars": 59,
+  "bytes": 30345,
+  "duration": 3.788,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.serve/3": {
+  "hash": "3251301810a84525",
+  "chars": 51,
+  "bytes": 29509,
+  "duration": 3.683,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.serve/4": {
+  "hash": "722fa5dc43adb84e",
+  "chars": 49,
+  "bytes": 22821,
+  "duration": 2.847,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.serve/5": {
+  "hash": "f50c0050fe333df6",
+  "chars": 60,
+  "bytes": 27628,
+  "duration": 3.448,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.other-system/1": {
+  "hash": "a3dfeaf27865af7e",
+  "chars": 75,
+  "bytes": 36196,
+  "duration": 4.519,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.other-system/2": {
+  "hash": "1cadb91580b75553",
+  "chars": 44,
+  "bytes": 24702,
+  "duration": 3.082,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.other-system/3": {
+  "hash": "b9dbdd25dba27bda",
+  "chars": 66,
+  "bytes": 33688,
+  "duration": 4.206,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.other-system/4": {
+  "hash": "860b5f7628d57a3e",
+  "chars": 60,
+  "bytes": 30345,
+  "duration": 3.788,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.other-system/5": {
+  "hash": "0e317301c40697b6",
+  "chars": 63,
+  "bytes": 31807,
+  "duration": 3.971,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.other-system/6": {
+  "hash": "1c6f35de82338ac3",
+  "chars": 65,
+  "bytes": 38077,
+  "duration": 4.754,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.ordering.other-system/7": {
+  "hash": "edcf87e7c468b6c4",
+  "chars": 70,
+  "bytes": 35151,
+  "duration": 4.389,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.guest-calls.calls/1": {
+  "hash": "e8e507dd1d4d0766",
+  "chars": 76,
+  "bytes": 35569,
+  "duration": 4.441,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.guest-calls.calls/2": {
+  "hash": "546c45dc31332c99",
+  "chars": 65,
+  "bytes": 33897,
+  "duration": 4.232,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.guest-calls.calls/3": {
+  "hash": "0add3a666a0a3452",
+  "chars": 53,
+  "bytes": 27628,
+  "duration": 3.448,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.guest-calls.calls/4": {
+  "hash": "6034f60d44356e8b",
+  "chars": 61,
+  "bytes": 32225,
+  "duration": 4.023,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.guest-calls.calls/5": {
+  "hash": "bc801ab64c0a752e",
+  "chars": 51,
+  "bytes": 23657,
+  "duration": 2.952,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.guest-calls.calls/6": {
+  "hash": "8cdd161c61a4c700",
+  "chars": 60,
+  "bytes": 38077,
+  "duration": 4.754,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.guest-calls.calls/7": {
+  "hash": "a6d931972bf6f020",
+  "chars": 75,
+  "bytes": 38913,
+  "duration": 4.859,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.cars.new-car/1": {
+  "hash": "cd4c037b045c5ef0",
+  "chars": 56,
+  "bytes": 27001,
+  "duration": 3.37,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.cars.new-car/2": {
+  "hash": "4ccca00bcbe83e97",
+  "chars": 62,
+  "bytes": 32852,
+  "duration": 4.101,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.cars.new-car/3": {
+  "hash": "3b15c7b8933a2de1",
+  "chars": 58,
+  "bytes": 30554,
+  "duration": 3.814,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.cars.new-car/4": {
+  "hash": "4990bdffe076114e",
+  "chars": 70,
+  "bytes": 43719,
+  "duration": 5.46,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.cars.new-car/5": {
+  "hash": "93172ab62b1ab778",
+  "chars": 77,
+  "bytes": 37659,
+  "duration": 4.702,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.cars.new-car/6": {
+  "hash": "cf99dbbc3267264c",
+  "chars": 72,
+  "bytes": 34315,
+  "duration": 4.284,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.cars.new-car/7": {
+  "hash": "07053650b49321c8",
+  "chars": 63,
+  "bytes": 28046,
+  "duration": 3.5,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.cars.deliver/1": {
+  "hash": "e4d740c6db10b9a1",
+  "chars": 73,
+  "bytes": 37241,
+  "duration": 4.65,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.cars.deliver/2": {
+  "hash": "57f116c072d0560d",
+  "chars": 35,
+  "bytes": 18015,
+  "duration": 2.247,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.cars.deliver/3": {
+  "hash": "fb80f933f68f7d8e",
+  "chars": 65,
+  "bytes": 31389,
+  "duration": 3.918,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.cars.deliver/4": {
+  "hash": "724e35526f76d410",
+  "chars": 56,
+  "bytes": 29091,
+  "duration": 3.631,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.cars.deliver/5": {
+  "hash": "7bcfe681cfe443bb",
+  "chars": 58,
+  "bytes": 27001,
+  "duration": 3.37,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.cars.deliver/6": {
+  "hash": "07586abb00bda1f1",
+  "chars": 67,
+  "bytes": 35569,
+  "duration": 4.441,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.collect.cash/1": {
+  "hash": "8a9f030d35bbafe4",
+  "chars": 62,
+  "bytes": 30972,
+  "duration": 3.866,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.collect.cash/2": {
+  "hash": "3f6bfd0df651759c",
+  "chars": 65,
+  "bytes": 32434,
+  "duration": 4.049,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.collect.cash/3": {
+  "hash": "12a205126d547451",
+  "chars": 61,
+  "bytes": 31807,
+  "duration": 3.971,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.collect.cash/4": {
+  "hash": "3886e1b56d65f7d8",
+  "chars": 43,
+  "bytes": 27001,
+  "duration": 3.37,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.collect.cash/5": {
+  "hash": "7341195cfb9c69e7",
+  "chars": 34,
+  "bytes": 20523,
+  "duration": 2.56,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.collect.cash/6": {
+  "hash": "f874ef5f6056c4e1",
+  "chars": 73,
+  "bytes": 39958,
+  "duration": 4.989,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.collect.cash/7": {
+  "hash": "b4d4f95ee7b1bc72",
+  "chars": 45,
+  "bytes": 24284,
+  "duration": 3.03,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.collect.card/1": {
+  "hash": "d121c6347fe22a3e",
+  "chars": 66,
+  "bytes": 33688,
+  "duration": 4.206,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.collect.card/2": {
+  "hash": "62d3abbf0e267305",
+  "chars": 31,
+  "bytes": 19478,
+  "duration": 2.429,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.collect.card/3": {
+  "hash": "8b1a94ec8f895877",
+  "chars": 56,
+  "bytes": 29091,
+  "duration": 3.631,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.collect.card/4": {
+  "hash": "1618185379017474",
+  "chars": 66,
+  "bytes": 28882,
+  "duration": 3.605,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/waiter.collect.card/5": {
+  "hash": "e5923806d22a4c51",
+  "chars": 53,
+  "bytes": 30972,
+  "duration": 3.866,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.browse/1": {
+  "hash": "a42196b4abd1bfd2",
+  "chars": 77,
+  "bytes": 40585,
+  "duration": 5.068,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.browse/2": {
+  "hash": "1a4627a975ff677e",
+  "chars": 66,
+  "bytes": 32852,
+  "duration": 4.101,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.browse/3": {
+  "hash": "118b79e9ed06a673",
+  "chars": 69,
+  "bytes": 33897,
+  "duration": 4.232,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.browse/4": {
+  "hash": "77fdf494a6b2ddbf",
+  "chars": 50,
+  "bytes": 28464,
+  "duration": 3.553,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.browse/5": {
+  "hash": "5da5f2a1e9bddfeb",
+  "chars": 64,
+  "bytes": 29509,
+  "duration": 3.683,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.browse/6": {
+  "hash": "b13c84662154dd98",
+  "chars": 51,
+  "bytes": 28882,
+  "duration": 3.605,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.dish/1": {
+  "hash": "a4ba72ca2c166026",
+  "chars": 63,
+  "bytes": 32434,
+  "duration": 4.049,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.dish/2": {
+  "hash": "db88dfad7cdca3ce",
+  "chars": 70,
+  "bytes": 35151,
+  "duration": 4.389,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.dish/3": {
+  "hash": "efd36c0adbec523b",
+  "chars": 68,
+  "bytes": 33270,
+  "duration": 4.153,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.dish/4": {
+  "hash": "50ff2c998c6df25b",
+  "chars": 68,
+  "bytes": 36614,
+  "duration": 4.571,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.dish/5": {
+  "hash": "bcd3beeba8e28e71",
+  "chars": 39,
+  "bytes": 17597,
+  "duration": 2.194,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.dish/6": {
+  "hash": "decdbeea1ae954a2",
+  "chars": 61,
+  "bytes": 30972,
+  "duration": 3.866,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.place-order/1": {
+  "hash": "8f32a3bcc3c92095",
+  "chars": 65,
+  "bytes": 28464,
+  "duration": 3.553,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.place-order/2": {
+  "hash": "d40df2ac05f6c1c0",
+  "chars": 62,
+  "bytes": 31389,
+  "duration": 3.918,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.place-order/3": {
+  "hash": "807f2d44c2ed3d8f",
+  "chars": 65,
+  "bytes": 29091,
+  "duration": 3.631,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.place-order/4": {
+  "hash": "e562f3ff3c5ff94c",
+  "chars": 43,
+  "bytes": 20314,
+  "duration": 2.534,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.place-order/5": {
+  "hash": "091d009fce4b1e15",
+  "chars": 69,
+  "bytes": 32852,
+  "duration": 4.101,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.place-order/6": {
+  "hash": "1f091e44e630d7ae",
+  "chars": 76,
+  "bytes": 36614,
+  "duration": 4.571,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.place-order/7": {
+  "hash": "1f43dd61044cd081",
+  "chars": 58,
+  "bytes": 26583,
+  "duration": 3.318,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.order-status/1": {
+  "hash": "f3ddf9cccb97bc0e",
+  "chars": 49,
+  "bytes": 22403,
+  "duration": 2.795,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.order-status/2": {
+  "hash": "a1bbbc71ffbb8b71",
+  "chars": 67,
+  "bytes": 42883,
+  "duration": 5.355,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.order-status/3": {
+  "hash": "cd3b366b8f974f8c",
+  "chars": 56,
+  "bytes": 25538,
+  "duration": 3.187,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.order-status/4": {
+  "hash": "2d37b32bc5a5be4a",
+  "chars": 51,
+  "bytes": 24702,
+  "duration": 3.082,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-ordering.order-status/5": {
+  "hash": "4e70afe0c84aceef",
+  "chars": 54,
+  "bytes": 30554,
+  "duration": 3.814,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-paying.pay-online/1": {
+  "hash": "6c407e2a283692f1",
+  "chars": 63,
+  "bytes": 26165,
+  "duration": 3.265,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-paying.pay-online/2": {
+  "hash": "788de55ced5a62c4",
+  "chars": 60,
+  "bytes": 32852,
+  "duration": 4.101,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-paying.pay-online/3": {
+  "hash": "a23fdb53ab1ded66",
+  "chars": 57,
+  "bytes": 25538,
+  "duration": 3.187,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-paying.pay-online/4": {
+  "hash": "27b0a91fe5c13315",
+  "chars": 56,
+  "bytes": 30345,
+  "duration": 3.788,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-paying.pay-online/5": {
+  "hash": "b350d63ec4edfab6",
+  "chars": 49,
+  "bytes": 21776,
+  "duration": 2.717,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-paying.pay-waiter/1": {
+  "hash": "acc066c3002be157",
+  "chars": 63,
+  "bytes": 29927,
+  "duration": 3.736,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-paying.pay-waiter/2": {
+  "hash": "17a5cc84a70c3048",
+  "chars": 63,
+  "bytes": 28882,
+  "duration": 3.605,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-paying.pay-waiter/3": {
+  "hash": "a83ae18f1555f151",
+  "chars": 68,
+  "bytes": 28464,
+  "duration": 3.553,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-paying.pay-waiter/4": {
+  "hash": "b453b014ff100153",
+  "chars": 45,
+  "bytes": 20314,
+  "duration": 2.534,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-paying.rewards/1": {
+  "hash": "510ca48c7b4d2abb",
+  "chars": 70,
+  "bytes": 36196,
+  "duration": 4.519,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-paying.rewards/2": {
+  "hash": "dfad3effc05ad159",
+  "chars": 53,
+  "bytes": 25538,
+  "duration": 3.187,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-paying.rewards/3": {
+  "hash": "96403f57b7027d3b",
+  "chars": 61,
+  "bytes": 28046,
+  "duration": 3.5,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-paying.rewards/4": {
+  "hash": "a1df4d371ed83097",
+  "chars": 64,
+  "bytes": 28464,
+  "duration": 3.553,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.call-waiter/1": {
+  "hash": "d0b64028ca2e5171",
+  "chars": 67,
+  "bytes": 29091,
+  "duration": 3.631,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.call-waiter/2": {
+  "hash": "bd768d1bc4f7a29b",
+  "chars": 33,
+  "bytes": 16134,
+  "duration": 2.011,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.call-waiter/3": {
+  "hash": "0aa6fa20e7e40c07",
+  "chars": 62,
+  "bytes": 31389,
+  "duration": 3.918,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.call-waiter/4": {
+  "hash": "9623ad8662e43351",
+  "chars": 49,
+  "bytes": 26165,
+  "duration": 3.265,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.call-waiter/5": {
+  "hash": "6e96e250dfb59f9c",
+  "chars": 59,
+  "bytes": 25747,
+  "duration": 3.213,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.request-bill/1": {
+  "hash": "e572fb92e56ad75a",
+  "chars": 64,
+  "bytes": 32852,
+  "duration": 4.101,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.request-bill/2": {
+  "hash": "7da5aa8c6812113b",
+  "chars": 50,
+  "bytes": 28046,
+  "duration": 3.5,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.request-bill/3": {
+  "hash": "ef6c4ddd777c6e61",
+  "chars": 69,
+  "bytes": 37659,
+  "duration": 4.702,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.request-bill/4": {
+  "hash": "25821cc93373256f",
+  "chars": 65,
+  "bytes": 29509,
+  "duration": 3.683,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.feedback/1": {
+  "hash": "d68ec49607f5d555",
+  "chars": 76,
+  "bytes": 34315,
+  "duration": 4.284,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.feedback/2": {
+  "hash": "622249bd312afc20",
+  "chars": 46,
+  "bytes": 30972,
+  "duration": 3.866,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.feedback/3": {
+  "hash": "62229f191e458ae5",
+  "chars": 56,
+  "bytes": 25538,
+  "duration": 3.187,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.feedback/4": {
+  "hash": "5604d3ead1d8244d",
+  "chars": 43,
+  "bytes": 22821,
+  "duration": 2.847,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.feedback/5": {
+  "hash": "df32db2ef17a31f2",
+  "chars": 52,
+  "bytes": 24284,
+  "duration": 3.03,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.language/1": {
+  "hash": "bd6b89eea996e3fc",
+  "chars": 40,
+  "bytes": 20523,
+  "duration": 2.56,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.language/2": {
+  "hash": "6275f6089f87431b",
+  "chars": 35,
+  "bytes": 20523,
+  "duration": 2.56,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.language/3": {
+  "hash": "5054424da1ac77f8",
+  "chars": 53,
+  "bytes": 27210,
+  "duration": 3.396,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "en/qr.guest-service.language/4": {
+  "hash": "441a1f37c90f7061",
+  "chars": 53,
+  "bytes": 26165,
+  "duration": 3.265,
+  "voice": "8GmsjNWRZ3Rk8VmRpvBZ",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.open/1": {
+  "hash": "511558ababacf427",
+  "chars": 44,
+  "bytes": 33897,
+  "duration": 4.232,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.open/2": {
+  "hash": "aa8f0afa8dbdf788",
+  "chars": 40,
+  "bytes": 30972,
+  "duration": 3.866,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.open/3": {
+  "hash": "ec7af048b1e41cfe",
+  "chars": 51,
+  "bytes": 41420,
+  "duration": 5.172,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.open/4": {
+  "hash": "2ccb64a57127cc32",
+  "chars": 53,
+  "bytes": 43719,
+  "duration": 5.46,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.open/5": {
+  "hash": "1fd3ee49225104ba",
+  "chars": 39,
+  "bytes": 32852,
+  "duration": 4.101,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.close-shift/1": {
+  "hash": "f73c8ffc12d82a9b",
+  "chars": 49,
+  "bytes": 33688,
+  "duration": 4.206,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.close-shift/2": {
+  "hash": "a2d6923e779640da",
+  "chars": 29,
+  "bytes": 20940,
+  "duration": 2.612,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.close-shift/3": {
+  "hash": "8637944cdb1ed801",
+  "chars": 34,
+  "bytes": 24702,
+  "duration": 3.082,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.close-shift/4": {
+  "hash": "99991702b5af95a6",
+  "chars": 42,
+  "bytes": 40376,
+  "duration": 5.042,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.close-shift/5": {
+  "hash": "15245d818a2c31e6",
+  "chars": 48,
+  "bytes": 40376,
+  "duration": 5.042,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.close-shift/6": {
+  "hash": "0a45e6135be63b4b",
+  "chars": 39,
+  "bytes": 38077,
+  "duration": 4.754,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.close-day/1": {
+  "hash": "c5ad0ab2894b96ea",
+  "chars": 49,
+  "bytes": 37241,
+  "duration": 4.65,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.close-day/2": {
+  "hash": "24b3d61ddd1d706f",
+  "chars": 45,
+  "bytes": 34733,
+  "duration": 4.336,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.close-day/3": {
+  "hash": "35886d683fe8a790",
+  "chars": 57,
+  "bytes": 40585,
+  "duration": 5.068,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.close-day/4": {
+  "hash": "6357ec4d58d7ebf8",
+  "chars": 54,
+  "bytes": 39958,
+  "duration": 4.989,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.close-day/5": {
+  "hash": "8a25279c5177d148",
+  "chars": 63,
+  "bytes": 49153,
+  "duration": 6.139,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-shift.close-day/6": {
+  "hash": "965d7d1519569b35",
+  "chars": 39,
+  "bytes": 33270,
+  "duration": 4.153,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.floor/1": {
+  "hash": "ee9ca21d37e98abc",
+  "chars": 74,
+  "bytes": 51452,
+  "duration": 6.426,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.floor/2": {
+  "hash": "2a915fe9a0021701",
+  "chars": 84,
+  "bytes": 59184,
+  "duration": 7.393,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.floor/3": {
+  "hash": "3826be3a17acb9d6",
+  "chars": 30,
+  "bytes": 23657,
+  "duration": 2.952,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.floor/4": {
+  "hash": "d57a99d1558ffa69",
+  "chars": 50,
+  "bytes": 42465,
+  "duration": 5.303,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.floor/5": {
+  "hash": "99b18a357d659bce",
+  "chars": 62,
+  "bytes": 48526,
+  "duration": 6.06,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.floor/6": {
+  "hash": "42e3adeed93c31f4",
+  "chars": 58,
+  "bytes": 48526,
+  "duration": 6.06,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.table/1": {
+  "hash": "6ccdaa474e67e9ac",
+  "chars": 55,
+  "bytes": 38495,
+  "duration": 4.807,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.table/2": {
+  "hash": "c9e09570e7339051",
+  "chars": 43,
+  "bytes": 33270,
+  "duration": 4.153,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.table/3": {
+  "hash": "bf2c1b21886b3033",
+  "chars": 47,
+  "bytes": 35151,
+  "duration": 4.389,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.table/4": {
+  "hash": "1a75eca26148ab13",
+  "chars": 62,
+  "bytes": 55631,
+  "duration": 6.949,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.table/5": {
+  "hash": "7f1a785522ea6d10",
+  "chars": 42,
+  "bytes": 32852,
+  "duration": 4.101,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.table/6": {
+  "hash": "037216a4c5851439",
+  "chars": 66,
+  "bytes": 54377,
+  "duration": 6.792,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.takeaway/1": {
+  "hash": "37a186b0711abd24",
+  "chars": 60,
+  "bytes": 47272,
+  "duration": 5.904,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.takeaway/2": {
+  "hash": "d4fabd380d33b65d",
+  "chars": 41,
+  "bytes": 37032,
+  "duration": 4.624,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.takeaway/3": {
+  "hash": "7985f1e00118a97d",
+  "chars": 45,
+  "bytes": 34315,
+  "duration": 4.284,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.takeaway/4": {
+  "hash": "dc25c46364a21678",
+  "chars": 50,
+  "bytes": 43719,
+  "duration": 5.46,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.takeaway/5": {
+  "hash": "b6c4ad660f672e3b",
+  "chars": 56,
+  "bytes": 41838,
+  "duration": 5.224,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.takeaway/6": {
+  "hash": "129264076f665f18",
+  "chars": 47,
+  "bytes": 35151,
+  "duration": 4.389,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.takeaway/7": {
+  "hash": "053a1838a0b25ec8",
+  "chars": 70,
+  "bytes": 62318,
+  "duration": 7.784,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.curbside-delivery/1": {
+  "hash": "5ad98eebe76a9f89",
+  "chars": 71,
+  "bytes": 51452,
+  "duration": 6.426,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.curbside-delivery/2": {
+  "hash": "83b5273f2e7e2e7a",
+  "chars": 53,
+  "bytes": 45182,
+  "duration": 5.642,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.curbside-delivery/3": {
+  "hash": "43fbd59a49f7c6e1",
+  "chars": 65,
+  "bytes": 56676,
+  "duration": 7.079,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.curbside-delivery/4": {
+  "hash": "a7d58741b562fb16",
+  "chars": 41,
+  "bytes": 27001,
+  "duration": 3.37,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.curbside-delivery/5": {
+  "hash": "2998b79cab35ba48",
+  "chars": 47,
+  "bytes": 50407,
+  "duration": 6.296,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.curbside-delivery/6": {
+  "hash": "005d84930af77651",
+  "chars": 55,
+  "bytes": 45600,
+  "duration": 5.695,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.options/1": {
+  "hash": "f6fb11dcb154d04f",
+  "chars": 42,
+  "bytes": 29509,
+  "duration": 3.683,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.options/2": {
+  "hash": "b3c03c33580411ef",
+  "chars": 38,
+  "bytes": 31807,
+  "duration": 3.971,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.options/3": {
+  "hash": "a65a692094a7b624",
+  "chars": 66,
+  "bytes": 59184,
+  "duration": 7.393,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.options/4": {
+  "hash": "824a29e3fc660a9f",
+  "chars": 41,
+  "bytes": 36196,
+  "duration": 4.519,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.options/5": {
+  "hash": "97fc92c59191c53d",
+  "chars": 43,
+  "bytes": 36196,
+  "duration": 4.519,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.options/6": {
+  "hash": "345b96391e253174",
+  "chars": 56,
+  "bytes": 45600,
+  "duration": 5.695,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.void/1": {
+  "hash": "33e94aa9c1ddba1e",
+  "chars": 59,
+  "bytes": 44346,
+  "duration": 5.538,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.void/2": {
+  "hash": "cfe4f1e1e4890f48",
+  "chars": 24,
+  "bytes": 17179,
+  "duration": 2.142,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.void/3": {
+  "hash": "d94d12edadf0c7d1",
+  "chars": 44,
+  "bytes": 32434,
+  "duration": 4.049,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.void/4": {
+  "hash": "4084e0989c64850b",
+  "chars": 63,
+  "bytes": 50616,
+  "duration": 6.322,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-orders.void/5": {
+  "hash": "f33239d3996ea08e",
+  "chars": 52,
+  "bytes": 41420,
+  "duration": 5.172,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.cash/1": {
+  "hash": "77484cb915f5dddd",
+  "chars": 67,
+  "bytes": 43928,
+  "duration": 5.486,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.cash/2": {
+  "hash": "6e619a48c01ba9f7",
+  "chars": 40,
+  "bytes": 33270,
+  "duration": 4.153,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.cash/3": {
+  "hash": "4b79aa15f2ae5181",
+  "chars": 58,
+  "bytes": 43928,
+  "duration": 5.486,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.cash/4": {
+  "hash": "6b25835bf7a3e943",
+  "chars": 43,
+  "bytes": 30972,
+  "duration": 3.866,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.cash/5": {
+  "hash": "a45f69788cb5eb9d",
+  "chars": 56,
+  "bytes": 42256,
+  "duration": 5.277,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.cash/6": {
+  "hash": "aa9a4c5b17e650aa",
+  "chars": 67,
+  "bytes": 49153,
+  "duration": 6.139,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.card-account/1": {
+  "hash": "846628bea0a0b200",
+  "chars": 61,
+  "bytes": 45809,
+  "duration": 5.721,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.card-account/2": {
+  "hash": "b5aee72ad82839b8",
+  "chars": 52,
+  "bytes": 43928,
+  "duration": 5.486,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.card-account/3": {
+  "hash": "1ace857371d16ebb",
+  "chars": 45,
+  "bytes": 56676,
+  "duration": 7.079,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.card-account/4": {
+  "hash": "31547b08d6b2c10a",
+  "chars": 35,
+  "bytes": 27628,
+  "duration": 3.448,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.card-account/5": {
+  "hash": "dfccbbca9266d352",
+  "chars": 36,
+  "bytes": 29091,
+  "duration": 3.631,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.card-account/6": {
+  "hash": "1779b81843dc1c0e",
+  "chars": 79,
+  "bytes": 76320,
+  "duration": 9.535,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.split/1": {
+  "hash": "b449378f537d8fa9",
+  "chars": 45,
+  "bytes": 33688,
+  "duration": 4.206,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.split/2": {
+  "hash": "634db4c24309b164",
+  "chars": 75,
+  "bytes": 53959,
+  "duration": 6.74,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.split/3": {
+  "hash": "c11893644e409a76",
+  "chars": 56,
+  "bytes": 45809,
+  "duration": 5.721,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.split/4": {
+  "hash": "7b154009c27fa8f4",
+  "chars": 46,
+  "bytes": 33897,
+  "duration": 4.232,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.split/5": {
+  "hash": "fe2a1ce309d8dae9",
+  "chars": 64,
+  "bytes": 52287,
+  "duration": 6.531,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.discount/1": {
+  "hash": "7830719cd6abd814",
+  "chars": 68,
+  "bytes": 51869,
+  "duration": 6.478,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.discount/2": {
+  "hash": "474d47752a46c12c",
+  "chars": 42,
+  "bytes": 33897,
+  "duration": 4.232,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.discount/3": {
+  "hash": "94eab5271e632c0b",
+  "chars": 54,
+  "bytes": 41003,
+  "duration": 5.12,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.discount/4": {
+  "hash": "ac5b8f60771e6f04",
+  "chars": 38,
+  "bytes": 29509,
+  "duration": 3.683,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.discount/5": {
+  "hash": "c6e0a64c9fd6ae5a",
+  "chars": 25,
+  "bytes": 17597,
+  "duration": 2.194,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.loyalty/1": {
+  "hash": "be0ca550ccb1a318",
+  "chars": 55,
+  "bytes": 43301,
+  "duration": 5.407,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.loyalty/2": {
+  "hash": "4c4ab95e423737bd",
+  "chars": 47,
+  "bytes": 37659,
+  "duration": 4.702,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.loyalty/3": {
+  "hash": "2e49acdff9242642",
+  "chars": 33,
+  "bytes": 35151,
+  "duration": 4.389,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.loyalty/4": {
+  "hash": "d195017b80c75023",
+  "chars": 74,
+  "bytes": 63363,
+  "duration": 7.915,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.loyalty/5": {
+  "hash": "4302415242324ce3",
+  "chars": 61,
+  "bytes": 71096,
+  "duration": 8.882,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.loyalty/6": {
+  "hash": "0a908b3f65158835",
+  "chars": 60,
+  "bytes": 41420,
+  "duration": 5.172,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.print/1": {
+  "hash": "dcb496340ce8e48d",
+  "chars": 47,
+  "bytes": 33897,
+  "duration": 4.232,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.print/2": {
+  "hash": "85a2ab93276d9ca5",
+  "chars": 50,
+  "bytes": 38495,
+  "duration": 4.807,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.print/3": {
+  "hash": "fa515733c63d9a64",
+  "chars": 73,
+  "bytes": 57094,
+  "duration": 7.131,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.print/4": {
+  "hash": "6199dbfdfd0d1e52",
+  "chars": 35,
+  "bytes": 24702,
+  "duration": 3.082,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.print/5": {
+  "hash": "f53c2bdecd69b1a0",
+  "chars": 65,
+  "bytes": 58975,
+  "duration": 7.367,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-payment.print/6": {
+  "hash": "dfd5ee3b4c43c689",
+  "chars": 66,
+  "bytes": 45809,
+  "duration": 5.721,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.calls/1": {
+  "hash": "86736a9ab8fbaef0",
+  "chars": 66,
+  "bytes": 49153,
+  "duration": 6.139,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.calls/2": {
+  "hash": "6ccd20bb3f9ab710",
+  "chars": 58,
+  "bytes": 45182,
+  "duration": 5.642,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.calls/3": {
+  "hash": "25e73f2155a6b914",
+  "chars": 49,
+  "bytes": 38495,
+  "duration": 4.807,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.calls/4": {
+  "hash": "11d30c2470707996",
+  "chars": 45,
+  "bytes": 38077,
+  "duration": 4.754,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.calls/5": {
+  "hash": "ce336e491808d47b",
+  "chars": 48,
+  "bytes": 39958,
+  "duration": 4.989,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.filters-map/1": {
+  "hash": "bbb0a18abcfbaf48",
+  "chars": 52,
+  "bytes": 37241,
+  "duration": 4.65,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.filters-map/2": {
+  "hash": "04cfc374722c55e9",
+  "chars": 45,
+  "bytes": 32434,
+  "duration": 4.049,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.filters-map/3": {
+  "hash": "fa22df959a19e36e",
+  "chars": 48,
+  "bytes": 33688,
+  "duration": 4.206,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.filters-map/4": {
+  "hash": "d17f5c85f597ef32",
+  "chars": 34,
+  "bytes": 26583,
+  "duration": 3.318,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.filters-map/5": {
+  "hash": "dc2ad7cfc04a33db",
+  "chars": 39,
+  "bytes": 29927,
+  "duration": 3.736,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.filters-map/6": {
+  "hash": "b6fdebe36b892061",
+  "chars": 69,
+  "bytes": 55840,
+  "duration": 6.975,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.top-bar/1": {
+  "hash": "5e27a4184c5fc6d7",
+  "chars": 54,
+  "bytes": 38077,
+  "duration": 4.754,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.top-bar/2": {
+  "hash": "c20ccec467eaf853",
+  "chars": 44,
+  "bytes": 34733,
+  "duration": 4.336,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.top-bar/3": {
+  "hash": "32e0c36de4b2a959",
+  "chars": 80,
+  "bytes": 55840,
+  "duration": 6.975,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.top-bar/4": {
+  "hash": "263e41b1685c654c",
+  "chars": 32,
+  "bytes": 25538,
+  "duration": 3.187,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.top-bar/5": {
+  "hash": "00598a2e6e8ae639",
+  "chars": 70,
+  "bytes": 52287,
+  "duration": 6.531,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/pos.till-extras.top-bar/6": {
+  "hash": "647893102091c8c0",
+  "chars": 52,
+  "bytes": 39958,
+  "duration": 4.989,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.reading/1": {
+  "hash": "13e35cba489c823a",
+  "chars": 62,
+  "bytes": 53750,
+  "duration": 6.713,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.reading/2": {
+  "hash": "b246f918efe87d02",
+  "chars": 53,
+  "bytes": 43928,
+  "duration": 5.486,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.reading/3": {
+  "hash": "1a4e1bf20abc5057",
+  "chars": 64,
+  "bytes": 58975,
+  "duration": 7.367,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.reading/4": {
+  "hash": "d262bd55064ceb86",
+  "chars": 52,
+  "bytes": 42465,
+  "duration": 5.303,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.reading/5": {
+  "hash": "1054be8b9cc96b1b",
+  "chars": 53,
+  "bytes": 41420,
+  "duration": 5.172,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.reading/6": {
+  "hash": "382de43809e9af2d",
+  "chars": 67,
+  "bytes": 61483,
+  "duration": 7.68,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.start-ready/1": {
+  "hash": "eff13cb87f1919a0",
+  "chars": 57,
+  "bytes": 45809,
+  "duration": 5.721,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.start-ready/2": {
+  "hash": "6ae49471b2d2b623",
+  "chars": 40,
+  "bytes": 30972,
+  "duration": 3.866,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.start-ready/3": {
+  "hash": "ddf3c95faacc86b6",
+  "chars": 65,
+  "bytes": 53959,
+  "duration": 6.74,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.start-ready/4": {
+  "hash": "be7105ba457a5e9e",
+  "chars": 34,
+  "bytes": 29509,
+  "duration": 3.683,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.start-ready/5": {
+  "hash": "7aafab08620cd06f",
+  "chars": 59,
+  "bytes": 43719,
+  "duration": 5.46,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.sold-out/1": {
+  "hash": "3a45f52e66930891",
+  "chars": 44,
+  "bytes": 38495,
+  "duration": 4.807,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.sold-out/2": {
+  "hash": "361c40a5bb2a30ee",
+  "chars": 42,
+  "bytes": 31807,
+  "duration": 3.971,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.sold-out/3": {
+  "hash": "78135c45bc39f8d8",
+  "chars": 72,
+  "bytes": 54795,
+  "duration": 6.844,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.sold-out/4": {
+  "hash": "b17c9d16a63e4bba",
+  "chars": 43,
+  "bytes": 42256,
+  "duration": 5.277,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.tickets.sold-out/5": {
+  "hash": "75fd479517382a2b",
+  "chars": 63,
+  "bytes": 48108,
+  "duration": 6.008,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.zones/1": {
+  "hash": "e36c369493325f38",
+  "chars": 58,
+  "bytes": 44346,
+  "duration": 5.538,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.zones/2": {
+  "hash": "cbe61b7285ea1126",
+  "chars": 36,
+  "bytes": 27628,
+  "duration": 3.448,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.zones/3": {
+  "hash": "b4c57e103e58fcaf",
+  "chars": 36,
+  "bytes": 28882,
+  "duration": 3.605,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.zones/4": {
+  "hash": "8e979e0f4594b4a7",
+  "chars": 65,
+  "bytes": 49153,
+  "duration": 6.139,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.zones/5": {
+  "hash": "e87953447959c46e",
+  "chars": 46,
+  "bytes": 37241,
+  "duration": 4.65,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.zones/6": {
+  "hash": "2dff03f49a809864",
+  "chars": 62,
+  "bytes": 49153,
+  "duration": 6.139,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.zones/7": {
+  "hash": "1d06ccc5c50b76d4",
+  "chars": 62,
+  "bytes": 42256,
+  "duration": 5.277,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.print-modes/1": {
+  "hash": "d25878c0630d790e",
+  "chars": 77,
+  "bytes": 58975,
+  "duration": 7.367,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.print-modes/2": {
+  "hash": "aa0df84bf4b7797a",
+  "chars": 54,
+  "bytes": 42465,
+  "duration": 5.303,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.print-modes/3": {
+  "hash": "8b1e5c30242b6e31",
+  "chars": 69,
+  "bytes": 55840,
+  "duration": 6.975,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.print-modes/4": {
+  "hash": "cec2ace6f54e9eb4",
+  "chars": 50,
+  "bytes": 41838,
+  "duration": 5.224,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.print-modes/5": {
+  "hash": "cafc129dab0c9721",
+  "chars": 70,
+  "bytes": 56258,
+  "duration": 7.027,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.print-modes/6": {
+  "hash": "f40297c678f39cc4",
+  "chars": 37,
+  "bytes": 29509,
+  "duration": 3.683,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.print-modes/7": {
+  "hash": "7ff5ca62b13dcb7f",
+  "chars": 70,
+  "bytes": 58975,
+  "duration": 7.367,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.sound/1": {
+  "hash": "7354c07a47365be6",
+  "chars": 52,
+  "bytes": 41838,
+  "duration": 5.224,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.sound/2": {
+  "hash": "a77e2a7921132eb0",
+  "chars": 87,
+  "bytes": 69006,
+  "duration": 8.62,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.sound/3": {
+  "hash": "eb3e5b1b65511a5a",
+  "chars": 45,
+  "bytes": 36614,
+  "duration": 4.571,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.sound/4": {
+  "hash": "b37848179b0af91b",
+  "chars": 72,
+  "bytes": 60020,
+  "duration": 7.497,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.sound/5": {
+  "hash": "df37547fe44f92cf",
+  "chars": 66,
+  "bytes": 51034,
+  "duration": 6.374,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/kds.station.sound/6": {
+  "hash": "aaac958d79043add",
+  "chars": 58,
+  "bytes": 47063,
+  "duration": 5.878,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.floor.overview/1": {
+  "hash": "0df519a0105626cd",
+  "chars": 50,
+  "bytes": 39540,
+  "duration": 4.937,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.floor.overview/2": {
+  "hash": "1346587539b92d7e",
+  "chars": 73,
+  "bytes": 56676,
+  "duration": 7.079,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.floor.overview/3": {
+  "hash": "269caeffff85da98",
+  "chars": 52,
+  "bytes": 45600,
+  "duration": 5.695,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.floor.overview/4": {
+  "hash": "7d5095133c958a3c",
+  "chars": 65,
+  "bytes": 49153,
+  "duration": 6.139,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.floor.overview/5": {
+  "hash": "71305bb5df66fccc",
+  "chars": 69,
+  "bytes": 52287,
+  "duration": 6.531,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.floor.overview/6": {
+  "hash": "c0ad656c02fe2500",
+  "chars": 47,
+  "bytes": 39958,
+  "duration": 4.989,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.floor.overview/7": {
+  "hash": "22d88b9b17ae934b",
+  "chars": 66,
+  "bytes": 52287,
+  "duration": 6.531,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.floor.seat/1": {
+  "hash": "24bde36a13401198",
+  "chars": 53,
+  "bytes": 39958,
+  "duration": 4.989,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.floor.seat/2": {
+  "hash": "d1caa6b91a64cd35",
+  "chars": 38,
+  "bytes": 32434,
+  "duration": 4.049,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.floor.seat/3": {
+  "hash": "94cf520ed9e82604",
+  "chars": 34,
+  "bytes": 24284,
+  "duration": 3.03,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.floor.seat/4": {
+  "hash": "fee83ca4c054f5ed",
+  "chars": 34,
+  "bytes": 33688,
+  "duration": 4.206,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.floor.seat/5": {
+  "hash": "9d3cffc447fa7a6f",
+  "chars": 54,
+  "bytes": 51452,
+  "duration": 6.426,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.floor.seat/6": {
+  "hash": "33077961078af0d1",
+  "chars": 41,
+  "bytes": 30554,
+  "duration": 3.814,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.floor.seat/7": {
+  "hash": "de5f5d860f4eec29",
+  "chars": 53,
+  "bytes": 49571,
+  "duration": 6.191,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.take-order/1": {
+  "hash": "41401a7e33e4a361",
+  "chars": 44,
+  "bytes": 31807,
+  "duration": 3.971,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.take-order/2": {
+  "hash": "495401af4007db7b",
+  "chars": 55,
+  "bytes": 45809,
+  "duration": 5.721,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.take-order/3": {
+  "hash": "26fd49fd07e3d183",
+  "chars": 52,
+  "bytes": 40585,
+  "duration": 5.068,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.take-order/4": {
+  "hash": "d7c4c1e0fb610dde",
+  "chars": 61,
+  "bytes": 46227,
+  "duration": 5.773,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.take-order/5": {
+  "hash": "1fecdd3f456513df",
+  "chars": 42,
+  "bytes": 32434,
+  "duration": 4.049,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.take-order/6": {
+  "hash": "bfacb0d8a9f3b3d7",
+  "chars": 45,
+  "bytes": 35569,
+  "duration": 4.441,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.take-order/7": {
+  "hash": "2d264b9ca0fd6f60",
+  "chars": 52,
+  "bytes": 42256,
+  "duration": 5.277,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.serve/1": {
+  "hash": "086ced1fde0ec676",
+  "chars": 65,
+  "bytes": 49153,
+  "duration": 6.139,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.serve/2": {
+  "hash": "7976a05ea025f3bf",
+  "chars": 43,
+  "bytes": 36614,
+  "duration": 4.571,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.serve/3": {
+  "hash": "2e2071ac2a832ff3",
+  "chars": 52,
+  "bytes": 42256,
+  "duration": 5.277,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.serve/4": {
+  "hash": "db8a5614177d700c",
+  "chars": 44,
+  "bytes": 32852,
+  "duration": 4.101,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.serve/5": {
+  "hash": "1d9bb82468821ef1",
+  "chars": 49,
+  "bytes": 33897,
+  "duration": 4.232,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.other-system/1": {
+  "hash": "c317795c4cdbd1de",
+  "chars": 54,
+  "bytes": 39958,
+  "duration": 4.989,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.other-system/2": {
+  "hash": "4969df1b0766a7d9",
+  "chars": 46,
+  "bytes": 33897,
+  "duration": 4.232,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.other-system/3": {
+  "hash": "6b6e8d4a1241adbf",
+  "chars": 54,
+  "bytes": 37032,
+  "duration": 4.624,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.other-system/4": {
+  "hash": "a5fe8709a460cda2",
+  "chars": 48,
+  "bytes": 45600,
+  "duration": 5.695,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.other-system/5": {
+  "hash": "bb7d857cda435a1e",
+  "chars": 58,
+  "bytes": 43928,
+  "duration": 5.486,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.other-system/6": {
+  "hash": "fa6dc4370514ae66",
+  "chars": 59,
+  "bytes": 45600,
+  "duration": 5.695,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.ordering.other-system/7": {
+  "hash": "98691f9321b6ba04",
+  "chars": 61,
+  "bytes": 41838,
+  "duration": 5.224,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.guest-calls.calls/1": {
+  "hash": "b7de628eee90d04b",
+  "chars": 62,
+  "bytes": 47272,
+  "duration": 5.904,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.guest-calls.calls/2": {
+  "hash": "342465e137363212",
+  "chars": 61,
+  "bytes": 43719,
+  "duration": 5.46,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.guest-calls.calls/3": {
+  "hash": "4941fbff7fd3bbfe",
+  "chars": 45,
+  "bytes": 34315,
+  "duration": 4.284,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.guest-calls.calls/4": {
+  "hash": "49dfeb58924e4a52",
+  "chars": 58,
+  "bytes": 49153,
+  "duration": 6.139,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.guest-calls.calls/5": {
+  "hash": "11d30c2470707996",
+  "chars": 45,
+  "bytes": 32852,
+  "duration": 4.101,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.guest-calls.calls/6": {
+  "hash": "2476603182b84e66",
+  "chars": 51,
+  "bytes": 39958,
+  "duration": 4.989,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.guest-calls.calls/7": {
+  "hash": "8e90fec94ff35724",
+  "chars": 65,
+  "bytes": 51869,
+  "duration": 6.478,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.cars.new-car/1": {
+  "hash": "01ac47b3e0ed5cfa",
+  "chars": 51,
+  "bytes": 33897,
+  "duration": 4.232,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.cars.new-car/2": {
+  "hash": "f2a0d0d7230d8ea3",
+  "chars": 64,
+  "bytes": 51034,
+  "duration": 6.374,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.cars.new-car/3": {
+  "hash": "3f99bc96beeeeed1",
+  "chars": 52,
+  "bytes": 38913,
+  "duration": 4.859,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.cars.new-car/4": {
+  "hash": "32bee51ca13cdd88",
+  "chars": 53,
+  "bytes": 59184,
+  "duration": 7.393,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.cars.new-car/5": {
+  "hash": "8d8a5471f015a91b",
+  "chars": 54,
+  "bytes": 41420,
+  "duration": 5.172,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.cars.new-car/6": {
+  "hash": "31a5170fb30851df",
+  "chars": 63,
+  "bytes": 45809,
+  "duration": 5.721,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.cars.new-car/7": {
+  "hash": "c007e228476fb2ab",
+  "chars": 56,
+  "bytes": 40376,
+  "duration": 5.042,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.cars.deliver/1": {
+  "hash": "150faf7004484a5d",
+  "chars": 54,
+  "bytes": 39958,
+  "duration": 4.989,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.cars.deliver/2": {
+  "hash": "5b133deeb5dd278c",
+  "chars": 30,
+  "bytes": 24284,
+  "duration": 3.03,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.cars.deliver/3": {
+  "hash": "0464e6ab51dd2b4a",
+  "chars": 52,
+  "bytes": 38495,
+  "duration": 4.807,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.cars.deliver/4": {
+  "hash": "f78d9cc38b40df7a",
+  "chars": 45,
+  "bytes": 39958,
+  "duration": 4.989,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.cars.deliver/5": {
+  "hash": "f62f05bab8550a71",
+  "chars": 51,
+  "bytes": 32852,
+  "duration": 4.101,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.cars.deliver/6": {
+  "hash": "75eac0817e0140b2",
+  "chars": 83,
+  "bytes": 56258,
+  "duration": 7.027,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.collect.cash/1": {
+  "hash": "16f097184614854a",
+  "chars": 49,
+  "bytes": 39958,
+  "duration": 4.989,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.collect.cash/2": {
+  "hash": "8acffd060ba806c1",
+  "chars": 54,
+  "bytes": 36614,
+  "duration": 4.571,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.collect.cash/3": {
+  "hash": "18b4997f9b46dbb2",
+  "chars": 54,
+  "bytes": 48526,
+  "duration": 6.06,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.collect.cash/4": {
+  "hash": "b24d533c7c831d23",
+  "chars": 38,
+  "bytes": 42465,
+  "duration": 5.303,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.collect.cash/5": {
+  "hash": "f591047ac030e050",
+  "chars": 25,
+  "bytes": 23866,
+  "duration": 2.978,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.collect.cash/6": {
+  "hash": "92b954739e2ab102",
+  "chars": 71,
+  "bytes": 51869,
+  "duration": 6.478,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.collect.cash/7": {
+  "hash": "12af32e373afe135",
+  "chars": 40,
+  "bytes": 31807,
+  "duration": 3.971,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.collect.card/1": {
+  "hash": "c839dc877c5e6909",
+  "chars": 62,
+  "bytes": 43301,
+  "duration": 5.407,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.collect.card/2": {
+  "hash": "d227188213f1234b",
+  "chars": 27,
+  "bytes": 18851,
+  "duration": 2.351,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.collect.card/3": {
+  "hash": "dc9ee8c10ffac330",
+  "chars": 47,
+  "bytes": 45600,
+  "duration": 5.695,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.collect.card/4": {
+  "hash": "6006cb5f1ad677cf",
+  "chars": 52,
+  "bytes": 38913,
+  "duration": 4.859,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/waiter.collect.card/5": {
+  "hash": "d8baca8502c43e49",
+  "chars": 49,
+  "bytes": 39122,
+  "duration": 4.885,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.browse/1": {
+  "hash": "617249dedc67ecdd",
+  "chars": 59,
+  "bytes": 49571,
+  "duration": 6.191,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.browse/2": {
+  "hash": "005ddd1a1db14354",
+  "chars": 59,
+  "bytes": 42883,
+  "duration": 5.355,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.browse/3": {
+  "hash": "b08e8ae70a96f499",
+  "chars": 62,
+  "bytes": 48526,
+  "duration": 6.06,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.browse/4": {
+  "hash": "be710a10ba830f46",
+  "chars": 38,
+  "bytes": 26165,
+  "duration": 3.265,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.browse/5": {
+  "hash": "692ed5dc6145b0b6",
+  "chars": 51,
+  "bytes": 39540,
+  "duration": 4.937,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.browse/6": {
+  "hash": "e691c1977a525991",
+  "chars": 41,
+  "bytes": 33270,
+  "duration": 4.153,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.dish/1": {
+  "hash": "dbca1308a24f8c54",
+  "chars": 34,
+  "bytes": 31807,
+  "duration": 3.971,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.dish/2": {
+  "hash": "fe8639db0e687a59",
+  "chars": 56,
+  "bytes": 42256,
+  "duration": 5.277,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.dish/3": {
+  "hash": "81a2d6d1ee16eced",
+  "chars": 53,
+  "bytes": 38077,
+  "duration": 4.754,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.dish/4": {
+  "hash": "98730dfdfb3155ee",
+  "chars": 59,
+  "bytes": 49153,
+  "duration": 6.139,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.dish/5": {
+  "hash": "6307bd43fed0d9ca",
+  "chars": 35,
+  "bytes": 28882,
+  "duration": 3.605,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.dish/6": {
+  "hash": "ebb4f5e1148b279c",
+  "chars": 54,
+  "bytes": 41003,
+  "duration": 5.12,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.place-order/1": {
+  "hash": "fcbd0f77baae1cb3",
+  "chars": 40,
+  "bytes": 30345,
+  "duration": 3.788,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.place-order/2": {
+  "hash": "3183bb9a37d85699",
+  "chars": 52,
+  "bytes": 39122,
+  "duration": 4.885,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.place-order/3": {
+  "hash": "0a564eb8afba82d1",
+  "chars": 49,
+  "bytes": 38077,
+  "duration": 4.754,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.place-order/4": {
+  "hash": "9dcc239968d9881b",
+  "chars": 41,
+  "bytes": 35151,
+  "duration": 4.389,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.place-order/5": {
+  "hash": "408ed8c9fd0e6082",
+  "chars": 60,
+  "bytes": 46227,
+  "duration": 5.773,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.place-order/6": {
+  "hash": "9f10f9e26bb9e860",
+  "chars": 55,
+  "bytes": 38495,
+  "duration": 4.807,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.place-order/7": {
+  "hash": "68c28745e2947ffb",
+  "chars": 42,
+  "bytes": 33897,
+  "duration": 4.232,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.order-status/1": {
+  "hash": "400914549f1b84cc",
+  "chars": 33,
+  "bytes": 28046,
+  "duration": 3.5,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.order-status/2": {
+  "hash": "a1bbf04fbd200771",
+  "chars": 62,
+  "bytes": 58557,
+  "duration": 7.314,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.order-status/3": {
+  "hash": "add1df06b2243968",
+  "chars": 41,
+  "bytes": 32225,
+  "duration": 4.023,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.order-status/4": {
+  "hash": "863b938518086fce",
+  "chars": 37,
+  "bytes": 30972,
+  "duration": 3.866,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-ordering.order-status/5": {
+  "hash": "04938dd334a54a75",
+  "chars": 58,
+  "bytes": 45600,
+  "duration": 5.695,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-paying.pay-online/1": {
+  "hash": "5b84056bd1b1f75c",
+  "chars": 43,
+  "bytes": 30972,
+  "duration": 3.866,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-paying.pay-online/2": {
+  "hash": "6307238d484bc8cf",
+  "chars": 58,
+  "bytes": 44764,
+  "duration": 5.59,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-paying.pay-online/3": {
+  "hash": "d9098d22abede8f5",
+  "chars": 38,
+  "bytes": 28882,
+  "duration": 3.605,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-paying.pay-online/4": {
+  "hash": "9dd4498559fa4393",
+  "chars": 41,
+  "bytes": 31807,
+  "duration": 3.971,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-paying.pay-online/5": {
+  "hash": "9d26949cb17c1a45",
+  "chars": 36,
+  "bytes": 29091,
+  "duration": 3.631,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-paying.pay-waiter/1": {
+  "hash": "d71d1ab050cb581f",
+  "chars": 60,
+  "bytes": 43301,
+  "duration": 5.407,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-paying.pay-waiter/2": {
+  "hash": "1d1aea6519791db0",
+  "chars": 58,
+  "bytes": 41420,
+  "duration": 5.172,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-paying.pay-waiter/3": {
+  "hash": "4253f6cb2881559b",
+  "chars": 60,
+  "bytes": 43928,
+  "duration": 5.486,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-paying.pay-waiter/4": {
+  "hash": "6398083c029b438b",
+  "chars": 53,
+  "bytes": 33897,
+  "duration": 4.232,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-paying.rewards/1": {
+  "hash": "b8d7f5e6bf5df869",
+  "chars": 55,
+  "bytes": 41838,
+  "duration": 5.224,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-paying.rewards/2": {
+  "hash": "7769a8d7711ec96a",
+  "chars": 47,
+  "bytes": 33688,
+  "duration": 4.206,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-paying.rewards/3": {
+  "hash": "06ab3da54be75439",
+  "chars": 51,
+  "bytes": 35151,
+  "duration": 4.389,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-paying.rewards/4": {
+  "hash": "33a3867b0ef96752",
+  "chars": 46,
+  "bytes": 35778,
+  "duration": 4.467,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.call-waiter/1": {
+  "hash": "80feb45fe6c49280",
+  "chars": 54,
+  "bytes": 37659,
+  "duration": 4.702,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.call-waiter/2": {
+  "hash": "4e4b82407e60e200",
+  "chars": 29,
+  "bytes": 20940,
+  "duration": 2.612,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.call-waiter/3": {
+  "hash": "83dade8d1bf755cb",
+  "chars": 52,
+  "bytes": 39540,
+  "duration": 4.937,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.call-waiter/4": {
+  "hash": "814c3ee4fda2aacd",
+  "chars": 46,
+  "bytes": 36614,
+  "duration": 4.571,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.call-waiter/5": {
+  "hash": "eeb5582cf28ce871",
+  "chars": 55,
+  "bytes": 42883,
+  "duration": 5.355,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.request-bill/1": {
+  "hash": "1b7d9cd38d228319",
+  "chars": 48,
+  "bytes": 40585,
+  "duration": 5.068,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.request-bill/2": {
+  "hash": "dc8819556f6a943f",
+  "chars": 44,
+  "bytes": 36614,
+  "duration": 4.571,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.request-bill/3": {
+  "hash": "2ea84b5bb37730f1",
+  "chars": 53,
+  "bytes": 47063,
+  "duration": 5.878,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.request-bill/4": {
+  "hash": "7149dda069f4f902",
+  "chars": 56,
+  "bytes": 45182,
+  "duration": 5.642,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.feedback/1": {
+  "hash": "e2171e560b0959d8",
+  "chars": 60,
+  "bytes": 43928,
+  "duration": 5.486,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.feedback/2": {
+  "hash": "a1ff113643139342",
+  "chars": 45,
+  "bytes": 58139,
+  "duration": 7.262,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.feedback/3": {
+  "hash": "f17b78f856492e6a",
+  "chars": 47,
+  "bytes": 37659,
+  "duration": 4.702,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.feedback/4": {
+  "hash": "696569c074810f50",
+  "chars": 38,
+  "bytes": 30345,
+  "duration": 3.788,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.feedback/5": {
+  "hash": "7c81cabb0869c0a3",
+  "chars": 39,
+  "bytes": 31389,
+  "duration": 3.918,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.language/1": {
+  "hash": "ef12617007514564",
+  "chars": 35,
+  "bytes": 28046,
+  "duration": 3.5,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.language/2": {
+  "hash": "7e972001db7706aa",
+  "chars": 26,
+  "bytes": 16970,
+  "duration": 2.116,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.language/3": {
+  "hash": "62290fa67f6b8797",
+  "chars": 46,
+  "bytes": 36196,
+  "duration": 4.519,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
+ },
+ "ar/qr.guest-service.language/4": {
+  "hash": "3e8309ae42355019",
+  "chars": 41,
+  "bytes": 34733,
+  "duration": 4.336,
+  "voice": "XdoLPWNt7ytn6BtU4FBf",
+  "model": "eleven_multilingual_v2"
  }
 }
