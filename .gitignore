@@ -4,3 +4,20 @@ dist/
 .env.*
 *.log
 audio/.cache/
+
+# Shows a mobile number that may be real (notes use a fake one)
+research/admin/team/01-team-members-en-desktop.jpg
+# Screenshots that show customer contacts, the owner's contacts or part of an API key stay local only.
+# Their NOTES.md files describe them with fake values.
+research/admin/loyalty/0[1245679]-*.jpg
+research/admin/reservations/0[236]-*.jpg
+research/admin/refunds/0[146]-*.jpg
+research/admin/credit/0[1245]-*.jpg
+research/admin/settings/01-*.jpg
+research/admin/settings/16-*.jpg
+research/admin/settings/19-*.jpg
+research/admin/settings/2[012]-*.jpg
+research/admin/feedback/0[134]-*.jpg
+research/admin/orders/1[12]-*.jpg
+research/admin/inventory/3[789]-*.jpg
+research/admin/inventory/54-*.jpg

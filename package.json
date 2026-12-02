@@ -8,7 +8,8 @@
     "preview": "vite preview",
     "voice": "node scripts/voice.mjs",
     "voice:sample": "node scripts/voice.mjs --sample",
-    "check:i18n": "node scripts/check-i18n.mjs"
+    "check:i18n": "node scripts/gen-locales.mjs && node scripts/check-i18n.mjs",
+    "gen:locales": "node scripts/gen-locales.mjs"
   },
   "devDependencies": {
     "@fontsource/noto-sans-bengali": "^5.3.0",
