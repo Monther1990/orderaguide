@@ -1,0 +1,10 @@
+{
+  "_note": "One calm voice per help language. Check with `npm run voice:sample` before generating everything; change voice_id/model_id here, then re-run `npm run voice` (only changed clips are regenerated).",
+  "en": { "voice_id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model_id": "eleven_multilingual_v2" },
+  "ar": { "voice_id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model_id": "eleven_multilingual_v2", "language_code": "ar" },
+  "bn": { "voice_id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model_id": "eleven_v3", "language_code": "bn" },
+  "ml": { "voice_id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model_id": "eleven_v3", "language_code": "ml" },
+  "my": { "voice_id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model_id": "eleven_v3", "language_code": "my" },
+  "sw": { "voice_id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model_id": "eleven_v3", "language_code": "sw" },
+  "fa": { "voice_id": "EXAVITQu4vr4xnSDxMaL", "name": "Sarah", "model_id": "eleven_v3", "language_code": "fa" }
+}

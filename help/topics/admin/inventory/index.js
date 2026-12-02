@@ -14,6 +14,29 @@ export const area = {
 
 export const topics = [
   {
+    id: 'admin.inventory.stock',
+    app: 'admin',
+    area: 'inventory',
+    route: '/inventory',
+    icon: 'stock',
+    title: { en: 'Stock levels', ar: 'مستويات المخزون' },
+    subtitle: { en: 'See what is left, what is low, and restock', ar: 'اعرف المتبقي والناقص وأضف مخزونًا' },
+    about: {
+      en: 'Stock shows how many of each dish you can still make, so you can buy before something runs out.',
+      ar: 'تبويب المخزون يعرض كم طبقًا يمكنك تحضيره من كل صنف، لتشتري قبل أن ينفد شيء.',
+    },
+    labels: { stock: L.tabStock, recipe: L.tagRecipe, low: L.fLow, all: L.fAll, restock: L.colRestock, add: L.add },
+    steps: [
+      { frames: 80, en: 'The {stock} tab shows how much of each dish is left.', ar: 'تبويب {stock} يعرض الكمية المتبقية من كل طبق.' },
+      { frames: 80, en: 'Dishes marked {recipe} are counted from their ingredients, so it is an estimate.', ar: 'الأطباق المعلّمة بـ {recipe} تُحسب من مكوّناتها، فالرقم تقديري.' },
+      { frames: 70, en: 'Tap {low} to see only what you need to buy soon.', ar: 'اضغط {low} لترى فقط ما تحتاج شراءه قريبًا.' },
+      { frames: 90, en: 'For a dish you count yourself, type the new amount under {restock}.', ar: 'للطبق الذي تعدّه بنفسك، اكتب الكمية الجديدة تحت {restock}.' },
+      { frames: 90, en: 'Tap {add}. The amount is added to the stock you already had.', ar: 'اضغط {add}. تُضاف الكمية إلى المخزون الموجود.' },
+    ],
+    component: lazy(() => import('./stock.jsx')),
+    roles: ROLES,
+  },
+  {
     id: 'admin.inventory.purchases-grn',
     app: 'admin',
     area: 'inventory',
