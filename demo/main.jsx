@@ -1,6 +1,6 @@
-import { StrictMode, useState } from 'react';
+import { StrictMode, useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { HelpButton, topics } from '../help/index.js';
+import { HelpButton } from '../help/index.js';
 import './demo.css';
 
 const APPS = [
@@ -14,6 +14,9 @@ const APPS = [
 function Demo() {
   const [lang, setLang] = useState('en');
   const [route, setRoute] = useState('/inventory');
+  const [topics, setTopics] = useState([]);
+  // Loaded lazily, like a host app would: the registry is part of the panel chunk, not the page.
+  useEffect(() => { import('../help/topics/index.js').then((m) => setTopics(m.topics)); }, []);
   const adminRoutes = [...new Set(topics.filter((t) => t.app === 'admin').map((t) => t.route))];
   return (
     <div className="demo" dir={lang === 'ar' ? 'rtl' : 'ltr'}>

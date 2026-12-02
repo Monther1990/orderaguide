@@ -9,5 +9,5 @@ function HelpPanel(props) {
 }
 
 export { HelpButton, HelpPanel };
-export { topics, AREAS as areas } from './topics/index.js';
+export { topics, loadTopic, AREAS as areas } from './topics/index.js';
 export { LANGS } from './i18n.js';

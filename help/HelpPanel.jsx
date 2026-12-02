@@ -78,6 +78,14 @@ export default function HelpPanel({ app, lang = 'en', onClose, initialTopic, rou
     [app, role],
   );
   const topic = list.find((tp) => tp.id === current) || null;
+  // Sentences, labels and the about-text load only when a topic is opened.
+  const [full, setFull] = useState(null);
+  useEffect(() => {
+    let live = true;
+    setFull(null);
+    if (topic) topic.details().then((d) => live && setFull({ ...topic, ...d }));
+    return () => { live = false; };
+  }, [topic]);
   const forPage = useMemo(() => list.filter((tp) => matchesRoute(tp.route, route)), [list, route]);
   const groups = useMemo(() => {
     const map = new Map();
@@ -147,11 +155,15 @@ export default function HelpPanel({ app, lang = 'en', onClose, initialTopic, rou
             <div className="oh-loading">{t(helpLang, 'loading')}</div>
           ) : topic ? (
             <div className="oh-player">
-              {txt(topic, 'about') && <p className="oh-intro">{txt(topic, 'about')}</p>}
+              {!full ? (
+                <div className="oh-loading">{t(helpLang, 'loading')}</div>
+              ) : (
+              <>
+              {txt(full, 'about') && <p className="oh-intro">{txt(full, 'about')}</p>}
               <Suspense fallback={<div className="oh-loading">{t(helpLang, 'loading')}</div>}>
                 <TopicPlayer
                   key={`${topic.id}-${helpLang}-${device}`}
-                  topic={topic}
+                  topic={full}
                   helpLang={helpLang}
                   screenLang={screenLang}
                   locale={locale}
@@ -160,6 +172,8 @@ export default function HelpPanel({ app, lang = 'en', onClose, initialTopic, rou
                   autoPlay={autoPlay}
                 />
               </Suspense>
+              </>
+              )}
             </div>
           ) : (
             <div className="oh-list">

@@ -25,7 +25,7 @@ const OUT = join(ROOT, SAMPLE ? 'audio-samples' : 'audio');
 const MANIFEST = join(OUT, 'manifest.json');
 const FORMAT = 'mp3_44100_64';
 
-const { topics } = await import(pathToFileURL(join(ROOT, 'help/topics/index.js')).href);
+const { topics } = await import(pathToFileURL(join(ROOT, 'help/topics/source.js')).href);
 const { LANGS } = await import(pathToFileURL(join(ROOT, 'help/i18n.js')).href);
 const { stepText, voiceScreenLang } = await import(pathToFileURL(join(ROOT, 'help/runtime-text.js')).href);
 const voices = JSON.parse(readFileSync(join(ROOT, 'voices.json'), 'utf8'));

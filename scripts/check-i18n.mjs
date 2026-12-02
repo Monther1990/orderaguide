@@ -8,7 +8,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const imp = (p) => import(pathToFileURL(join(ROOT, p)).href);
-const { topics, AREAS } = await imp('help/topics/index.js');
+const { topics, AREAS } = await imp('help/topics/source.js');
 const { LANGS, ALL_STRINGS, STRING_KEYS } = await imp('help/i18n.js');
 
 const problems = [];

@@ -6,10 +6,12 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "voice": "node scripts/voice.mjs",
+    "voice": "node scripts/build-registry.mjs && node scripts/voice.mjs",
     "voice:sample": "node scripts/voice.mjs --sample",
-    "check:i18n": "node scripts/gen-locales.mjs && node scripts/check-i18n.mjs",
-    "gen:locales": "node scripts/gen-locales.mjs"
+    "check:i18n": "node scripts/gen-locales.mjs && node scripts/build-registry.mjs && node scripts/check-i18n.mjs",
+    "gen:locales": "node scripts/gen-locales.mjs",
+    "predev": "node scripts/gen-locales.mjs && node scripts/build-registry.mjs",
+    "prebuild": "node scripts/gen-locales.mjs && node scripts/build-registry.mjs"
   },
   "devDependencies": {
     "@fontsource/noto-sans-bengali": "^5.3.0",
