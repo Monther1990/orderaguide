@@ -258,7 +258,7 @@ export function BillDialog({ open, hlSeal }) {
         <div style={{ ...caps(s.ar, 9.5), color: C.muted, lineHeight: 1.7, marginTop: 10 }}>
           <div dir="ltr" style={{ textAlign: s.ar ? 'right' : 'left' }}>#261202-995B67 · INV-NA-000012</div>
           <div>KOT-ON-0030 · {s.tx(L.servedBy)}</div>
-          <div>02 Dec, 08:38 AM · {s.tx(L.preparing)}</div>
+          <div><bdi dir="ltr">02 Dec, 08:38 AM</bdi> · {s.tx(L.preparing)}</div>
         </div>
         <div ref={s.target('bill-seal')} style={{ display: 'flex', alignItems: 'center', gap: 10, margin: '12px 0 8px', padding: '10px 12px', border: `1px solid ${C.success}`, background: C.successTint, borderRadius: 2, color: C.success, boxShadow: hlSeal ? `0 0 0 3px ${C.accentBorder}` : 'none' }}>
           <span style={{ flex: 1, fontSize: 12, lineHeight: 1.45 }}>✓ {s.tx(L.sealIntact)}</span>

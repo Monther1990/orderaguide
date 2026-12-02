@@ -261,7 +261,7 @@ export function DayCloseView({ st }) {
     <>
       <div style={{ display: 'flex', alignItems: s.phone ? 'flex-start' : 'center', flexDirection: s.phone ? 'column' : 'row', gap: 12, marginBottom: 18, position: 'relative', zIndex: 5 }}>
         <DateField value={dateValue} tid="dc-date" active={st.calOpen > 0} cal={{ open: st.calOpen || 0, month: st.calMonth || 'dec', selected: st.calSel }} width={s.phone ? 240 : 216} />
-        <div style={{ flex: 1, ...muted(s, 10), textAlign: s.phone ? 'start' : 'end', maxWidth: s.phone ? undefined : 380, marginInlineStart: 'auto', lineHeight: 1.6 }}>{s.tx(L.dateHelp)}</div>
+        <div style={{ flex: 1, ...muted(s, 10), textAlign: s.phone ? 'start' : 'end', maxWidth: s.phone ? undefined : 380, marginInlineStart: 'auto', lineHeight: 1.6 }} dir="auto">{s.tx(L.dateHelp)}</div>
       </div>
       <Card tid="totals">
         <div style={{ display: 'flex', alignItems: 'center', marginBottom: 16 }}>
@@ -293,7 +293,7 @@ export function DayCloseView({ st }) {
         <div style={{ marginTop: 16 }}>
           <CountInput label={L.notesOpt} value={st.notes} placeholder={s.tx(L.notesPh)} focus={st.notesFocus} tid="in-notes" />
         </div>
-        <Btn kind={hasCash ? 'primary' : 'disabled'} size="lg" tid="close-day" pressed={st.pressed} style={{ marginTop: 20, padding: '0 22px' }}>{s.tx(d.closeLabel)}</Btn>
+        <Btn kind={hasCash ? 'primary' : 'disabled'} size="lg" tid="close-day" pressed={st.pressed} style={{ marginTop: 20, padding: '0 22px' }}>{s.tx(d.closeLabel).replace(/(\d{4}-\d{2}-\d{2})/, '⁦$1⁩')}</Btn>
       </Card>
       <div ref={s.target('recent-head')} style={{ ...caps(s.ar, 10), color: C.ink, margin: '26px 0 10px' }}>{s.tx(L.recentCloses)}</div>
       <RecentCloses rows={closes} st={st} />

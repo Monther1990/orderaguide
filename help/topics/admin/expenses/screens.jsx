@@ -428,7 +428,7 @@ export function PayDuesDrawer({ st }) {
             <div style={{ flex: 1, minWidth: 0 }}>
               <div style={{ fontSize: 13 }}>{d.title}</div>
               <div style={{ fontFamily: s.ar ? F.ar : F.ui, fontSize: 10, color: C.muted, marginTop: 3 }}>
-                {s.tx(L[d.cat])} · {s.tx(L.forDate)} {d.forD} · {s.tx(L.dueDate)} {d.due}
+                <bdi>{s.tx(L[d.cat])}</bdi> · {s.tx(L.forDate)} <bdi dir="ltr">{d.forD}</bdi> · {s.tx(L.dueDate)} <bdi dir="ltr">{d.due}</bdi>
               </div>
             </div>
             {d.over && <Tag tone="red">{s.tx(L.fOverdue)}</Tag>}

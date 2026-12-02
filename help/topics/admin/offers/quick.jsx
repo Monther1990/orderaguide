@@ -9,7 +9,7 @@ export default function Quick() {
   const created = s.after(5, 24);
   const open = created ? 1 - s.prog(5, 22, 12) : s.prog(0, 52, 14);
   const quick = s.after(1, 17);
-  const scroll = s.prog(4, 0, 12) * (s.phone ? 330 : 120);
+  const scroll = s.prog(4, 0, 12) * (s.phone ? 150 : 120);
   const st = {
     open,
     scroll,

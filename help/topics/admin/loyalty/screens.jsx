@@ -233,7 +233,7 @@ function MembersTable({ rows, m, sel }) {
       {rows.map((r, i) => {
         const fresh = i === m.fresh;
         const op = (m.rowFade?.[i] ?? 1) * (fresh ? m.freshIn ?? 1 : 1);
-        if (op <= 0.01) return null;
+        if (op <= 0.01 && !fresh) return null;
         const cells = [
           <RedCheck key="c" checked={sel.includes(i)} tid={`lm-check-${i}`} size={14} />,
           <span key="n" style={{ fontSize: 13, lineHeight: 1.35, display: 'block' }}>{r.name}</span>,
@@ -315,7 +315,7 @@ export function MemberDrawer({ open, d = {} }) {
               <b dir="ltr" style={{ color: C.success, fontSize: 13, marginInlineEnd: 6 }}>+{h.pts}</b>
               <span style={{ ...caps(s.ar, 9), color: C.muted }}>{h.adj ? s.tx(L.adjustLine) : `${s.tx(L.earnOnOrder)} ${h.order}`}</span>
             </div>
-            <div style={{ fontSize: 10, color: C.muted, marginTop: 2 }}>{h.date}</div>
+            <div dir="ltr" style={{ fontSize: 10, color: C.muted, marginTop: 2, textAlign: s.ar ? 'right' : 'left' }}>{h.date}</div>
           </div>
           <span style={{ fontSize: 11, color: C.muted }}>{arrow(s)} {h.after}</span>
         </div>

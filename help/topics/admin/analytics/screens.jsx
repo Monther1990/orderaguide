@@ -119,7 +119,7 @@ export function AnalyticsView({ st }) {
         ))}
       </div>
       <div style={{ display: 'grid', gridTemplateColumns: s.phone ? '1fr' : '1fr 1fr', gap: s.phone ? 14 : 15 }}>
-        <Card tid="chart-revenue" title={s.tx(d.revTitle)} style={{ height: s.phone ? 270 : 303 }}>
+        <Card tid="chart-revenue" title={<RangeTitle text={s.tx(d.revTitle)} />} style={{ height: s.phone ? 270 : 303 }}>
           <LineChart w={chartW} h={s.phone ? 200 : 236} data={d.rev} />
         </Card>
         <Card tid="chart-hours" title={s.tx(L.ordersByHour)} style={{ height: s.phone ? 270 : 303, borderColor: st.focus === 'hours' ? C.accentBorder : C.border }}>
@@ -219,7 +219,7 @@ function Dishes({ rows, focus }) {
       {rows.map(([name, n], i) => (
         <div key={name} ref={s.target(`dish-${i}`)} style={{ display: 'flex', alignItems: 'center', gap: 10, height: 28, padding: '0 4px', margin: '0 -4px', borderRadius: 2, background: focus === i ? C.tint : 'transparent' }}>
           <span style={{ width: 12, fontSize: 10, color: C.muted, fontFamily: F.ui }}>{i + 1}</span>
-          <span style={{ flex: s.phone ? '0 0 120px' : '0 0 150px', fontSize: 12, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{name}</span>
+          <span dir="ltr" style={{ flex: s.phone ? '0 0 120px' : '0 0 150px', fontSize: 12, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', textAlign: s.ar ? 'right' : 'left' }}>{name}</span>
           <span style={{ flex: 1, height: 4, background: 'rgba(192,57,43,0.08)', borderRadius: 2, overflow: 'hidden' }}>
             <span style={{ display: 'block', height: '100%', width: `${(n / max) * 100}%`, background: CR, borderRadius: 2 }} />
           </span>
@@ -233,15 +233,15 @@ function Dishes({ rows, focus }) {
 function Heatmap({ m, tip, glow }) {
   const s = useStage();
   const max = Math.max(1, ...m.flat());
-  const cw = s.phone ? 15 : 22, gap = 2;
+  const cw = s.phone ? 15 : 22, gap = 2, lw = s.ar ? 42 : 34;
   return (
     <div dir="ltr" style={{ position: 'relative', display: 'inline-block' }}>
-      <div style={{ display: 'flex', marginInlineStart: 34, marginBottom: 4 }}>
+      <div style={{ display: 'flex', marginLeft: lw, marginBottom: 4 }}>
         {HOURS.map((hr) => <span key={hr} style={{ width: cw, marginRight: gap, fontSize: 8, color: C.ink2, textAlign: 'center', fontFamily: F.ui }}>{hr}</span>)}
       </div>
       {m.map((row, r) => (
         <div key={r} style={{ display: 'flex', alignItems: 'center', marginBottom: gap }}>
-          <span style={{ width: 34, ...caps(false, 8), color: C.muted }}>{s.tx(DAY_LABELS[r])}</span>
+          <span style={{ width: lw, ...caps(s.ar, 8), fontSize: s.ar ? 9 : 8, color: C.muted, whiteSpace: 'nowrap' }}>{s.tx(DAY_LABELS[r])}</span>
           {row.map((v, c) => {
             const isTip = r === 5 && HOURS[c] === 20;
             return (
@@ -255,10 +255,16 @@ function Heatmap({ m, tip, glow }) {
         </div>
       ))}
       {tip > 0 && (
-        <div style={{ position: 'absolute', left: 34 + (s.phone ? 7 : 12) * (cw + gap) + 4, top: 4 + 15 + 6 * 17 + 14, padding: '3px 7px', background: '#fff', border: '1px solid #767676', fontSize: 11, fontFamily: F.ui, color: '#222', whiteSpace: 'nowrap', boxShadow: '1px 1px 3px rgba(0,0,0,.2)', opacity: tip }}>
+        <div style={{ position: 'absolute', left: lw + (s.phone ? 7 : 12) * (cw + gap) + 4, top: 4 + 15 + 6 * 17 + 14, padding: '3px 7px', background: '#fff', border: '1px solid #767676', fontSize: 11, fontFamily: F.ui, color: '#222', whiteSpace: 'nowrap', boxShadow: '1px 1px 3px rgba(0,0,0,.2)', opacity: tip }}>
           {s.tx(L.cellTitle)}
         </div>
       )}
     </div>
   );
+}
+
+/** "Revenue — 2026-11-03 → 2026-12-02" with the dates kept left-to-right inside Arabic text. */
+function RangeTitle({ text }) {
+  const [a, b] = text.split(' — ');
+  return <>{a} — <span dir="ltr" style={{ unicodeBidi: 'isolate' }}>{b}</span></>;
 }

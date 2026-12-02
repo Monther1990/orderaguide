@@ -17,7 +17,7 @@ export default function Code() {
               : s.after(5, 66) && !s.after(6, 10) ? 'expires' : null;
   const st = {
     open,
-    scroll: s.phone ? s.prog(6, 0, 10) * 230 : 0,
+    scroll: 0,
     code: s.typed('SWEET15', 2, 16, 10),
     desc: s.typed('Dessert week', 3, 12, 16),
     value: s.typed('15', 3, 46, 8),

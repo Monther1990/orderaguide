@@ -102,7 +102,7 @@ export function PerformanceTable({ st }) {
 export function Footnote({ focus }) {
   const s = useStage();
   return (
-    <div ref={s.target('footnote')} style={{ ...muted(s, 10), lineHeight: 1.6, maxWidth: 560, marginTop: 14, padding: '2px 4px', marginInline: -4, borderRadius: 2, background: focus ? C.tint : 'transparent' }}>
+    <div ref={s.target('footnote')} dir="auto" style={{ ...muted(s, 10), lineHeight: 1.6, maxWidth: 560, marginTop: 14, padding: '2px 4px', marginInline: -4, borderRadius: 2, background: focus ? C.tint : 'transparent' }}>
       {s.tx(L.footnote)}
     </div>
   );

@@ -238,7 +238,7 @@ function StatusTag({ status }) {
 }
 
 function windowText(s, w) {
-  return w === 'open' ? s.tx(L.openEnded) : `${s.tx(L.until)} ${w}`;
+  return w === 'open' ? s.tx(L.openEnded) : <>{s.tx(L.until)} <bdi dir="ltr">{w}</bdi></>;
 }
 
 const ACT_STYLE = { height: 34, borderColor: 'rgba(139,26,26,0.45)', color: C.accentSoft };
@@ -303,8 +303,8 @@ export function CodesView({ rows, fresh = -1, freshIn = 1 }) {
                 </div>,
                 <b key="v" ref={s.target(`code-value-${ri}`)} style={{ fontSize: 13, fontWeight: 600, opacity: on ? 1 : 0.55 }}>{r.value}</b>,
                 <span key="m" style={{ ...caps(s.ar, 11), color: C.muted, fontFamily: F.ui, opacity: on ? 1 : 0.55 }}>{r.min}</span>,
-                <span key="u" ref={s.target(`code-used-${ri}`)} style={{ ...caps(s.ar, 11), fontFamily: F.ui, color: C.muted, opacity: on ? 1 : 0.55 }}>{r.used}</span>,
-                <span key="w" ref={s.target(`code-window-${ri}`)} dir={r.window === 'open' ? undefined : 'auto'} style={{ ...caps(s.ar, 10), color: C.muted, opacity: on ? 1 : 0.55, whiteSpace: 'nowrap' }}>{windowText(s, r.window)}</span>,
+                <span key="u" dir="ltr" ref={s.target(`code-used-${ri}`)} style={{ ...caps(s.ar, 11), fontFamily: F.ui, color: C.muted, opacity: on ? 1 : 0.55 }}>{r.used}</span>,
+                <span key="w" ref={s.target(`code-window-${ri}`)} style={{ ...caps(s.ar, 10), color: C.muted, opacity: on ? 1 : 0.55, whiteSpace: 'nowrap' }}>{windowText(s, r.window)}</span>,
                 <span key="s" style={{ opacity: on ? 1 : 0.55 }}><StatusTag status={r.status} /></span>,
                 on ? (
                   <Btn key="a" tid={`code-remove-${ri}`} style={ACT_STYLE}>{s.tx(L.remove)}</Btn>
@@ -337,7 +337,7 @@ export function CodeSheet({ open, row }) {
         {cells.map(([l, v], i) => (
           <div key={i} style={{ padding: '12px 12px', borderInlineStart: i % 2 ? `1px solid ${C.strong}` : 'none', borderTop: i > 1 ? `1px solid ${C.strong}` : 'none' }}>
             <div style={{ ...caps(s.ar, 10), color: C.muted, marginBottom: 6 }}>{s.tx(l)}</div>
-            <div style={{ fontSize: 18 }}>{v}</div>
+            <div style={{ fontSize: 18 }}>{typeof v === 'string' ? <bdi dir="ltr">{v}</bdi> : v}</div>
           </div>
         ))}
       </div>

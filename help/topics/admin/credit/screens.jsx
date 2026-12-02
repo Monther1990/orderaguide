@@ -115,7 +115,7 @@ export function LedgerDrawer({ st }) {
   const lines = st.received ? [NEW_PAYMENT, ...LEDGER] : LEDGER;
   const hl = st.hl || '';
   return (
-    <SideDrawer open={st.open} width={460} scroll={st.scroll} title="Oman LNG — Muscat Office" sub="Huda Al Balushi · Team lunches, invoiced monthly">
+    <SideDrawer open={st.open} width={460} scroll={st.scroll} title="Oman LNG — Muscat Office" sub={<bdi dir="ltr">Huda Al Balushi · Team lunches, invoiced monthly</bdi>}>
       <div ref={s.target('led-summary')} style={{ background: C.surface, border: `1px solid ${C.border}`, borderRadius: 4, padding: '16px 16px', marginTop: -4, ...ring(hl === 'summary') }}>
         <div style={{ display: 'flex', alignItems: 'center' }}>
           <span style={{ ...caps(s.ar, 10), color: C.muted, flex: 1 }}>{s.tx(L.balanceOwed)}</span>
@@ -140,9 +140,9 @@ export function LedgerDrawer({ st }) {
           <div key={i} ref={s.target(`led-${i}`)} style={{ display: 'flex', gap: 12, padding: '10px 6px', borderBottom: `1px solid ${C.border}`, background: st.received && i === 0 ? C.successTint : 'transparent', ...ring(on) }}>
             <div style={{ flex: 1, minWidth: 0 }}>
               <div style={{ fontSize: 13, color: green ? C.success : C.ink }}>
-                {s.tx(L[l.type])}{l.ord && <span dir="ltr" style={{ unicodeBidi: 'isolate' }}> · {l.ord}</span>}
+                {s.tx(L[l.type])}{l.ord && <> · <bdi dir="ltr">{l.ord}</bdi></>}
               </div>
-              <div style={{ ...caps(s.ar, 9.5), color: C.muted, marginTop: 3, lineHeight: 1.5 }}>{l.meta}</div>
+              <div dir="ltr" style={{ ...caps(s.ar, 9.5), color: C.muted, marginTop: 3, lineHeight: 1.5, textAlign: s.ar ? 'right' : 'left' }}>{l.meta}</div>
             </div>
             <div style={{ textAlign: 'end', flex: 'none' }}>
               <div dir="ltr" style={{ fontFamily: F.ui, fontSize: 13, fontWeight: 600 }}>{l.amt}</div>

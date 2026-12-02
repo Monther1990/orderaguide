@@ -292,8 +292,10 @@ export function LineSelect({ label, value, tid, open = 0, options = [], chosen =
         ref={tid ? s.target(tid) : undefined}
         style={{
           display: 'flex', alignItems: 'center', gap: 8, height: boxed ? 34 : 40, padding: boxed ? '0 10px' : '0 4px', ...txt,
-          background: boxed ? C.elevated : 'transparent', border: boxed ? `1px solid ${open > 0.5 ? C.accentSoft : C.strong}` : 'none',
-          borderBottom: boxed ? undefined : `1px solid ${open > 0.5 ? C.accentSoft : C.strong}`, borderRadius: boxed ? 2 : 0,
+          background: boxed ? C.elevated : 'transparent', borderRadius: boxed ? 2 : 0,
+          ...(boxed
+            ? { borderWidth: 1, borderStyle: 'solid', borderColor: open > 0.5 ? C.accentSoft : C.strong }
+            : { borderBottomWidth: 1, borderBottomStyle: 'solid', borderBottomColor: open > 0.5 ? C.accentSoft : C.strong }),
         }}
       >
         <span style={{ flex: 1, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{value}</span>

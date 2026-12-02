@@ -2,7 +2,7 @@
 import { Finger, useStage } from '../../../ui/stage.jsx';
 import { CreditPage, LedgerDrawer, scrollPath } from './screens.jsx';
 
-const SCROLL = { desktop: [0, 120, 260], phone: [80, 200, 380] };
+const SCROLL = { desktop: [0, 90, 170], phone: [60, 150, 230] };
 
 export default function ReadLedger() {
   const s = useStage();
