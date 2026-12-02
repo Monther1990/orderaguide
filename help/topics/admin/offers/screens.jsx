@@ -165,6 +165,7 @@ export function DialogTitle({ children, sub }) {
 
 /** Small grey placeholder picture (banner preview). */
 export function BannerArt({ height = 110, style }) {
+  const s = useStage();
   return (
     <div style={{ height, display: 'flex', position: 'relative', overflow: 'hidden', background: '#efe6da', ...style }}>
       <div style={{ width: '26%', background: C.accent }} />
@@ -173,7 +174,7 @@ export function BannerArt({ height = 110, style }) {
         <div style={{ flex: 1, background: '#e9dccb' }} />
         <div style={{ flex: 1, background: C.success, opacity: 0.85 }} />
       </div>
-      <svg viewBox="0 0 24 24" width={height * 0.36} height={height * 0.36} fill="none" stroke="#fff" strokeWidth="1.2" style={{ position: 'absolute', left: '13%', top: '50%', transform: 'translate(-50%,-50%)' }}>
+      <svg viewBox="0 0 24 24" width={height * 0.36} height={height * 0.36} fill="none" stroke="#fff" strokeWidth="1.2" style={{ position: 'absolute', insetInlineStart: '13%', top: '50%', transform: `translate(${s.ar ? 50 : -50}%,-50%)` }}>
         <path d="M4 17h16M6 17l-1-8 4 3 3-6 3 6 4-3-1 8" />
       </svg>
     </div>

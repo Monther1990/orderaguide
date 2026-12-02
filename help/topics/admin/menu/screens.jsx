@@ -373,7 +373,7 @@ function ItemsHeader({ st, rows }) {
   const caption = itemCount(s.tx, n) + (catName ? ` · ${catName}` : '');
   return (
     <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 16, flexWrap: 'nowrap' }}>
-      <div style={{ flex: 1 }}><span ref={s.target('items-caption')} style={{ ...caps(s.ar), color: C.muted, whiteSpace: 'nowrap' }}>{caption}</span></div>
+      <div style={{ flex: 1, minWidth: 0 }}><span ref={s.target('items-caption')} style={{ ...caps(s.ar), color: C.muted, whiteSpace: s.phone ? 'normal' : 'nowrap', lineHeight: 1.5 }}>{caption}</span></div>
       {st.removedView ? (
         <Btn kind="danger" size="lg" tid="back-menu" pressed={st.pressed === 'back-menu'} style={{ padding: '0 18px', color: C.accentSoft }}>{s.tx(L.backToMenu)}</Btn>
       ) : (
@@ -667,7 +667,8 @@ function BoxSelect({ value, tid, open = 0, options = [], chosen, optionTid }) {
 export function SideDrawer({ open, width = 460, scroll, children }) {
   const s = useStage();
   const a = useAnchors();
-  const y = a.y(scroll || [], true);
+  // On the phone the sheet starts under the status bar, so parts scroll to just below it.
+  const y = a.y((scroll || []).map(([id, p, off = 16]) => [id, p, id === 0 ? off : off + (s.phone ? 52 : 0)]), true);
   if (!(open > 0)) return null;
   const dir = s.ar ? -1 : 1;
   return (

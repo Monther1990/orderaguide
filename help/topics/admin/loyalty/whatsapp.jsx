@@ -9,7 +9,7 @@ export default function Whatsapp() {
   const w = {
     offer: s.typed('20% off every grill this Thursday', 3, 14, 22),
     offerFocus: s.after(3, 12) && !s.after(4, 6),
-    scroll: s.phone ? s.prog(5, 0, 12) * 260 : 0,
+    scroll: 0,
   };
   return (
     <>

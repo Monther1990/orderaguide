@@ -19,7 +19,7 @@ export default function Seasonal() {
             : s.after(5, 46) && !s.after(6, 8) ? 'ends' : null;
   const st = {
     open,
-    scroll: s.phone ? s.prog(6, 0, 10) * 110 : 0,
+    scroll: 0,
     name: s.typed('National Day', 2, 12, 14),
     nameAr: s.typed('اليوم الوطني', 2, 48, 12),
     type,

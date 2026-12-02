@@ -32,7 +32,9 @@ export default function Overview() {
   return (
     <>
       <InventoryPage tab={tab} glow={glow}>{view}</InventoryPage>
-      <Finger moves={[...TAPS.map(([st, f, id]) => [st, f, `tab-${id}`]), [4, 46, s.phone ? 'tab-stock' : 'instock-1', false]]} />
+      <Finger
+        moves={[...TAPS.map(([st, f, id]) => [st, f, `tab-${id}`]), [4, 46, s.phone ? 'tab-stock' : 'instock-1', false]].sort((a, b) => a[0] - b[0] || a[1] - b[1])}
+      />
     </>
   );
 }

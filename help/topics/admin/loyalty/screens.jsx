@@ -239,7 +239,7 @@ function MembersTable({ rows, m, sel }) {
           <span key="n" style={{ fontSize: 13, lineHeight: 1.35, display: 'block' }}>{r.name}</span>,
           <div key="ct" style={{ lineHeight: 1.45, minWidth: 0 }}>
             {r.email && <div style={{ ...caps(false, 9), color: C.muted, wordBreak: 'break-all' }}>{r.email}</div>}
-            <span dir="ltr" style={{ fontFamily: F.ui, fontSize: 10, fontWeight: 600, color: C.ink2, whiteSpace: 'nowrap', marginInlineEnd: 6 }}>{r.phone}</span>
+            <span dir="ltr" style={{ fontFamily: F.ui, fontSize: 10, fontWeight: 600, color: C.ink2, whiteSpace: 'nowrap', marginInlineEnd: 6, display: ph ? 'block' : 'inline', textAlign: s.ar ? 'right' : 'left' }}>{r.phone}</span>
             <span style={{ ...caps(s.ar, 9), color: C.success, whiteSpace: 'nowrap' }}>{s.tx(L.whatsapp)}</span>
           </div>,
           <b key="b" ref={s.target(`lm-bal-${i}`)} style={{ fontSize: 13, fontWeight: 700, color: C.accentSoft }}>{r.bal}</b>,
@@ -429,6 +429,6 @@ export function OutboxSheet({ open }) {
 export { FLabel };
 
 /** Page scroll (phone) that brings the Members section to the top — tuned against the re-created layout. */
-export const PHONE_MEMBERS_SCROLL = 860;
+export const PHONE_MEMBERS_SCROLL = 750;
 
 export const PROGRAM = { name: 'Saffron Rewards', rate: '2.00', worth: '0.0100', min: '100', active: true, running: true, help: 'active' };
